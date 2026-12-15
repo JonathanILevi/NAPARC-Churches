@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PresRC</name>
+    <Folder>
+      <name>PresRC</name>
+      <Placemark>
+        <name>Presbyterian Reformed Church (Baltimore, MD)</name>
+        <address>Baltimore, MD</address>
+        <Style>
+          <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
+          <Data name="Denom Acronym"><value>PresRC</value></Data>
+          <Data name="Address"><value>Baltimore, MD</value></Data>
+          <Data name="Website"><value>https://www.presbyterianreformed.org/baltimore-md</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-76.610759,39.290882,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Presbyterian Reformed Church (Chesley, ON)</name>
+        <address>Chesley, ON</address>
+        <Style>
+          <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
+          <Data name="Denom Acronym"><value>PresRC</value></Data>
+          <Data name="Address"><value>Chesley, ON</value></Data>
+          <Data name="Phone"><value>(519) 363-5278</value></Data>
+          <Data name="Email"><value>ddgebbie@gmail.com</value></Data>
+          <Data name="Website"><value>https://www.presbyterianreformed.org/presbyterian-reformed-church-chesley</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-81.095289,44.29874,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Presbyterian Reformed Church (Corbin City, NJ)</name>
+        <address>Corbin City, NJ</address>
+        <Style>
+          <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
+          <Data name="Denom Acronym"><value>PresRC</value></Data>
+          <Data name="Address"><value>Corbin City, NJ</value></Data>
+          <Data name="Email"><value>prcofcorbincity@gmail.com</value></Data>
+          <Data name="Website"><value>https://www.presbyterianreformed.org/corbin-city-nj</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-74.755719,39.303448,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Presbyterian Reformed Church (Des Moines, IA)</name>
+        <address>Des Moines, IA</address>
+        <Style>
+          <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
+          <Data name="Denom Acronym"><value>PresRC</value></Data>
+          <Data name="Address"><value>Des Moines, IA</value></Data>
+          <Data name="Email"><value>trinity@presbyterianreformed.org</value></Data>
+          <Data name="Website"><value>https://www.presbyterianreformed.org/desmoines-ia</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-93.624949,41.586865,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Presbyterian Reformed Church (East Greenwich, RI)</name>
+        <address>East Greenwich, RI</address>
+        <Style>
+          <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
+          <Data name="Denom Acronym"><value>PresRC</value></Data>
+          <Data name="Address"><value>East Greenwich, RI</value></Data>
+          <Data name="Email"><value>vincegebhart1@gmail.com</value></Data>
+          <Data name="Website"><value>https://www.presbyterianreformed.org/ri</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-71.455891,41.660379,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Presbyterian Reformed Church (King, NC)</name>
+        <address>King, NC</address>
+        <Style>
+          <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
+          <Data name="Denom Acronym"><value>PresRC</value></Data>
+          <Data name="Address"><value>King, NC</value></Data>
+          <Data name="Phone"><value>(336) 577-4661</value></Data>
+          <Data name="Email"><value>jgeorge@providenceindustrial.com</value></Data>
+          <Data name="Website"><value>https://www.presbyterianreformed.org/elkin-nc</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.359379,36.280557,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Presbyterian Reformed Church (Stockton-on-Tees, UK)</name>
+        <address>Stockton-on-Tees, UK</address>
+        <Style>
+          <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
+          <Data name="Denom Acronym"><value>PresRC</value></Data>
+          <Data name="Address"><value>Stockton-on-Tees, UK</value></Data>
+          <Data name="Website"><value>https://www.presbyterianreformed.org/stockton-uk</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-1.358491,54.554578,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

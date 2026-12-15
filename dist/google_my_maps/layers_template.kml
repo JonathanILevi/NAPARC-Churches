@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>NAPARC Churches (Layer Template)</name>
+    <description>Styled layer skeleton for NAPARC Churches (1 placeholder pin per denomination).</description>
+    <Folder>
+      <name>PCA</name>
+      <Placemark>
+        <name>[Placeholder - delete] PCA</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ff000000</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>OPC</name>
+      <Placemark>
+        <name>[Placeholder - delete] OPC</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ff007cf5</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>ARPC</name>
+      <Placemark>
+        <name>[Placeholder - delete] ARPC</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ffd18802</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>URCNA</name>
+      <Placemark>
+        <name>[Placeholder - delete] URCNA</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ff5b18c2</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>RPCNA</name>
+      <Placemark>
+        <name>[Placeholder - delete] RPCNA</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>CanRC / AmerRC</name>
+      <Placemark>
+        <name>[Placeholder - delete] AmerRC</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ff757575</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>[Placeholder - delete] CanRC</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>RCUS</name>
+      <Placemark>
+        <name>[Placeholder - delete] RCUS</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>FRCNA / HRC</name>
+      <Placemark>
+        <name>[Placeholder - delete] FRCNA</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>[Placeholder - delete] HRC</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ffc868ba</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>PresRC</name>
+      <Placemark>
+        <name>[Placeholder - delete] PresRC</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>ERQ</name>
+      <Placemark>
+        <name>[Placeholder - delete] ERQ</name>
+        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
+        <Style>
+          <IconStyle><color>ff2f2fd3</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

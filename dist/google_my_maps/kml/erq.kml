@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>ERQ</name>
+    <Folder>
+      <name>ERQ</name>
+      <Placemark>
+        <name>Église de Beauce</name>
+        <address>470, 27E rue, Saint-Georges, Quebec G5Y 4J9</address>
+        <Style>
+          <IconStyle><color>ff2f2fd3</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>L&#39;Église Réformée du Québec (Reformed Church of Quebec)</value></Data>
+          <Data name="Denom Acronym"><value>ERQ</value></Data>
+          <Data name="Address"><value>470, 27E rue, Saint-Georges, Quebec G5Y 4J9</value></Data>
+          <Data name="Website"><value>https://beauce.erq.qc.ca</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-70.670265,46.112203,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Église de la Rive-Sud</name>
+        <address>5377 Ave. du Maréchal-Joffre, Charny, QC G6X 3C9</address>
+        <Style>
+          <IconStyle><color>ff2f2fd3</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>L&#39;Église Réformée du Québec (Reformed Church of Quebec)</value></Data>
+          <Data name="Denom Acronym"><value>ERQ</value></Data>
+          <Data name="Address"><value>5377 Ave. du Maréchal-Joffre, Charny, QC G6X 3C9</value></Data>
+          <Data name="Website"><value>https://errs.erq.qc.ca</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-71.260453,46.716903,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Église St-Jean</name>
+        <address>163 Rue de Bellechasse, Montréal, QC H2S 1W3</address>
+        <Style>
+          <IconStyle><color>ff2f2fd3</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>L&#39;Église Réformée du Québec (Reformed Church of Quebec)</value></Data>
+          <Data name="Denom Acronym"><value>ERQ</value></Data>
+          <Data name="Address"><value>163 Rue de Bellechasse, Montréal, QC H2S 1W3</value></Data>
+          <Data name="Website"><value>https://ersj.erq.qc.ca</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.60431,45.530309,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Église St-Marc</name>
+        <address>2620 Rue Darveau, Québec, QC G1P 3V5</address>
+        <Style>
+          <IconStyle><color>ff2f2fd3</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>L&#39;Église Réformée du Québec (Reformed Church of Quebec)</value></Data>
+          <Data name="Denom Acronym"><value>ERQ</value></Data>
+          <Data name="Address"><value>2620 Rue Darveau, Québec, QC G1P 3V5</value></Data>
+          <Data name="Website"><value>https://stmarc.erq.qc.ca</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-71.298128,46.812578,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Église St-Paul</name>
+        <address>50 Rue Thouin, Repentigny, QC J6A 2Z6</address>
+        <Style>
+          <IconStyle><color>ff2f2fd3</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>L&#39;Église Réformée du Québec (Reformed Church of Quebec)</value></Data>
+          <Data name="Denom Acronym"><value>ERQ</value></Data>
+          <Data name="Address"><value>50 Rue Thouin, Repentigny, QC J6A 2Z6</value></Data>
+          <Data name="Website"><value>https://stpaul.erq.qc.ca</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-73.450941,45.734393,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

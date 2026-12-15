@@ -1,0 +1,1774 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>RPCNA</name>
+    <Folder>
+      <name>RPCNA</name>
+      <Placemark>
+        <name>All Saints RP Church</name>
+        <address>Ontario, CA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Pacific Coast</value></Data>
+          <Data name="Address"><value>Ontario, CA</value></Data>
+          <Data name="Mailing Address"><value>331 N. Berry St. Brea CA 92821</value></Data>
+          <Data name="Phone"><value>714-404-9908</value></Data>
+          <Data name="Email"><value>info@allsaintsreformed.org</value></Data>
+          <Data name="Website"><value>https://allsaintsreformed.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-86.000977,50.000678,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>All Saints RP Church of Irvine</name>
+        <address>14 Brentwood, Irvine, CA 92620</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Pacific Coast</value></Data>
+          <Data name="Address"><value>14 Brentwood, Irvine, CA 92620</value></Data>
+          <Data name="Mailing Address"><value>14 Breantwood Irvine CA 92620</value></Data>
+          <Data name="Phone"><value>949-751-7816</value></Data>
+          <Data name="Email"><value>irvinerpc@gmail.com</value></Data>
+          <Data name="Website"><value>https://asrpci.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-117.764369,33.724154,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Atlanta RP Church</name>
+        <address>Atlanta, GA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Great Lakes/Gulf</value></Data>
+          <Data name="Address"><value>Atlanta, GA</value></Data>
+          <Data name="Mailing Address"><value>574 Western Ave NW Atlanta GA 30314</value></Data>
+          <Data name="Phone"><value>770-241-3946</value></Data>
+          <Data name="Email"><value>franksmith76@gmail.com</value></Data>
+          <Data name="Website"><value>https://atlanta-rpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-84.389815,33.754466,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Belle Center RP Church</name>
+        <address>Belle Center, OH</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Belle Center, OH</value></Data>
+          <Data name="Phone"><value>937-464-6851</value></Data>
+          <Data name="Email"><value>covvie@columbus.rr.com</value></Data>
+          <Data name="Website"><value>https://bellecenterrpcna.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-83.747989,40.506718,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Birmingham Mission Station</name>
+        <address>Hoover, AL</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Hoover, AL</value></Data>
+          <Data name="Mailing Address"><value>659 Summertree Rd. Starksville MS 39759</value></Data>
+          <Data name="Phone"><value>662-418-0591</value></Data>
+          <Data name="Email"><value>birmingham.reformed@gmail.com</value></Data>
+          <Data name="Website"><value>https://birmingham-reformed.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-86.851123,33.350293,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Black Forest Reformed Church</name>
+        <address>Colorado Springs, CO</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Colorado Springs, CO</value></Data>
+          <Data name="Mailing Address"><value>5550 Shoup Rd. Colorado Springs CO 80908</value></Data>
+          <Data name="Phone"><value>719-487-9299</value></Data>
+          <Data name="Email"><value>adm.bfrc@gmail.com</value></Data>
+          <Data name="Website"><value>https://blackforestreformed.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-104.825348,38.833958,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bloomington RP Church</name>
+        <address>Bloomington, IN</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Great Lakes/Gulf</value></Data>
+          <Data name="Address"><value>Bloomington, IN</value></Data>
+          <Data name="Mailing Address"><value>302 E. First St. Bloomington IN 47401</value></Data>
+          <Data name="Phone"><value>812-339-1922</value></Data>
+          <Data name="Email"><value>rholdema@indiana.edu</value></Data>
+          <Data name="Website"><value>https://bloomingtonrpchurch.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-86.534288,39.16704,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Broomall RP Church</name>
+        <address>Broomall, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Atlantic</value></Data>
+          <Data name="Address"><value>Broomall, PA</value></Data>
+          <Data name="Mailing Address"><value>25 Lawrence Rd. Broomall PA 19008</value></Data>
+          <Data name="Phone"><value>610-353-1371</value></Data>
+          <Data name="Email"><value>pastor@broomallrpc.org</value></Data>
+          <Data name="Website"><value>https://broomallrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-75.352837,39.96895,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Christ Church RP</name>
+        <address>3 Proctor Blvd., Utica, NY 13501</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>St. Lawrence</value></Data>
+          <Data name="Address"><value>3 Proctor Blvd., Utica, NY 13501</value></Data>
+          <Data name="Mailing Address"><value>3 Proctor Blvd Utica NY 13501</value></Data>
+          <Data name="Phone"><value>315-734-0568</value></Data>
+          <Data name="Email"><value>agoerner@adelphia.net</value></Data>
+          <Data name="Website"><value>https://christchurchreformed.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-75.269014,43.081878,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Christ Covenant RP Church</name>
+        <address>Lawrence, KS</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Lawrence, KS</value></Data>
+          <Data name="Mailing Address"><value>2312 W. Harvard Rd. Lawrence KS 66049</value></Data>
+          <Data name="Phone"><value>785-766-7796</value></Data>
+          <Data name="Email"><value>info@christcovenantchurchrpc.org</value></Data>
+          <Data name="Website"><value>https://christcovenantchurchrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-95.23594,38.971914,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Christ Presbyterian Church</name>
+        <address>6625 E. 134 Terr., Grandview, MO 64030</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>6625 E. 134 Terr., Grandview, MO 64030</value></Data>
+          <Data name="Mailing Address"><value>12708 US-71 Grandview MO 64030</value></Data>
+          <Data name="Phone"><value>(913) 206-3681</value></Data>
+          <Data name="Email"><value>pastor@cpc-kc.com</value></Data>
+          <Data name="Website"><value>https://cpc-kc.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-94.516347,38.879616,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Christ RP Church</name>
+        <address>East Providence, RI</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Atlantic</value></Data>
+          <Data name="Address"><value>East Providence, RI</value></Data>
+          <Data name="Mailing Address"><value>10 Turner Ave. Riverside RI 0 2915</value></Data>
+          <Data name="Phone"><value>401-709-4678</value></Data>
+          <Data name="Email"><value>pastor@christrpc.com</value></Data>
+          <Data name="Website"><value>https://christrpc.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-71.376257,41.819408,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Christ the King Reformed Church</name>
+        <address>Peoria, AZ</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Peoria, AZ</value></Data>
+          <Data name="Email"><value>clerk@rpcna.org</value></Data>
+          <Data name="Website"><value>https://ctkaz.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-112.242265,33.610445,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Christian Heritage RP Church</name>
+        <address>Endicott, NY</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Endicott, NY</value></Data>
+          <Data name="Phone"><value>607-205-0280</value></Data>
+          <Data name="Email"><value>chreformed@gmail.com</value></Data>
+          <Data name="Website"><value>https://chrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-76.049368,42.098408,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Clarinda RP Church</name>
+        <address>Clarinda, IA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Clarinda, IA</value></Data>
+          <Data name="Mailing Address"><value>P.O. Box 66 Clarinda IA 51632</value></Data>
+          <Data name="Phone"><value>712-303-9660</value></Data>
+          <Data name="Email"><value>ClarindaPastor@gmail.com</value></Data>
+          <Data name="Website"><value>https://clarindarpchurch.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-95.037103,40.73898,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Coldenham-Newburgh RP Church</name>
+        <address>Walden, NY</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Atlantic</value></Data>
+          <Data name="Address"><value>Walden, NY</value></Data>
+          <Data name="Mailing Address"><value>469 Coldenham Rd. Walden NY 12586</value></Data>
+          <Data name="Phone"><value>845-564-3924</value></Data>
+          <Data name="Email"><value>info@coldenhamchurch.org</value></Data>
+          <Data name="Website"><value>https://coldenhamchurch.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-74.188481,41.561205,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>College Hill Reformed Church</name>
+        <address>Beaver Falls, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Beaver Falls, PA</value></Data>
+          <Data name="Mailing Address"><value>3217 College Ave Beaver Falls PA 15010</value></Data>
+          <Data name="Phone"><value>724-384-1028</value></Data>
+          <Data name="Email"><value>info@collegehillreformed.com</value></Data>
+          <Data name="Website"><value>https://collegehillreformed.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.31923,40.75201,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Columbus RP Church</name>
+        <address>Columbus, IN</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Great Lakes/Gulf</value></Data>
+          <Data name="Address"><value>Columbus, IN</value></Data>
+          <Data name="Mailing Address"><value>550 N. National Rd. Columbus IN 47201</value></Data>
+          <Data name="Phone"><value>812-378-3003</value></Data>
+          <Data name="Email"><value>info@columbusrpc.org</value></Data>
+          <Data name="Website"><value>https://columbusrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-85.92138,39.20144,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Covenant Fellowship RP Church</name>
+        <address>Wilkinsburg, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Wilkinsburg, PA</value></Data>
+          <Data name="Mailing Address"><value>1300 Swissvale Ave. Wilkinsburg PA 15221</value></Data>
+          <Data name="Phone"><value>412-371-6118</value></Data>
+          <Data name="Email"><value>admin@covenantfellowship.org</value></Data>
+          <Data name="Website"><value>https://covenantfellowship.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.881961,40.441807,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Covenant RP Church</name>
+        <address>Chagrin Falls, OH</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Chagrin Falls, OH</value></Data>
+          <Data name="Mailing Address"><value>8465 Bainbridge Rd. Chagrin Falls OH 44023</value></Data>
+          <Data name="Phone"><value>330-554-4260</value></Data>
+          <Data name="Email"><value>clerk@covenantrpcohio.org</value></Data>
+          <Data name="Website"><value>https://covenantrpcohio.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-81.385506,41.436589,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Denison RP Church</name>
+        <address>Denison, KS</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Denison, KS</value></Data>
+          <Data name="Mailing Address"><value>P.O. Box 76 Denison KS 66419</value></Data>
+          <Data name="Phone"><value>785-935-2372</value></Data>
+          <Data name="Email"><value>mitzie.vanhorn@gmail.com</value></Data>
+          <Data name="Website"><value>https://denisonrp.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-95.628036,39.391664,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Eastvale RP Church</name>
+        <address>Beaver Falls, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Beaver Falls, PA</value></Data>
+          <Data name="Mailing Address"><value>504 Second Ave. East Beaver Falls PA 15010</value></Data>
+          <Data name="Phone"><value>724-847-2080</value></Data>
+          <Data name="Email"><value>pastor.micah.ramsey@gmail.com</value></Data>
+          <Data name="Website"><value>https://sermonaudio.com/solo/eastvale</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.31923,40.75201,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Elkhart RP Church</name>
+        <address>Elkhart, IN</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Great Lakes/Gulf</value></Data>
+          <Data name="Address"><value>Elkhart, IN</value></Data>
+          <Data name="Mailing Address"><value>2323 17th St. Elkhart IN 46517</value></Data>
+          <Data name="Phone"><value>574-293-1772</value></Data>
+          <Data name="Email"><value>wademann@elkhartrpc.org</value></Data>
+          <Data name="Website"><value>https://elkhartrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-85.85906,41.60128,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Elkins Park RP Church</name>
+        <address>Elkins Park, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Atlantic</value></Data>
+          <Data name="Address"><value>Elkins Park, PA</value></Data>
+          <Data name="Mailing Address"><value>901 Cypress Ave. Elkins Park PA 19027</value></Data>
+          <Data name="Phone"><value>215-460-2391</value></Data>
+          <Data name="Email"><value>pastor@elkinsparkchurch.com</value></Data>
+          <Data name="Website"><value>https://elkinsparkchurch.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-75.126841,40.077055,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>First RP Church of Beaver Falls</name>
+        <address>Beaver Falls, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Beaver Falls, PA</value></Data>
+          <Data name="Mailing Address"><value>209 Darlington Rd. Beaver Falls PA 15010</value></Data>
+          <Data name="Phone"><value>724-846-6877</value></Data>
+          <Data name="Email"><value>pastormatt@firstrpchurch.org</value></Data>
+          <Data name="Website"><value>https://firstrpchurch.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.31923,40.75201,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>First RP Church of Cambridge</name>
+        <address>106 Antrim St., Cambridge, MA 02139</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Atlantic</value></Data>
+          <Data name="Address"><value>106 Antrim St., Cambridge, MA 02139</value></Data>
+          <Data name="Mailing Address"><value>53 Antrim St. Cambridge MA 0 2139</value></Data>
+          <Data name="Phone"><value>617-864-3185</value></Data>
+          <Data name="Email"><value>Session@reformedprescambridge.com</value></Data>
+          <Data name="Website"><value>https://reformedprescambridge.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-71.102288,42.372279,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>First RP Church of Durham</name>
+        <address>Durham, NC</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Durham, NC</value></Data>
+          <Data name="Mailing Address"><value>1316 Watts St. Durham NC 27701</value></Data>
+          <Data name="Phone"><value>919-908-8327</value></Data>
+          <Data name="Email"><value>kentbutterfield@yahoo.com</value></Data>
+          <Data name="Website"><value>https://firstrpcdurham.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-78.901805,35.996653,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>First RP Church of Phoenix</name>
+        <address>Paradise Valley, AZ</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Paradise Valley, AZ</value></Data>
+          <Data name="Email"><value>deacon@firstrpcphoenix.org</value></Data>
+          <Data name="Website"><value>https://firstrpcphoenix.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-111.950512,33.532429,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Fresno RP Church</name>
+        <address>Fresno, CA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Pacific Coast</value></Data>
+          <Data name="Address"><value>Fresno, CA</value></Data>
+          <Data name="Mailing Address"><value>380 N. Maple Fresno CA 93702</value></Data>
+          <Data name="Phone"><value>559-392-2139</value></Data>
+          <Data name="Email"><value>fresnorpchurch@gmail.com</value></Data>
+          <Data name="Website"><value>https://fresnorpchurch.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-119.78483,36.739442,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Fulton RP Church</name>
+        <address>Fulton, NY</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Fulton, NY</value></Data>
+          <Data name="Phone"><value>315-887-1800</value></Data>
+          <Data name="Email"><value>rpcfulton@gmail.com</value></Data>
+          <Data name="Website"><value>https://fultonrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-74.446177,43.106151,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Gainesville RP Church</name>
+        <address>Gainesville, FL</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Gainesville, FL</value></Data>
+          <Data name="Phone"><value>412-576-7865</value></Data>
+          <Data name="Email"><value>webmaster@reformedpresbyterian.org</value></Data>
+          <Data name="Website"><value>https://gainesvillerpc.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-82.324985,29.651968,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Glengarry Community Reformed Fellowship</name>
+        <address>Dalkieth, North Glengarry, ON</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Dalkieth, North Glengarry, ON</value></Data>
+          <Data name="Phone"><value>613-874-2989</value></Data>
+          <Data name="Email"><value>uplook@xplornet.ca</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-74.572169,45.445898,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Grace &amp; Truth RP Church</name>
+        <address>Harrisonburg, VA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Harrisonburg, VA</value></Data>
+          <Data name="Mailing Address"><value>P.O. Box 2713 Harrisonburg VA 22801</value></Data>
+          <Data name="Phone"><value>434-509-8698</value></Data>
+          <Data name="Email"><value>info@GraceAndTruthRPC.org</value></Data>
+          <Data name="Website"><value>https://GraceAndTruthRPC.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-78.868883,38.449331,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Grace Presbyterian Church</name>
+        <address>State College, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>State College, PA</value></Data>
+          <Data name="Mailing Address"><value>370 Airport Rd State College PA 16801</value></Data>
+          <Data name="Phone"><value>814-237-2637</value></Data>
+          <Data name="Email"><value>gracepresbyterianstatecollege@gmail.com</value></Data>
+          <Data name="Website"><value>https://gracerpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-77.861639,40.79445,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Grace Reformed Church</name>
+        <address>Columbia, MO</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Columbia, MO</value></Data>
+          <Data name="Phone"><value>(573) 446-9270</value></Data>
+          <Data name="Email"><value>info@gracerpcna.org</value></Data>
+          <Data name="Website"><value>https://gracerpcna.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-92.333737,38.951883,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Grace RP Church</name>
+        <address>Gibsonia, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Gibsonia, PA</value></Data>
+          <Data name="Mailing Address"><value>3916 Bakerstown Rd. Gibsonia PA 15044</value></Data>
+          <Data name="Phone"><value>724-473-3449</value></Data>
+          <Data name="Email"><value>gracerpchurchingibsonia@gmail.com</value></Data>
+          <Data name="Website"><value>https://graceingibsonia.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.9695,40.630067,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Great Basin RP Church</name>
+        <address>Reno, NV</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Pacific Coast</value></Data>
+          <Data name="Address"><value>Reno, NV</value></Data>
+          <Data name="Mailing Address"><value>9725 S Virginia St. Reno NV 89511</value></Data>
+          <Data name="Phone"><value>(775) 636-2703</value></Data>
+          <Data name="Email"><value>greatbasinrpc@gmail.com</value></Data>
+          <Data name="Website"><value>https://greatbasinpresbyterian.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-119.812658,39.526179,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Hazleton Area RP Church</name>
+        <address>Hazleton, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Hazleton, PA</value></Data>
+          <Data name="Phone"><value>570-479-1306</value></Data>
+          <Data name="Email"><value>ps110_1@hotmail.com</value></Data>
+          <Data name="Website"><value>https://hazletonrpc.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-75.976957,40.954896,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Hebron RP Church</name>
+        <address>Clay Center, KS</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Clay Center, KS</value></Data>
+          <Data name="Mailing Address"><value>1328 Goodin Drive Clay Center KS 67423</value></Data>
+          <Data name="Phone"><value>785-630-8403</value></Data>
+          <Data name="Email"><value>info@claycenterreformed.org</value></Data>
+          <Data name="Website"><value>https://claycenterreformed.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-97.124743,39.376941,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Higashisuma RP Church</name>
+        <address>Kobe, Japan</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Kobe, Japan</value></Data>
+          <Data name="Email"><value>info@rpchigashisuma.main.jp</value></Data>
+          <Data name="Website"><value>https://rpchigashisuma.main.jp</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>135.194376,34.693238,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Hope Community RP Church</name>
+        <address>Beaver Falls, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Beaver Falls, PA</value></Data>
+          <Data name="Mailing Address"><value>3400 Fifth Ave. Beaver Falls PA 15010</value></Data>
+          <Data name="Phone"><value>724-843-4840</value></Data>
+          <Data name="Email"><value>info@hopecommunityrpc.com</value></Data>
+          <Data name="Website"><value>https://hopecommunityrpc.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.31923,40.75201,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kasumigaoka RP Church</name>
+        <address>Kobe, Japan</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Kobe, Japan</value></Data>
+          <Data name="Email"><value>kasumigaokarpc@gmail.com</value></Data>
+          <Data name="Website"><value>https://kasumigaokarpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>135.194376,34.693238,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Lafayette RP Church</name>
+        <address>Lafayette, IN</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Great Lakes/Gulf</value></Data>
+          <Data name="Address"><value>Lafayette, IN</value></Data>
+          <Data name="Mailing Address"><value>1723 South 9th St. Lafayette IN 47905</value></Data>
+          <Data name="Phone"><value>765-474-3307</value></Data>
+          <Data name="Email"><value>info@reformedlafayette.com</value></Data>
+          <Data name="Website"><value>https://reformedlafayette.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-86.891901,40.419123,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Laramie RP Church</name>
+        <address>Laramie, WY</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Laramie, WY</value></Data>
+          <Data name="Mailing Address"><value>365 W Grand Ave. Laramie WY 82072</value></Data>
+          <Data name="Phone"><value>307-460-4321</value></Data>
+          <Data name="Email"><value>Pastor@LaramieRPC.org</value></Data>
+          <Data name="Website"><value>https://laramierpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-105.591788,41.311644,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Las Vegas RP Church</name>
+        <address>Las Vegas, NV</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Pacific Coast</value></Data>
+          <Data name="Address"><value>Las Vegas, NV</value></Data>
+          <Data name="Mailing Address"><value>8601 Del Webb Blvd Las Vegas NV 89134</value></Data>
+          <Data name="Phone"><value>(702) 907-5433</value></Data>
+          <Data name="Email"><value>lvrpcna@gmail.com</value></Data>
+          <Data name="Website"><value>https://lasvegasreformedpresbyterianchurch.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-115.148413,36.167426,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Lisbon RP Church</name>
+        <address>Ogdensburg, NY</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>St. Lawrence</value></Data>
+          <Data name="Address"><value>Ogdensburg, NY</value></Data>
+          <Data name="Mailing Address"><value>P.O. Box 88 Lisbon NY 13658</value></Data>
+          <Data name="Phone"><value>315-393-9041</value></Data>
+          <Data name="Email"><value>garrett.w.mann@gmail.com</value></Data>
+          <Data name="Website"><value>https://lisbonrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-75.492494,44.697526,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Living Way RP Church</name>
+        <address>Bryan, TX</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Bryan, TX</value></Data>
+          <Data name="Phone"><value>(979) 464-9728</value></Data>
+          <Data name="Email"><value>livingwayrpc@gmail.com</value></Data>
+          <Data name="Website"><value>https://livingwayrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-96.369963,30.674364,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Los Angeles RP Church</name>
+        <address>Los Angeles, CA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Pacific Coast</value></Data>
+          <Data name="Address"><value>Los Angeles, CA</value></Data>
+          <Data name="Mailing Address"><value>3557 Flether Drive Los Angeles CA 90065</value></Data>
+          <Data name="Phone"><value>323-255-8757</value></Data>
+          <Data name="Email"><value>rpclosangeles@gmail.com</value></Data>
+          <Data name="Website"><value>https://rpcla.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-118.242768,34.053692,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Manchester RP Church</name>
+        <address>New Kensington, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>New Kensington, PA</value></Data>
+          <Data name="Mailing Address"><value>204 Manchester Hill Rd. New Kensington PA 15068</value></Data>
+          <Data name="Phone"><value>724-339-1551</value></Data>
+          <Data name="Email"><value>revscavo@yahoo.com</value></Data>
+          <Data name="Website"><value>https://manchesterrpchurch.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.76477,40.569789,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Manhattan RP Church</name>
+        <address>Manhattan, KS</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Manhattan, KS</value></Data>
+          <Data name="Mailing Address"><value>3309 Anderson Ave. Manhattan KS 66503</value></Data>
+          <Data name="Phone"><value>785-789-4310</value></Data>
+          <Data name="Email"><value>contact@manhattanreformed.org</value></Data>
+          <Data name="Website"><value>https://manhattanreformed.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-96.571669,39.183608,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Marion RP Church</name>
+        <address>Marion, IN</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Great Lakes/Gulf</value></Data>
+          <Data name="Address"><value>Marion, IN</value></Data>
+          <Data name="Mailing Address"><value>1100 W Jeffras Ave Marion IN 46952</value></Data>
+          <Data name="Phone"><value>765-419-2700</value></Data>
+          <Data name="Email"><value>jcamery@hotmail.com</value></Data>
+          <Data name="Website"><value>https://marionrpc.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-85.659144,40.558374,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Messiah’s Church</name>
+        <address>Clay, NY</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>St. Lawrence</value></Data>
+          <Data name="Address"><value>Clay, NY</value></Data>
+          <Data name="Mailing Address"><value>8181 Stearns Rd. Clay NY 13041</value></Data>
+          <Data name="Phone"><value>(315) 706-5900</value></Data>
+          <Data name="Email"><value>briancoombs@me.com</value></Data>
+          <Data name="Website"><value>https://messiahschurch.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-76.206543,43.186621,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mukonoso RP Church</name>
+        <address>Amagasaki, Japan</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Amagasaki, Japan</value></Data>
+          <Data name="Email"><value>hkgenapomuko512@yahoo.co.jp</value></Data>
+          <Data name="Website"><value>https://rpjapan.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>135.406401,34.733978,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>North Hills RP Church</name>
+        <address>Pittsburgh, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Pittsburgh, PA</value></Data>
+          <Data name="Mailing Address"><value>606 Thompson Run Rd. Pittsburgh PA 15237</value></Data>
+          <Data name="Phone"><value>412-486-1167</value></Data>
+          <Data name="Email"><value>RevHMetz@aol.com</value></Data>
+          <Data name="Website"><value>https://rpcnh.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.002567,40.440697,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Okamoto Keiaku RP Church</name>
+        <address>Kobe, Japan</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Kobe, Japan</value></Data>
+          <Data name="Email"><value>stakiura@nifty.com</value></Data>
+          <Data name="Website"><value>https://church.ne.jp/rpc-okamoto/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>135.194376,34.693238,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Oklahoma City RP Church</name>
+        <address>Oklahoma City, OK</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Oklahoma City, OK</value></Data>
+          <Data name="Mailing Address"><value>1201 N Robinson Ave. Oklahoma City OK 73103</value></Data>
+          <Data name="Phone"><value>(412) 721-1970</value></Data>
+          <Data name="Email"><value>okcrp.contact@gmail.com</value></Data>
+          <Data name="Website"><value>https://okcrp.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-97.517054,35.472989,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Oneonta RP Church</name>
+        <address>Oneonta, NY</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Atlantic</value></Data>
+          <Data name="Address"><value>Oneonta, NY</value></Data>
+          <Data name="Mailing Address"><value>2 Walling Ave. Oneonta NY 13820</value></Data>
+          <Data name="Phone"><value>607-437-5068</value></Data>
+          <Data name="Email"><value>oneontareformed@gmail.com</value></Data>
+          <Data name="Website"><value>https://oneontareformed.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-75.062953,42.453492,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Orlando RP Church</name>
+        <address>Orlando, FL</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Great Lakes/Gulf</value></Data>
+          <Data name="Address"><value>Orlando, FL</value></Data>
+          <Data name="Mailing Address"><value>324 E Livingston St. Orlando FL 32801</value></Data>
+          <Data name="Phone"><value>407-843-4361</value></Data>
+          <Data name="Email"><value>rpcorlando@gmail.com</value></Data>
+          <Data name="Website"><value>https://OrlandoRPC.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-81.379045,28.542122,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Oswego RP Church</name>
+        <address>Oswego, NY</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>St. Lawrence</value></Data>
+          <Data name="Address"><value>Oswego, NY</value></Data>
+          <Data name="Mailing Address"><value>154 City Line Rd. Oswego NY 13126</value></Data>
+          <Data name="Phone"><value>315-343-7112</value></Data>
+          <Data name="Email"><value>pastor@oswegorpc.org</value></Data>
+          <Data name="Website"><value>https://oswegorpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-76.127984,43.411297,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Providence RP Church</name>
+        <address>Carnegie, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Carnegie, PA</value></Data>
+          <Data name="Mailing Address"><value>219 Ewing Road Carnegie PA 15106</value></Data>
+          <Data name="Phone"><value>412-401-2424</value></Data>
+          <Data name="Email"><value>bygracealone@verizon.net</value></Data>
+          <Data name="Website"><value>https://providencerpchurch.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.083388,40.40868,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Quinter RP Church</name>
+        <address>Quinter, KS</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Quinter, KS</value></Data>
+          <Data name="Mailing Address"><value>719 Gove St. Quinter KS 67752</value></Data>
+          <Data name="Phone"><value>719-839-0305</value></Data>
+          <Data name="Email"><value>m.thomassexton@gmail.com</value></Data>
+          <Data name="Website"><value>https://quinter.rpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-100.237323,39.068318,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ridgefield Park RP Church</name>
+        <address>Ridgefield Park, NJ</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Atlantic</value></Data>
+          <Data name="Address"><value>Ridgefield Park, NJ</value></Data>
+          <Data name="Mailing Address"><value>310 Main St. Ridgefield Park NJ 0 7660</value></Data>
+          <Data name="Phone"><value>201-440-5993</value></Data>
+          <Data name="Email"><value>handrewkerr@gmail.com</value></Data>
+          <Data name="Website"><value>https://rpc-nj.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-74.024919,40.856386,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rimersburg RP Church</name>
+        <address>Rimersburg, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Rimersburg, PA</value></Data>
+          <Data name="Phone"><value>814-229-9670</value></Data>
+          <Data name="Email"><value>johnwmonger@gmail.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.503024,41.041663,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>River Valley Reformed Church</name>
+        <address>Monaca, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Monaca, PA</value></Data>
+          <Data name="Phone"><value>(724) 891-0464</value></Data>
+          <Data name="Email"><value>info@rivervalleyreformed.org</value></Data>
+          <Data name="Website"><value>https://rivervalleyreformed.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.271451,40.687289,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rochester RP Church</name>
+        <address>East Rochester, NY</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>St. Lawrence</value></Data>
+          <Data name="Address"><value>East Rochester, NY</value></Data>
+          <Data name="Mailing Address"><value>115 East Ave. East Rochester NY 14445</value></Data>
+          <Data name="Phone"><value>724-747-8345</value></Data>
+          <Data name="Email"><value>info@rochesterrpc.com</value></Data>
+          <Data name="Website"><value>https://rochesterrpc.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-77.483559,43.112157,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rose Point RP Church</name>
+        <address>New Castle, PA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>New Castle, PA</value></Data>
+          <Data name="Mailing Address"><value>1166 Church Aly New Castle PA 16101</value></Data>
+          <Data name="Phone"><value>724-924-9519</value></Data>
+          <Data name="Email"><value>pastor@rosepointrpc.org</value></Data>
+          <Data name="Website"><value>https://rosepointrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.347186,40.99992,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Salt and Light RP Church</name>
+        <address>Longmont, CO</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Longmont, CO</value></Data>
+          <Data name="Mailing Address"><value>9498 Anhawa Ave. Longmont CO 80503</value></Data>
+          <Data name="Phone"><value>720-606-3438</value></Data>
+          <Data name="Email"><value>pastor@saltandlightrpchurch.org</value></Data>
+          <Data name="Website"><value>https://saltandlightrpchurch.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-105.101928,40.167212,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>San Diego RP Church</name>
+        <address>San Diego, CA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Pacific Coast</value></Data>
+          <Data name="Address"><value>San Diego, CA</value></Data>
+          <Data name="Mailing Address"><value>3495 College Ave. San Diego CA 92115</value></Data>
+          <Data name="Phone"><value>619-582-0940</value></Data>
+          <Data name="Email"><value>contact@sandiegorpc.org</value></Data>
+          <Data name="Website"><value>https://sandiegorpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-117.163828,32.715706,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Seattle RP Church</name>
+        <address>6554 20th Avenue, N.E. Seattle, WA 98115</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>6554 20th Avenue, N.E. Seattle, WA 98115</value></Data>
+          <Data name="Phone"><value>206-522-3187</value></Data>
+          <Data name="Email"><value>pastor@seattlerpc.com</value></Data>
+          <Data name="Website"><value>https://seattlerpc.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.30649,47.676146,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Second Indianapolis RP Church</name>
+        <address>Indianapolis, IN</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Great Lakes/Gulf</value></Data>
+          <Data name="Address"><value>Indianapolis, IN</value></Data>
+          <Data name="Mailing Address"><value>4800 N. Michigan Rd. Indianapolis IN 46228</value></Data>
+          <Data name="Phone"><value>317-255-7557</value></Data>
+          <Data name="Email"><value>office@2RP.church</value></Data>
+          <Data name="Website"><value>https://2rp.church</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-86.15835,39.768333,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sharon RP Church</name>
+        <address>Morning Sun, IA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Morning Sun, IA</value></Data>
+          <Data name="Mailing Address"><value>25294 160th Ave. Morning Sun IA 52640</value></Data>
+          <Data name="Phone"><value>(319) 217-2388</value></Data>
+          <Data name="Email"><value>info@sharonrpc.org</value></Data>
+          <Data name="Website"><value>https://sharonrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-91.255577,41.095972,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Shawnee RP Church</name>
+        <address>Shawnee, KS</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Shawnee, KS</value></Data>
+          <Data name="Mailing Address"><value>6835 Pflumm Rd. Shawnee KS 66216</value></Data>
+          <Data name="Phone"><value>913-631-1991</value></Data>
+          <Data name="Email"><value>info@shawneerpc.org</value></Data>
+          <Data name="Website"><value>https://shawneerpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-95.762754,39.027368,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Shoals Area RP Fellowship</name>
+        <address>Sheffield, AL</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Sheffield, AL</value></Data>
+          <Data name="Email"><value>shoalsarearpc@gmail.com</value></Data>
+          <Data name="Website"><value>https://shoalsarearpc.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-87.697594,34.76087,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Southfield RP Church</name>
+        <address>Southfield, MI</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Southfield, MI</value></Data>
+          <Data name="Phone"><value>248-356-3932</value></Data>
+          <Data name="Email"><value>srpcinfo@southfieldreformed.com</value></Data>
+          <Data name="Website"><value>https://southfieldreformed.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-83.221873,42.473369,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Southside Indianapolis RP Church</name>
+        <address>Indianapolis, IN</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Great Lakes/Gulf</value></Data>
+          <Data name="Address"><value>Indianapolis, IN</value></Data>
+          <Data name="Mailing Address"><value>6969 S. Meridian St. Indianapolis IN 46217</value></Data>
+          <Data name="Phone"><value>317-787-1211</value></Data>
+          <Data name="Email"><value>office@ssrpc.org</value></Data>
+          <Data name="Website"><value>https://ssrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-86.15835,39.768333,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Southwest Ohio RP Church</name>
+        <address>Mason, OH</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Great Lakes/Gulf</value></Data>
+          <Data name="Address"><value>Mason, OH</value></Data>
+          <Data name="Mailing Address"><value>4230 Aero Drive Mason OH 45040</value></Data>
+          <Data name="Phone"><value>937-750-9459</value></Data>
+          <Data name="Email"><value>info@swohiorpc.org</value></Data>
+          <Data name="Website"><value>https://swohiorpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-84.309939,39.360059,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Springs Reformed Church</name>
+        <address>2315 N Circle Drive, Colorado Springs, CO 80909</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>2315 N Circle Drive, Colorado Springs, CO 80909</value></Data>
+          <Data name="Mailing Address"><value>2315 N. Circle Dr. Colorado Springs CO 80909</value></Data>
+          <Data name="Phone"><value>(719) 299-2708</value></Data>
+          <Data name="Email"><value>office@springsreformed.org</value></Data>
+          <Data name="Website"><value>https://springsreformed.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-104.775636,38.865942,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sterling RP Church</name>
+        <address>Sterling, KS</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Sterling, KS</value></Data>
+          <Data name="Mailing Address"><value>421 N. Eight St. Sterling KS 67579</value></Data>
+          <Data name="Phone"><value>620-278-3507</value></Data>
+          <Data name="Email"><value>info@sterlingchurch.org</value></Data>
+          <Data name="Website"><value>https://sterlingchurch.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-98.207006,38.210011,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Stillwater RP Church</name>
+        <address>Stillwater, OK</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Stillwater, OK</value></Data>
+          <Data name="Mailing Address"><value>P.O. Box 531 Stillwater OK 74076</value></Data>
+          <Data name="Phone"><value>405-377-1689</value></Data>
+          <Data name="Email"><value>pastor@stillwaterrpc.org</value></Data>
+          <Data name="Website"><value>https://stillwaterrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-97.058572,36.115631,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sycamore RP Church</name>
+        <address>Kokomo, IN</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Great Lakes/Gulf</value></Data>
+          <Data name="Address"><value>Kokomo, IN</value></Data>
+          <Data name="Mailing Address"><value>300 East Mulberry St. Kokomo IN 46901</value></Data>
+          <Data name="Phone"><value>765-854-0850</value></Data>
+          <Data name="Email"><value>shawn.anderson@yahoo.com</value></Data>
+          <Data name="Website"><value>https://sycamorerpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-86.133635,40.486444,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Syracuse RP Church</name>
+        <address>Syracuse, NY</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>St. Lawrence</value></Data>
+          <Data name="Address"><value>Syracuse, NY</value></Data>
+          <Data name="Mailing Address"><value>2517 South Salina St. Syracuse NY 13205</value></Data>
+          <Data name="Phone"><value>315-476-5618</value></Data>
+          <Data name="Email"><value>pastor@syracuserpc.org</value></Data>
+          <Data name="Website"><value>https://syracuserpchurch.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-76.147424,43.048122,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Terre Haute RP Church</name>
+        <address>Terre Haute, IN</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Terre Haute, IN</value></Data>
+          <Data name="Phone"><value>812-917-2300</value></Data>
+          <Data name="Email"><value>Info@TerreHauteRPC.org</value></Data>
+          <Data name="Website"><value>https://terrehauterpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-87.413912,39.466702,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Topeka RP Church</name>
+        <address>Topeka, KS</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Topeka, KS</value></Data>
+          <Data name="Phone"><value>785-272-1740</value></Data>
+          <Data name="Email"><value>brjusa@gmail.com</value></Data>
+          <Data name="Website"><value>https://topekarpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-95.677556,39.049011,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Treasure Valley RP Church</name>
+        <address>Meridian, ID</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Pacific Coast</value></Data>
+          <Data name="Address"><value>Meridian, ID</value></Data>
+          <Data name="Mailing Address"><value>237 E State Ave Meridian ID 83642</value></Data>
+          <Data name="Phone"><value>(206) 614-2207</value></Data>
+          <Data name="Email"><value>webmaster@reformedpresbyterian.org</value></Data>
+          <Data name="Website"><value>https://boisereformedpresbyterian.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-116.392326,43.608629,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Trinity RP Church</name>
+        <address>Burtonsville, MD</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Allegheny</value></Data>
+          <Data name="Address"><value>Burtonsville, MD</value></Data>
+          <Data name="Mailing Address"><value>4515 Sanyd Spring Rd. Burtonsville MD 20866</value></Data>
+          <Data name="Phone"><value>240-554-5520</value></Data>
+          <Data name="Email"><value>elders@trinityrpc.org</value></Data>
+          <Data name="Website"><value>https://trinityrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-76.930493,39.109679,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Walton RP Church</name>
+        <address>115 Townsend St., Walton, NY 13856</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>115 Townsend St., Walton, NY 13856</value></Data>
+          <Data name="Phone"><value>607-865-6481</value></Data>
+          <Data name="Email"><value>whchellis@gmail.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-75.126764,42.175907,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Washington RP Church</name>
+        <address>Washington, IA</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Washington, IA</value></Data>
+          <Data name="Mailing Address"><value>500 S. Ave D Washington IA 52353</value></Data>
+          <Data name="Phone"><value>319-653-3101</value></Data>
+          <Data name="Email"><value>washrp@proton.me</value></Data>
+          <Data name="Website"><value>https://wrpcna.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-91.734033,41.316008,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Westminster RP Church</name>
+        <address>Westminster, CO</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Westminster, CO</value></Data>
+          <Data name="Mailing Address"><value>4455 West 112th Ave. Westminster CO 80030</value></Data>
+          <Data name="Phone"><value>303-469-0761</value></Data>
+          <Data name="Email"><value>session@westyrpc.org</value></Data>
+          <Data name="Website"><value>https://westyrpc.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-105.037205,39.836653,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Westminster RP Church</name>
+        <address>Kenosha, WI</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Address"><value>Kenosha, WI</value></Data>
+          <Data name="Phone"><value>847-634-3333</value></Data>
+          <Data name="Email"><value>pastoratwrpc@gmail.com</value></Data>
+          <Data name="Website"><value>https://westminsterrpcil.org</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-87.821226,42.584677,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>White Lake RP Church</name>
+        <address>White Lake, NY</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Atlantic</value></Data>
+          <Data name="Address"><value>White Lake, NY</value></Data>
+          <Data name="Mailing Address"><value>P.O. Box 208 White Lake NY 12786</value></Data>
+          <Data name="Phone"><value>(914) 799-5425</value></Data>
+          <Data name="Email"><value>whitelakepastor@gmail.com</value></Data>
+          <Data name="Website"><value>https://whitelakechurch.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-74.832225,41.676578,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Winchester RP Church</name>
+        <address>Winchester, KS</address>
+        <Style>
+          <IconStyle><color>ff42b37c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Presbyterian Church of North America</value></Data>
+          <Data name="Denom Acronym"><value>RPCNA</value></Data>
+          <Data name="Classis/Presbytery"><value>Midwest</value></Data>
+          <Data name="Address"><value>Winchester, KS</value></Data>
+          <Data name="Mailing Address"><value>306 Delaware St. Winchester KS 66097</value></Data>
+          <Data name="Phone"><value>(913) 774-4585</value></Data>
+          <Data name="Email"><value>kyle@winchesterrp.com</value></Data>
+          <Data name="Website"><value>https://winchesterrp.com</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-95.266915,39.322221,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
