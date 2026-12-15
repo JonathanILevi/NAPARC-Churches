@@ -1,0 +1,4 @@
+tools/node_modules/
+data/staged/
+
+dist/google_my_maps/skipped.csv

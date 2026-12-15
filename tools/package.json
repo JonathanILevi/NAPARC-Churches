@@ -1,0 +1,33 @@
+{
+  "name": "naparc-directory-tools",
+  "version": "0.1.0",
+  "description": "ES6+ Node.js CLI/TUI tools for maintaining NAPARC church directory data and Google My Maps exports",
+  "type": "module",
+  "bin": {
+    "church-dir": "./bin/cli.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.js tui",
+    "help": "node ./bin/cli.js --help",
+    "cli": "node ./bin/cli.js",
+    "stats": "node ./bin/cli.js stats",
+    "validate": "node ./bin/cli.js validate",
+    "sync": "node ./bin/cli.js sync",
+    "geocode": "node ./bin/cli.js geocode",
+    "check-sites": "node ./bin/cli.js check-sites",
+    "review": "node ./bin/cli.js review",
+    "export": "node ./bin/cli.js export",
+    "tui": "node ./bin/cli.js tui",
+    "changelog": "node ./bin/cli.js changelog",
+    "compact-changelog": "node ./bin/cli.js compact-changelog",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.4.0",
+    "cheerio": "^1.0.0",
+    "yaml": "^2.7.0"
+  }
+}
