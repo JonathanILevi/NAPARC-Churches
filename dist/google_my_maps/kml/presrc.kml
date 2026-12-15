@@ -22,7 +22,7 @@
       </Placemark>
       <Placemark>
         <name>Presbyterian Reformed Church (Chesley, ON)</name>
-        <address>Chesley, ON</address>
+        <address>135 1st Ave S, Chesley, ON N0G 1L0, Canada</address>
         <Style>
           <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -30,17 +30,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
           <Data name="Denom Acronym"><value>PresRC</value></Data>
-          <Data name="Address"><value>Chesley, ON</value></Data>
+          <Data name="Address"><value>135 1st Ave S, Chesley, ON N0G 1L0, Canada</value></Data>
           <Data name="Phone"><value>(519) 363-5278</value></Data>
           <Data name="Email"><value>ddgebbie@gmail.com</value></Data>
           <Data name="Website"><value>https://www.presbyterianreformed.org/presbyterian-reformed-church-chesley</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4619183202485443840&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-81.095289,44.29874,0</coordinates></Point>
+        <Point><coordinates>-81.094457,44.296781,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Presbyterian Reformed Church (Corbin City, NJ)</name>
-        <address>Corbin City, NJ</address>
+        <address>1870 NJ-50, Woodbine, NJ 08270</address>
         <Style>
           <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -48,16 +49,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
           <Data name="Denom Acronym"><value>PresRC</value></Data>
-          <Data name="Address"><value>Corbin City, NJ</value></Data>
+          <Data name="Address"><value>1870 NJ-50, Woodbine, NJ 08270</value></Data>
+          <Data name="Phone"><value>(609) 827-4939</value></Data>
           <Data name="Email"><value>prcofcorbincity@gmail.com</value></Data>
           <Data name="Website"><value>https://www.presbyterianreformed.org/corbin-city-nj</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=334419121987146986&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-74.755719,39.303448,0</coordinates></Point>
+        <Point><coordinates>-74.749937,39.280766,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Presbyterian Reformed Church (Des Moines, IA)</name>
-        <address>Des Moines, IA</address>
+        <address>6401 Merle Hay Rd., Johnston, IA 50131</address>
         <Style>
           <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -65,16 +68,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
           <Data name="Denom Acronym"><value>PresRC</value></Data>
-          <Data name="Address"><value>Des Moines, IA</value></Data>
+          <Data name="Address"><value>6401 Merle Hay Rd., Johnston, IA 50131</value></Data>
+          <Data name="Phone"><value>(515) 259-1846</value></Data>
           <Data name="Email"><value>trinity@presbyterianreformed.org</value></Data>
           <Data name="Website"><value>https://www.presbyterianreformed.org/desmoines-ia</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=3828789627826784056&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-93.624949,41.586865,0</coordinates></Point>
+        <Point><coordinates>-93.697593,41.676621,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Presbyterian Reformed Church (East Greenwich, RI)</name>
-        <address>East Greenwich, RI</address>
+        <address>1340 S County Trl, East Greenwich, RI 02818</address>
         <Style>
           <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -82,16 +87,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
           <Data name="Denom Acronym"><value>PresRC</value></Data>
-          <Data name="Address"><value>East Greenwich, RI</value></Data>
+          <Data name="Address"><value>1340 S County Trl, East Greenwich, RI 02818</value></Data>
+          <Data name="Phone"><value>(616) 816-7433</value></Data>
           <Data name="Email"><value>vincegebhart1@gmail.com</value></Data>
           <Data name="Website"><value>https://www.presbyterianreformed.org/ri</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=18266456476126788233&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-71.455891,41.660379,0</coordinates></Point>
+        <Point><coordinates>-71.497129,41.660148,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Presbyterian Reformed Church (King, NC)</name>
-        <address>King, NC</address>
+        <address>2473 Slate Rd, King, NC 27021</address>
         <Style>
           <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -99,17 +106,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
           <Data name="Denom Acronym"><value>PresRC</value></Data>
-          <Data name="Address"><value>King, NC</value></Data>
+          <Data name="Address"><value>2473 Slate Rd, King, NC 27021</value></Data>
           <Data name="Phone"><value>(336) 577-4661</value></Data>
           <Data name="Email"><value>jgeorge@providenceindustrial.com</value></Data>
           <Data name="Website"><value>https://www.presbyterianreformed.org/elkin-nc</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=12575903856397025917&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-80.359379,36.280557,0</coordinates></Point>
+        <Point><coordinates>-80.293356,36.297606,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Presbyterian Reformed Church (Stockton-on-Tees, UK)</name>
-        <address>Stockton-on-Tees, UK</address>
+        <address>The Bible Centre, Frederick St, Stockton-on-Tees TS18 2BF, UK</address>
         <Style>
           <IconStyle><color>ff485579</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -117,11 +125,12 @@
         <ExtendedData>
           <Data name="Denomination"><value>Presbyterian Reformed Church</value></Data>
           <Data name="Denom Acronym"><value>PresRC</value></Data>
-          <Data name="Address"><value>Stockton-on-Tees, UK</value></Data>
+          <Data name="Address"><value>The Bible Centre, Frederick St, Stockton-on-Tees TS18 2BF, UK</value></Data>
           <Data name="Website"><value>https://www.presbyterianreformed.org/stockton-uk</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=7307109787734814068&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-1.358491,54.554578,0</coordinates></Point>
+        <Point><coordinates>-1.31457,54.570844,0</coordinates></Point>
       </Placemark>
     </Folder>
   </Document>

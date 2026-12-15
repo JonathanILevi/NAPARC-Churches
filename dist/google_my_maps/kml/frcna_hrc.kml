@@ -6,7 +6,7 @@
       <name>FRCNA / HRC</name>
       <Placemark>
         <name>Abbotsford Free Reformed Church</name>
-        <address>3366 Mt. Lehman Rd., Abbotsford, British Columbia, V4X 2M9</address>
+        <address>3366 Mount Lehman Rd, Abbotsford, BC V2T 5S1, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -14,18 +14,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>3366 Mt. Lehman Rd., Abbotsford, British Columbia, V4X 2M9</value></Data>
-          <Data name="Mailing Address"><value>3366 Mt. Lehman Rd. Abbotsford BC V4X 2M9</value></Data>
+          <Data name="Address"><value>3366 Mount Lehman Rd, Abbotsford, BC V2T 5S1, Canada</value></Data>
           <Data name="Phone"><value>(778) 982-9102</value></Data>
           <Data name="Email"><value>clerk@abbotsford.frcna.org</value></Data>
-          <Data name="Website"><value>http://emmanuelfrc.org</value></Data>
+          <Data name="Website"><value>https://emmanuelfrc.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=3152108077753786860&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-122.380386,49.063569,0</coordinates></Point>
+        <Point><coordinates>-122.38038,49.06346,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Blackfalds Free Reformed Church</name>
-        <address>4709 Broadway Ave., Blackfalds, Alberta, T0M 0J0</address>
+        <address>4707 Broadway Ave, Blackfalds, AB T0M 0J0, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -33,16 +33,17 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>4709 Broadway Ave., Blackfalds, Alberta, T0M 0J0</value></Data>
-          <Data name="Mailing Address"><value>4707 Broadway Ave. Blackfalds AB T0M 0J0</value></Data>
+          <Data name="Address"><value>4707 Broadway Ave, Blackfalds, AB T0M 0J0, Canada</value></Data>
+          <Data name="Phone"><value>(403) 885-4780</value></Data>
           <Data name="Website"><value>https://www.facebook.com/LacombeFreeReformed/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=14564994870448082027&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-113.794993,52.376964,0</coordinates></Point>
+        <Point><coordinates>-113.795159,52.376919,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Bornholm Free Reformed Church</name>
-        <address>6082 Line 44 West Perth, Bornholm, Ontario, N0K 1A0</address>
+        <address>6082 Perth County Line 44, Mitchell, ON N0K 1N0, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -50,18 +51,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>6082 Line 44 West Perth, Bornholm, Ontario, N0K 1A0</value></Data>
-          <Data name="Mailing Address"><value>6082 Perth County Line 44 Mitchell ON N0K 1N0</value></Data>
+          <Data name="Address"><value>6082 Perth County Line 44, Mitchell, ON N0K 1N0, Canada</value></Data>
           <Data name="Phone"><value>(519) 619-1970</value></Data>
           <Data name="Email"><value>clerk@bornholm.frcna.org</value></Data>
-          <Data name="Website"><value>https://bornholmfrc.org</value></Data>
+          <Data name="Website"><value>http://www.bornholmfrc.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=16191651452063443696&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-81.12522,43.522951,0</coordinates></Point>
+        <Point><coordinates>-81.14858,43.534306,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Brantford Free Reformed Church</name>
-        <address>17 Patterson Ave., Brantford, Ontario, N3S 6W8</address>
+        <address>17 Patterson Ave, Brantford, ON N3S 6W8, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -69,18 +70,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>17 Patterson Ave., Brantford, Ontario, N3S 6W8</value></Data>
-          <Data name="Mailing Address"><value>17 Patterson Ave. Brantford ON N3S 6W8</value></Data>
+          <Data name="Address"><value>17 Patterson Ave, Brantford, ON N3S 6W8, Canada</value></Data>
           <Data name="Phone"><value>(519) 752-9019</value></Data>
           <Data name="Email"><value>clerk@brantford.frcna.org</value></Data>
-          <Data name="Website"><value>https://www.gracefrc.org</value></Data>
+          <Data name="Website"><value>http://gracefrc.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2692329730857973550&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-80.231667,43.146275,0</coordinates></Point>
+        <Point><coordinates>-80.230748,43.144735,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Calgary Free Reformed Church</name>
-        <address>2419 54th Ave. SW, Calgary, Alberta, T3E 1M2</address>
+        <address>2419 54 Ave SW, Calgary, AB T3E 1M3, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -88,18 +89,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>2419 54th Ave. SW, Calgary, Alberta, T3E 1M2</value></Data>
-          <Data name="Mailing Address"><value>2419 54th Ave. SE Calgary AB T3E 1M2</value></Data>
+          <Data name="Address"><value>2419 54 Ave SW, Calgary, AB T3E 1M3, Canada</value></Data>
           <Data name="Phone"><value>(403) 259-6591</value></Data>
           <Data name="Email"><value>clerk@calgary.frcna.org</value></Data>
-          <Data name="Website"><value>http://calgaryfrc.com</value></Data>
+          <Data name="Website"><value>http://www.calgaryfrc.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=6523560542880242953&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-114.115646,51.005005,0</coordinates></Point>
+        <Point><coordinates>-114.116042,51.004759,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Chatham Free Reformed Church</name>
-        <address>159 Gregory Dr. E, Chatham, Ontario, N7M 5L1</address>
+        <address>159 Gregory Dr E, Chatham, ON N7L 5J1, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -107,18 +108,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>159 Gregory Dr. E, Chatham, Ontario, N7M 5L1</value></Data>
-          <Data name="Mailing Address"><value>P.O. Box 844 Chatham ON N7M 5L1</value></Data>
+          <Data name="Address"><value>159 Gregory Dr E, Chatham, ON N7L 5J1, Canada</value></Data>
           <Data name="Phone"><value>(519) 354-3100</value></Data>
           <Data name="Email"><value>clerk@chatham.frcna.org</value></Data>
-          <Data name="Website"><value>https://livinghopefrc.com</value></Data>
+          <Data name="Website"><value>http://livinghopefrc.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=1527311094498064631&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-82.202072,42.43066,0</coordinates></Point>
+        <Point><coordinates>-82.204751,42.429962,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Chilliwack Free Reformed Church</name>
-        <address>45471 Yale Rd., Chilliwack, British Columbia, V2R 3Z8</address>
+        <address>45471 Yale Rd, Chilliwack, BC V2R 3Z8, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -126,17 +127,17 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>45471 Yale Rd., Chilliwack, British Columbia, V2R 3Z8</value></Data>
-          <Data name="Mailing Address"><value>45471 Yake Rd. Chiliwack BC V2R 4H3</value></Data>
+          <Data name="Address"><value>45471 Yale Rd, Chilliwack, BC V2R 3Z8, Canada</value></Data>
           <Data name="Phone"><value>(604) 795-2855</value></Data>
-          <Data name="Website"><value>https://www.chilliwackfrc.com</value></Data>
+          <Data name="Website"><value>http://www.chilliwackfrc.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=17328418953837278386&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-121.96524,49.14842,0</coordinates></Point>
+        <Point><coordinates>-121.965881,49.148485,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Dundas Free Reformed Church</name>
-        <address>253 Weirs Ln., Dundas, Ontario, L9H 5E1</address>
+        <address>253 Weirs Ln, Hamilton, ON L9H 5E1, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -144,15 +145,17 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>253 Weirs Ln., Dundas, Ontario, L9H 5E1</value></Data>
+          <Data name="Address"><value>253 Weirs Ln, Hamilton, ON L9H 5E1, Canada</value></Data>
+          <Data name="Phone"><value>(905) 628-8933</value></Data>
           <Data name="Website"><value>http://dundasfrc.ca/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=8078892718448710625&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-80.011871,43.267487,0</coordinates></Point>
+        <Point><coordinates>-80.013152,43.269924,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Fenwick Free Reformed Church</name>
-        <address>1075 Boyle Rd., Fenwick, Ontario, L0S 1C0</address>
+        <address>1075 Boyle Rd, Fenwick, ON L0S 1C0, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -160,18 +163,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>1075 Boyle Rd., Fenwick, Ontario, L0S 1C0</value></Data>
-          <Data name="Mailing Address"><value>P.O. Box 383 Fenwick ON L0S 1C0</value></Data>
+          <Data name="Address"><value>1075 Boyle Rd, Fenwick, ON L0S 1C0, Canada</value></Data>
           <Data name="Phone"><value>(905) 386-1134</value></Data>
           <Data name="Email"><value>zfrcfenwick@gmail.com</value></Data>
-          <Data name="Website"><value>https://zionfrc.org/</value></Data>
+          <Data name="Website"><value>http://www.zionfrc.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=11548824722306808725&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-79.412987,43.011703,0</coordinates></Point>
+        <Point><coordinates>-79.410635,43.022033,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grand Rapids Free Reformed Church</name>
-        <address>950 Ball Ave. NE, Grand Rapids, Michigan, 49503</address>
+        <address>950 Ball Ave NE, Grand Rapids, MI 49503</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -179,18 +182,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>950 Ball Ave. NE, Grand Rapids, Michigan, 49503</value></Data>
-          <Data name="Mailing Address"><value>950 Ball Ave. NE Grand Rapids MI 40503</value></Data>
+          <Data name="Address"><value>950 Ball Ave NE, Grand Rapids, MI 49503</value></Data>
           <Data name="Phone"><value>(616) 456-8473</value></Data>
           <Data name="Email"><value>clerk@grandrapids.frcna.org</value></Data>
-          <Data name="Website"><value>https://www.frcgrandrapids.org/</value></Data>
+          <Data name="Website"><value>http://www.frcgrandrapids.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=10963985172009765273&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-85.63002,42.978062,0</coordinates></Point>
+        <Point><coordinates>-85.629293,42.980491,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Hamilton Free Reformed Church</name>
-        <address>1114 Old Mohawk Rd., Ancaster, Ontario, L9G 3K9</address>
+        <address>1114 Old Mohawk Rd, West Mountain, ON L9G 3K9, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -198,18 +201,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>1114 Old Mohawk Rd., Ancaster, Ontario, L9G 3K9</value></Data>
-          <Data name="Mailing Address"><value>1114 Old Mohawk Rd. Ancaster ON L9G 3K9</value></Data>
+          <Data name="Address"><value>1114 Old Mohawk Rd, West Mountain, ON L9G 3K9, Canada</value></Data>
           <Data name="Phone"><value>(289) 426-1630</value></Data>
           <Data name="Email"><value>clerk@hamilton.frcna.org</value></Data>
-          <Data name="Website"><value>https://hamiltonfrc.com/</value></Data>
+          <Data name="Website"><value>http://hamiltonfrc.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2767284525052138359&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-79.942566,43.232662,0</coordinates></Point>
+        <Point><coordinates>-79.939482,43.231733,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Langley Free Reformed Church</name>
-        <address>20757 80th Ave., Langley, British Columbia, V2Y 1X6</address>
+        <address>20757 80 Ave, Langley Twp, BC V2Y 2A6, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -217,18 +220,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>20757 80th Ave., Langley, British Columbia, V2Y 1X6</value></Data>
-          <Data name="Mailing Address"><value>20757 - 80th Ave. Langley BC V2Y 1X6</value></Data>
+          <Data name="Address"><value>20757 80 Ave, Langley Twp, BC V2Y 2A6, Canada</value></Data>
           <Data name="Phone"><value>(604) 888-0316</value></Data>
           <Data name="Email"><value>dendekker.john.47@gmail.com</value></Data>
-          <Data name="Website"><value>http://www.freereformedchurchlangley.org/</value></Data>
+          <Data name="Website"><value>https://www.freereformedchurchlangley.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4543697962558896052&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-122.647339,49.148048,0</coordinates></Point>
+        <Point><coordinates>-122.646942,49.148472,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>London Free Reformed Church</name>
-        <address>1274 Tote Rd., London, Ontario, N6P 0C4</address>
+        <address>1274 Tote Rd, London, ON N6K 2K0, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -236,18 +239,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>1274 Tote Rd., London, Ontario, N6P 0C4</value></Data>
-          <Data name="Mailing Address"><value>1274 Tote Rd. London ON N6K 2K0</value></Data>
+          <Data name="Address"><value>1274 Tote Rd, London, ON N6K 2K0, Canada</value></Data>
           <Data name="Phone"><value>(226) 927-8627</value></Data>
           <Data name="Email"><value>benjamin.g.hicks@gmail.com</value></Data>
-          <Data name="Website"><value>https://www.londonfrc.com</value></Data>
+          <Data name="Website"><value>https://www.londonfrc.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4547059665741951916&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-81.370483,42.956059,0</coordinates></Point>
+        <Point><coordinates>-81.370936,42.958393,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Mitchell Free Reformed Church</name>
-        <address>6011 26 Line, Mitchell, Ontario, N0K 1N0</address>
+        <address>6011 26 Line, West Perth, ON N0K 1N0, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -255,18 +258,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>6011 26 Line, Mitchell, Ontario, N0K 1N0</value></Data>
-          <Data name="Mailing Address"><value>26 Line Mitchell ON N0K 1N0</value></Data>
+          <Data name="Address"><value>6011 26 Line, West Perth, ON N0K 1N0, Canada</value></Data>
           <Data name="Phone"><value>(519) 348-8322</value></Data>
           <Data name="Email"><value>clerk@mitchell.frcna.org</value></Data>
-          <Data name="Website"><value>https://www.mitchellfrc.com</value></Data>
+          <Data name="Website"><value>https://mitchellfrc.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=16151942094831897543&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-81.23805,43.420865,0</coordinates></Point>
+        <Point><coordinates>-81.238407,43.42092,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Monarch Free Reformed Church</name>
-        <address>314 Eastman Ave., Monarch, Alberta, T0L 1M0</address>
+        <address>AB-3A, Monarch, AB T0L 1M0, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -274,18 +277,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>314 Eastman Ave., Monarch, Alberta, T0L 1M0</value></Data>
-          <Data name="Mailing Address"><value>P.O. Box 10 Monarch AB T0L 1M0</value></Data>
+          <Data name="Address"><value>AB-3A, Monarch, AB T0L 1M0, Canada</value></Data>
           <Data name="Phone"><value>(403) 381-7770</value></Data>
           <Data name="Email"><value>clerk@monarch.frcna.org</value></Data>
-          <Data name="Website"><value>https://bethelfrc.ca</value></Data>
+          <Data name="Website"><value>https://www.bethelfrc.ca/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=902658203692824971&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-113.109978,49.801277,0</coordinates></Point>
+        <Point><coordinates>-113.109915,49.801218,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Oxford Free Reformed Church</name>
-        <address>284799 Pleasant Valley Rd., Norwich, Ontario, N0J 1P0</address>
+        <address>284799 Pleasant Valley Rd, Norwich, ON N0J 1P0, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -293,16 +296,17 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>284799 Pleasant Valley Rd., Norwich, Ontario, N0J 1P0</value></Data>
-          <Data name="Mailing Address"><value>P.O. Box 837 Norwich ON N0J 1P0</value></Data>
-          <Data name="Website"><value>https://oxfordfrc.com/</value></Data>
+          <Data name="Address"><value>284799 Pleasant Valley Rd, Norwich, ON N0J 1P0, Canada</value></Data>
+          <Data name="Phone"><value>(519) 290-1968</value></Data>
+          <Data name="Website"><value>http://oxfordfrc.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4049838811247160912&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-80.706759,42.956527,0</coordinates></Point>
+        <Point><coordinates>-80.706735,42.956542,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Picture Butte Free Reformed Church</name>
-        <address>112 4 St. S, Picture Butte, Alberta, T0K 1V0</address>
+        <address>112 4 St S, Picture Butte, AB T0K 1V0, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -310,18 +314,17 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>112 4 St. S, Picture Butte, Alberta, T0K 1V0</value></Data>
-          <Data name="Mailing Address"><value>253 Weirs Lane Dundas ON L9H 5E1</value></Data>
+          <Data name="Address"><value>112 4 St S, Picture Butte, AB T0K 1V0, Canada</value></Data>
           <Data name="Phone"><value>(905) 628-8933</value></Data>
           <Data name="Email"><value>clerk@dundas.frcna.org</value></Data>
-          <Data name="Website"><value>https://www.sermonaudio.com/source_about.asp?sourceid=bethelchurchplant</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=5207026749829503161&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-112.779834,49.874946,0</coordinates></Point>
+        <Point><coordinates>-112.780265,49.874566,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Pompton Plains Free Reformed Church</name>
-        <address>160 West Pkwy., Pompton Plains, New Jersey, 07444</address>
+        <address>160 West Pkwy, Pompton Plains, NJ 07444</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -329,18 +332,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>160 West Pkwy., Pompton Plains, New Jersey, 07444</value></Data>
-          <Data name="Mailing Address"><value>160 West Pkwy Pompton Plains NJ 0 7444</value></Data>
+          <Data name="Address"><value>160 West Pkwy, Pompton Plains, NJ 07444</value></Data>
           <Data name="Phone"><value>(973) 248-8500</value></Data>
           <Data name="Email"><value>clerk@pomptonplains.frcna.org</value></Data>
-          <Data name="Website"><value>https://www.frcpp.org</value></Data>
+          <Data name="Website"><value>http://www.frcpp.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2051029086658397560&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-74.31744,40.987172,0</coordinates></Point>
+        <Point><coordinates>-74.309616,40.969924,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Powassan Free Reformed Church</name>
-        <address>(please check website for current location), Powassan, Ontario, P0H 1Z0</address>
+        <address>462 Main St, Powassan, ON P0H 1Z0, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -348,17 +351,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>(please check website for current location), Powassan, Ontario, P0H 1Z0</value></Data>
+          <Data name="Address"><value>462 Main St, Powassan, ON P0H 1Z0, Canada</value></Data>
           <Data name="Phone"><value>(705) 724-5070</value></Data>
           <Data name="Email"><value>vandood@frcna.org</value></Data>
-          <Data name="Website"><value>https://hopereformed.ca/</value></Data>
+          <Data name="Website"><value>https://www.powassanunitedchurch.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=9858861310514685164&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-79.361115,46.081447,0</coordinates></Point>
+        <Point><coordinates>-79.361236,46.082588,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. George Free Reformed Church</name>
-        <address>269 St. George Rd., St. George, Ontario, N0E 1N0</address>
+        <address>9 Beverly St E, St George, ON N0E 1N0, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -366,18 +370,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>269 St. George Rd., St. George, Ontario, N0E 1N0</value></Data>
-          <Data name="Mailing Address"><value>P.O. Box 534 St. George ON N0E 1N0</value></Data>
+          <Data name="Address"><value>9 Beverly St E, St George, ON N0E 1N0, Canada</value></Data>
           <Data name="Phone"><value>(519) 448-4747</value></Data>
           <Data name="Email"><value>clerk@stgeorge.frcna.org</value></Data>
-          <Data name="Website"><value>http://stgeorgefrc.org/</value></Data>
+          <Data name="Website"><value>https://www.stgeorgeunitedchurch.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=16291161239222233237&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-80.256741,43.254126,0</coordinates></Point>
+        <Point><coordinates>-80.252356,43.245876,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Thomas Free Reformed Church</name>
-        <address>145 St. George St., St. Thomas, Ontario, N5P 2M3</address>
+        <address>145 St George St, St Thomas, ON N5P 2M3, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -385,18 +389,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>145 St. George St., St. Thomas, Ontario, N5P 2M3</value></Data>
-          <Data name="Mailing Address"><value>145 St. George St. St. Thomas ON N5P 2M3</value></Data>
+          <Data name="Address"><value>145 St George St, St Thomas, ON N5P 2M3, Canada</value></Data>
           <Data name="Phone"><value>(519) 631-6800</value></Data>
           <Data name="Email"><value>clerk@stthomas.frcna.org</value></Data>
           <Data name="Website"><value>http://stthomasfrc.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=7767805724058379478&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-81.203706,42.792215,0</coordinates></Point>
+        <Point><coordinates>-81.203704,42.791118,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Vineland Free Reformed Church</name>
-        <address>3685 King St., Vineland, Ontario, L0R 2C0</address>
+        <address>3685 King St, Vineland, ON L0R 2C0, Canada</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -404,18 +408,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>3685 King St., Vineland, Ontario, L0R 2C0</value></Data>
-          <Data name="Mailing Address"><value>3685 King St. Vineland ON L0R 2C0</value></Data>
+          <Data name="Address"><value>3685 King St, Vineland, ON L0R 2C0, Canada</value></Data>
           <Data name="Phone"><value>(905) 562-4521</value></Data>
           <Data name="Email"><value>clerk@vineland.frcna.org</value></Data>
-          <Data name="Website"><value>http://vinelandfrc.org/</value></Data>
+          <Data name="Website"><value>http://www.vinelandfrc.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=241062871761413941&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-79.406798,43.155937,0</coordinates></Point>
+        <Point><coordinates>-79.408177,43.156529,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Wyoming Free Reformed Church</name>
-        <address>1620 52nd St. SW, Wyoming, Michigan, 49519</address>
+        <address>1620 52nd St SW, Wyoming, MI 49519</address>
         <Style>
           <IconStyle><color>ffb0279c</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -423,11 +427,12 @@
         <ExtendedData>
           <Data name="Denomination"><value>Free Reformed Churches of North America</value></Data>
           <Data name="Denom Acronym"><value>FRCNA</value></Data>
-          <Data name="Address"><value>1620 52nd St. SW, Wyoming, Michigan, 49519</value></Data>
+          <Data name="Address"><value>1620 52nd St SW, Wyoming, MI 49519</value></Data>
           <Data name="Website"><value>https://redeemerfrc.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4008420340503668973&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-85.70447,42.86978,0</coordinates></Point>
+        <Point><coordinates>-85.704905,42.868854,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Bradenton, Florida Heritage Reformed Congregation</name>
@@ -442,14 +447,13 @@
           <Data name="Address"><value>415 49th St E, Palmetto, FL 34221</value></Data>
           <Data name="Phone"><value>616-608-5464</value></Data>
           <Data name="Email"><value>makelderman@gmail.com</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
         </ExtendedData>
         <Point><coordinates>-82.559826,27.557952,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Bradford, Ontario Heritage Reformed Congregation</name>
-        <address>Bradford, Ontario</address>
+        <address>55 Forhan Ave, Newmarket, ON L3Y 8X6, Canada</address>
         <Style>
           <IconStyle><color>ffc868ba</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -457,17 +461,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Heritage Reformed Congregations</value></Data>
           <Data name="Denom Acronym"><value>HRC</value></Data>
-          <Data name="Address"><value>Bradford, Ontario</value></Data>
+          <Data name="Address"><value>55 Forhan Ave, Newmarket, ON L3Y 8X6, Canada</value></Data>
           <Data name="Phone"><value>905-539-4510</value></Data>
           <Data name="Email"><value>overbeek610@gmail.com</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
+          <Data name="Website"><value>http://www.heritagereformedgta.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=1263456123794993070&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-79.556013,44.117126,0</coordinates></Point>
+        <Point><coordinates>-79.429443,44.064246,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Burgessville, Ontario Heritage Reformed Congregation</name>
-        <address>Burgessville, Ontario</address>
+        <address>685 Main St S, Burgessville, ON N0J 1C0, Canada</address>
         <Style>
           <IconStyle><color>ffc868ba</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -475,17 +480,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Heritage Reformed Congregations</value></Data>
           <Data name="Denom Acronym"><value>HRC</value></Data>
-          <Data name="Address"><value>Burgessville, Ontario</value></Data>
+          <Data name="Address"><value>685 Main St S, Burgessville, ON N0J 1C0, Canada</value></Data>
           <Data name="Phone"><value>519-424-3066</value></Data>
           <Data name="Email"><value>clerk@hnrc.ca</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
+          <Data name="Website"><value>https://heritagereformed.church/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=6364284258341852126&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-80.653369,43.023787,0</coordinates></Point>
+        <Point><coordinates>-80.6516,43.01774,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Chilliwack, British Columbia Heritage Reformed Congregation</name>
-        <address>Chilliwack, British Columbia</address>
+        <address>46336 First Ave, Chilliwack, BC V2P 1W7, Canada</address>
         <Style>
           <IconStyle><color>ffc868ba</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -493,13 +499,14 @@
         <ExtendedData>
           <Data name="Denomination"><value>Heritage Reformed Congregations</value></Data>
           <Data name="Denom Acronym"><value>HRC</value></Data>
-          <Data name="Address"><value>Chilliwack, British Columbia</value></Data>
+          <Data name="Address"><value>46336 First Ave, Chilliwack, BC V2P 1W7, Canada</value></Data>
           <Data name="Phone"><value>604-798-7114</value></Data>
           <Data name="Email"><value>clerkhrcchwk@gmail.com</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
+          <Data name="Website"><value>http://www.chilliwackhrc.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=15637732880362301907&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-121.95255,49.170979,0</coordinates></Point>
+        <Point><coordinates>-121.942217,49.168534,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Conway, Arkansas Heritage Reformed Congregation</name>
@@ -514,10 +521,11 @@
           <Data name="Address"><value>701 Garland St, Conway, AR 72032</value></Data>
           <Data name="Phone"><value>501-314-2591</value></Data>
           <Data name="Email"><value>pastor.lipsy@gmail.com</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
+          <Data name="Website"><value>https://conwayreformed.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=16787509620060873585&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-92.434583,35.093535,0</coordinates></Point>
+        <Point><coordinates>-92.434885,35.093375,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grand Rapids, Michigan Heritage Reformed Congregation</name>
@@ -532,14 +540,15 @@
           <Data name="Address"><value>540 Crescent St NE, Grand Rapids, MI 49503</value></Data>
           <Data name="Phone"><value>(616) 427-1996</value></Data>
           <Data name="Email"><value>admin@hrcgr.org</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
+          <Data name="Website"><value>http://www.heritagereformedgr.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4862286794373125389&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-85.655946,42.968823,0</coordinates></Point>
+        <Point><coordinates>-85.655505,42.96845,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Harrison, Arkansas Heritage Reformed Congregation</name>
-        <address>6911 Highway 62 East, Harrison, Arkansas 72601</address>
+        <address>6911 Hwy 62 E, Harrison, AR 72601</address>
         <Style>
           <IconStyle><color>ffc868ba</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -547,17 +556,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Heritage Reformed Congregations</value></Data>
           <Data name="Denom Acronym"><value>HRC</value></Data>
-          <Data name="Address"><value>6911 Highway 62 East, Harrison, Arkansas 72601</value></Data>
+          <Data name="Address"><value>6911 Hwy 62 E, Harrison, AR 72601</value></Data>
           <Data name="Phone"><value>870-280-9218</value></Data>
           <Data name="Email"><value>terreth.klaver@gmail.com</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
+          <Data name="Website"><value>https://www.thereformedchurch.net/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=299201049262262145&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-93.007195,36.207517,0</coordinates></Point>
+        <Point><coordinates>-93.007214,36.207613,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Hull, Iowa Heritage Reformed Congregation</name>
-        <address>1204 3rd St, Hull, Iowa 51239</address>
+        <address>1204 3rd St, Hull, IA 51239</address>
         <Style>
           <IconStyle><color>ffc868ba</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -565,17 +575,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Heritage Reformed Congregations</value></Data>
           <Data name="Denom Acronym"><value>HRC</value></Data>
-          <Data name="Address"><value>1204 3rd St, Hull, Iowa 51239</value></Data>
+          <Data name="Address"><value>1204 3rd St, Hull, IA 51239</value></Data>
           <Data name="Phone"><value>712-439-1630</value></Data>
           <Data name="Email"><value>Johnz@zomertrucks.com</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
+          <Data name="Website"><value>https://hullhrc.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=14140201223638656702&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-96.130759,43.190616,0</coordinates></Point>
+        <Point><coordinates>-96.130666,43.190459,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Jordan, Ontario Heritage Reformed Congregation</name>
-        <address>4171 Fifteenth St., Jordan, Ontario L0R 1S0</address>
+        <address>4171 Fifteenth St, Jordan Station, ON L0R 1S0, Canada</address>
         <Style>
           <IconStyle><color>ffc868ba</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -583,17 +594,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Heritage Reformed Congregations</value></Data>
           <Data name="Denom Acronym"><value>HRC</value></Data>
-          <Data name="Address"><value>4171 Fifteenth St., Jordan, Ontario L0R 1S0</value></Data>
+          <Data name="Address"><value>4171 Fifteenth St, Jordan Station, ON L0R 1S0, Canada</value></Data>
           <Data name="Phone"><value>905-892-6391</value></Data>
           <Data name="Email"><value>hrcjordanclerk@gmail.com</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
+          <Data name="Website"><value>http://www.hrcj.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2530056087842596106&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-79.348374,43.136777,0</coordinates></Point>
+        <Point><coordinates>-79.349486,43.16582,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Kinnelon, New Jersey Heritage Reformed Congregation</name>
-        <address>Kinnelon, New Jersey</address>
+        <address>129 Boonton Ave, Kinnelon, NJ 07405</address>
         <Style>
           <IconStyle><color>ffc868ba</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -601,17 +613,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Heritage Reformed Congregations</value></Data>
           <Data name="Denom Acronym"><value>HRC</value></Data>
-          <Data name="Address"><value>Kinnelon, New Jersey</value></Data>
+          <Data name="Address"><value>129 Boonton Ave, Kinnelon, NJ 07405</value></Data>
           <Data name="Phone"><value>(616) 264-2193</value></Data>
           <Data name="Email"><value>welcome@hrcnj.org</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
+          <Data name="Website"><value>http://hrcnj.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=16608997595540405493&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-74.367096,41.001764,0</coordinates></Point>
+        <Point><coordinates>-74.354018,40.970113,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Plymouth, Wisconsin Heritage Reformed Congregation</name>
-        <address>1419 Roberts Place, Plymouth, Wisconsin 53073</address>
+        <address>1419 Roberts Pl, Plymouth, WI 53073</address>
         <Style>
           <IconStyle><color>ffc868ba</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -619,13 +632,14 @@
         <ExtendedData>
           <Data name="Denomination"><value>Heritage Reformed Congregations</value></Data>
           <Data name="Denom Acronym"><value>HRC</value></Data>
-          <Data name="Address"><value>1419 Roberts Place, Plymouth, Wisconsin 53073</value></Data>
+          <Data name="Address"><value>1419 Roberts Pl, Plymouth, WI 53073</value></Data>
           <Data name="Phone"><value>920-894-2394</value></Data>
           <Data name="Email"><value>mngplants@tcei.com</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
+          <Data name="Website"><value>http://www.plymouthhrc.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2661490959660315427&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-87.963261,43.745842,0</coordinates></Point>
+        <Point><coordinates>-87.962693,43.745497,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Tillsonburg, Ontario Heritage Reformed Congregation</name>
@@ -640,8 +654,9 @@
           <Data name="Address"><value>Tillsonburg, Ontario</value></Data>
           <Data name="Phone"><value>(226) 231-8619</value></Data>
           <Data name="Email"><value>clerk@hopereformedtillsonburg.com</value></Data>
-          <Data name="Website"><value>https://www.mukhanyo.ac.za/</value></Data>
+          <Data name="Website"><value>https://www.hopereformedtillsonburg.com</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2805963819103256031&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
         <Point><coordinates>-80.726501,42.859494,0</coordinates></Point>
       </Placemark>

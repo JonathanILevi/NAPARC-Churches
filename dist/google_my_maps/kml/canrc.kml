@@ -1,0 +1,1370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>CanRC / AmerRC</name>
+    <Folder>
+      <name>CanRC / AmerRC</name>
+      <Placemark>
+        <name>Abbotsford Canadian Reformed Church</name>
+        <address>33947 King Rd, Abbotsford, BC V2S 7M7, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific East</value></Data>
+          <Data name="Address"><value>33947 King Rd, Abbotsford, BC V2S 7M7, Canada</value></Data>
+          <Data name="Phone"><value>(604) 859-8460</value></Data>
+          <Data name="Email"><value>clerk@abbotsfordchurch.com</value></Data>
+          <Data name="Website"><value>http://www.abbotsfordchurch.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=3523422697278850534&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.282403,49.031849,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aldergrove Canadian Reformed Church</name>
+        <address>26655 24 Ave, Aldergrove, BC V4W 2X9, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific East</value></Data>
+          <Data name="Address"><value>26655 24 Ave, Aldergrove, BC V4W 2X9, Canada</value></Data>
+          <Data name="Phone"><value>(604) 200-5927</value></Data>
+          <Data name="Website"><value>https://aldergrovechurch.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=13259825262624624490&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.485008,49.046533,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ambassador Canadian Reformed Church</name>
+        <address>116 3 Ave S, Niverville, MB R0A 0A1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Manitoba</value></Data>
+          <Data name="Address"><value>116 3 Ave S, Niverville, MB R0A 0A1, Canada</value></Data>
+          <Data name="Phone"><value>(204) 408-3466</value></Data>
+          <Data name="Email"><value>pastor.ambassador@gmail.com</value></Data>
+          <Data name="Website"><value>https://www.ambassador-canrc.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=925719143632098871&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-97.042355,49.602759,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ancaster Canadian Reformed Church</name>
+        <address>575 Shaver Rd, Hamilton, ON L9G 3K9, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Ontario West</value></Data>
+          <Data name="Address"><value>575 Shaver Rd, Hamilton, ON L9G 3K9, Canada</value></Data>
+          <Data name="Phone"><value>(905) 304-1114</value></Data>
+          <Data name="Email"><value>clerk@ancasterchurch.on.ca</value></Data>
+          <Data name="Website"><value>https://ancasterchurch.on.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=15721077045627999849&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.011279,43.195986,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Arthur Canadian Reformed Church</name>
+        <address>Arthur, ON N0G 1A0, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Northern Ontario</value></Data>
+          <Data name="Address"><value>Arthur, ON N0G 1A0, Canada</value></Data>
+          <Data name="Email"><value>arthurcanrefclerk@gmail.com</value></Data>
+          <Data name="Website"><value>https://arthurchurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4278041785556935282&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.536121,43.834399,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Attercliffe Canadian Reformed Church</name>
+        <address>85948 Canboro Rd, Dunnville, ON N1A 2W1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Niagara</value></Data>
+          <Data name="Address"><value>85948 Canboro Rd, Dunnville, ON N1A 2W1, Canada</value></Data>
+          <Data name="Phone"><value>(800) 282-1376</value></Data>
+          <Data name="Email"><value>attercliffecanrchomemission@gmail.com</value></Data>
+          <Data name="Website"><value>https://www.attercliffechurch.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=6631498665009564439&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.577459,42.992521,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Barrhead Canadian Reformed Church</name>
+        <address>6105 43 St, Barrhead, AB T7N 1J8, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Alberta</value></Data>
+          <Data name="Address"><value>6105 43 St, Barrhead, AB T7N 1J8, Canada</value></Data>
+          <Data name="Phone"><value>(780) 674-4660</value></Data>
+          <Data name="Email"><value>clerkbarrheadcanrc@gmail.com</value></Data>
+          <Data name="Website"><value>http://barrheadcanrc.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=137958555926206830&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-114.389255,54.130855,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bethel Canadian Reformed Church</name>
+        <address>11251 Bayview Ave, Richmond Hill, ON L4S 1L8, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Central Ontario</value></Data>
+          <Data name="Address"><value>11251 Bayview Ave, Richmond Hill, ON L4S 1L8, Canada</value></Data>
+          <Data name="Phone"><value>(905) 884-3298</value></Data>
+          <Data name="Email"><value>clerk@toronto.canrc.org</value></Data>
+          <Data name="Website"><value>http://bethelchurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=10602103309501781476&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.421944,43.905435,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Blessings Christian Church</name>
+        <address>115 Stanley Ave, Hamilton, ON L8P 2L5, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Central Ontario</value></Data>
+          <Data name="Address"><value>115 Stanley Ave, Hamilton, ON L8P 2L5, Canada</value></Data>
+          <Data name="Phone"><value>(905) 912-0458</value></Data>
+          <Data name="Email"><value>info@blessingshamilton.ca</value></Data>
+          <Data name="Website"><value>http://www.blessingshamilton.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=1341361883267252908&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.887863,43.25161,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Calgary Canadian Reformed Church</name>
+        <address>18 Hart Estates Blvd, Calgary, AB T1X 0L3, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Alberta</value></Data>
+          <Data name="Address"><value>18 Hart Estates Blvd, Calgary, AB T1X 0L3, Canada</value></Data>
+          <Data name="Phone"><value>(403) 477-1352</value></Data>
+          <Data name="Email"><value>clerk@calgarycanrc.com</value></Data>
+          <Data name="Website"><value>https://calgarycanrc.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=12602612176901100045&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-113.865815,51.058156,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Canadian Reformed Church of Carman East</name>
+        <address>112 4 Ave SE, Carman, MB R1N 1J9, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Manitoba</value></Data>
+          <Data name="Address"><value>112 4 Ave SE, Carman, MB R1N 1J9, Canada</value></Data>
+          <Data name="Phone"><value>(204) 745-6950</value></Data>
+          <Data name="Email"><value>carmaneastclerk@gmail.com</value></Data>
+          <Data name="Website"><value>http://www.carmaneastreformed.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=16160571097778262774&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-97.996108,49.502005,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Canadian Reformed Church of Carman West</name>
+        <address>210 4 Ave NW, Carman, MB R0G 0J0, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Manitoba</value></Data>
+          <Data name="Address"><value>210 4 Ave NW, Carman, MB R0G 0J0, Canada</value></Data>
+          <Data name="Phone"><value>(204) 745-6927</value></Data>
+          <Data name="Website"><value>http://www.carmanwestreformed.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=10918980486371559439&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-98.013797,49.513005,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Canadian Reformed Church of Elora</name>
+        <address>6674 County Road 7, Elora, ON N0B 1S0, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Northern Ontario</value></Data>
+          <Data name="Address"><value>6674 County Road 7, Elora, ON N0B 1S0, Canada</value></Data>
+          <Data name="Phone"><value>(519) 846-2262</value></Data>
+          <Data name="Email"><value>clerk@elorachurch.com</value></Data>
+          <Data name="Website"><value>http://elorachurch.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=10804083507067214477&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.454457,43.694516,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Chilliwack Canadian Reformed Church</name>
+        <address>49379 Chilliwack Central Rd, Chilliwack, BC V2P 6J1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific East</value></Data>
+          <Data name="Address"><value>49379 Chilliwack Central Rd, Chilliwack, BC V2P 6J1, Canada</value></Data>
+          <Data name="Phone"><value>(604) 755-7108</value></Data>
+          <Data name="Website"><value>http://www.canadianreformedchurchchilliwack.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=14665029913543877498&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-121.858333,49.161944,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Cloverdale Canadian Reformed Church</name>
+        <address>17473 60 Ave, Surrey, BC V3S 1T8, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific West</value></Data>
+          <Data name="Address"><value>17473 60 Ave, Surrey, BC V3S 1T8, Canada</value></Data>
+          <Data name="Phone"><value>(604) 574-5723</value></Data>
+          <Data name="Email"><value>clerk@cloverdalecanrc.org</value></Data>
+          <Data name="Website"><value>http://cloverdalecanrc.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=17147349791132842938&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.739147,49.111664,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Coaldale Canadian Reformed Church</name>
+        <address>2705 21st Ave, Coaldale, AB T1M 0C1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Alberta</value></Data>
+          <Data name="Address"><value>2705 21st Ave, Coaldale, AB T1M 0C1, Canada</value></Data>
+          <Data name="Phone"><value>(403) 345-3055</value></Data>
+          <Data name="Website"><value>https://coaldalecanrc.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=17134876292796956451&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-112.639452,49.724163,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Cornerstone Canadian Reformed Church</name>
+        <address>353 Stone Church Rd E, Hamilton, ON L9B 1B1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Ontario West</value></Data>
+          <Data name="Address"><value>353 Stone Church Rd E, Hamilton, ON L9B 1B1, Canada</value></Data>
+          <Data name="Phone"><value>(905) 383-6192</value></Data>
+          <Data name="Email"><value>clerk@cornerstonehamilton.ca</value></Data>
+          <Data name="Website"><value>https://cornerstonehamilton.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2543395191896754827&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.873121,43.207387,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Covenant Canadian Reformed Church</name>
+        <address>480 Woolverton Rd, Grimsby, ON L0R 1M0, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Niagara</value></Data>
+          <Data name="Address"><value>480 Woolverton Rd, Grimsby, ON L0R 1M0, Canada</value></Data>
+          <Data name="Phone"><value>(905) 945-5210</value></Data>
+          <Data name="Email"><value>clerk@grassiechurch.ca</value></Data>
+          <Data name="Website"><value>https://grassiechurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4357547207701771950&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.61564,43.157551,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Devon Canadian Reformed Church</name>
+        <address>21112 35 Ave NW, Edmonton, AB T6M 2P6, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Alberta</value></Data>
+          <Data name="Address"><value>21112 35 Ave NW, Edmonton, AB T6M 2P6, Canada</value></Data>
+          <Data name="Phone"><value>(780) 444-5151</value></Data>
+          <Data name="Email"><value>clerk@devoncanrc.ca</value></Data>
+          <Data name="Website"><value>https://devoncanrc.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=936202614560614692&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-113.68356,53.469098,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dunnville East Canadian Reformed Church</name>
+        <address>109 Inman Rd, Dunnville, ON N1A 2X1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Niagara</value></Data>
+          <Data name="Address"><value>109 Inman Rd, Dunnville, ON N1A 2X1, Canada</value></Data>
+          <Data name="Phone"><value>(289) 369-0589</value></Data>
+          <Data name="Email"><value>dunnvilleclerk@gmail.com</value></Data>
+          <Data name="Website"><value>https://east.dunnvillecanrc.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=1829039480770942166&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.58535,42.90837,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dunnville West Canadian Reformed Church</name>
+        <address>109 Inman Rd, Dunnville, ON N1A 2X1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Niagara</value></Data>
+          <Data name="Address"><value>109 Inman Rd, Dunnville, ON N1A 2X1, Canada</value></Data>
+          <Data name="Phone"><value>(289) 369-0589</value></Data>
+          <Data name="Email"><value>dunnvillewestclerk@gmail.com</value></Data>
+          <Data name="Website"><value>https://east.dunnvillecanrc.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=1829039480770942166&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.58535,42.90837,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Eben-Ezer Canadian Reformed Church</name>
+        <address>483 McNaughton Ave E, Chatham, ON N7L 5C4, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Ontario West</value></Data>
+          <Data name="Address"><value>483 McNaughton Ave E, Chatham, ON N7L 5C4, Canada</value></Data>
+          <Data name="Phone"><value>(519) 352-1914</value></Data>
+          <Data name="Email"><value>ebenezerchatham@gmail.com</value></Data>
+          <Data name="Website"><value>http://www.chatham-ebenezer.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=8448307955235431994&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-82.183858,42.426894,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Elm Creek Canadian Reformed Church</name>
+        <address>101 Church Ave, Elm Creek, MB R0G 0N0, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Manitoba</value></Data>
+          <Data name="Address"><value>101 Church Ave, Elm Creek, MB R0G 0N0, Canada</value></Data>
+          <Data name="Phone"><value>(905) 746-3006</value></Data>
+          <Data name="Email"><value>elmcreekclerk@gmail.com</value></Data>
+          <Data name="Website"><value>http://www.elmcreekreformed.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=319111460733849557&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-97.998722,49.675821,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Emmanuel Canadian Reformed Church</name>
+        <address>8037 ON-7, Guelph/Eramosa, ON N1H 6H8, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Northern Ontario</value></Data>
+          <Data name="Address"><value>8037 ON-7, Guelph/Eramosa, ON N1H 6H8, Canada</value></Data>
+          <Data name="Phone"><value>(519) 836-2270</value></Data>
+          <Data name="Website"><value>https://emmanuelguelph.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=7352602804475502023&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.182269,43.584119,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Fellowship Church</name>
+        <address>3422 New St, Burlington, ON L7N 1N3, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Central Ontario</value></Data>
+          <Data name="Address"><value>3422 New St, Burlington, ON L7N 1N3, Canada</value></Data>
+          <Data name="Email"><value>info@fellowshipchurch.ca</value></Data>
+          <Data name="Website"><value>https://www.fellowshipchurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=9374080683808702917&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.772336,43.349331,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Fergus North Canadian Reformed Church</name>
+        <address>6534 First Line, Fergus, ON N1M 2W4, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Northern Ontario</value></Data>
+          <Data name="Address"><value>6534 First Line, Fergus, ON N1M 2W4, Canada</value></Data>
+          <Data name="Phone"><value>(519) 362-0115</value></Data>
+          <Data name="Email"><value>clerkoffergusnorth@gmail.com</value></Data>
+          <Data name="Website"><value>http://www.fergusnorth.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=3474319422239754145&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.373793,43.728713,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Grace Canadian Reformed Church</name>
+        <address>10301 Creditview Rd, Brampton, ON L7A 0W5, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Northern Ontario</value></Data>
+          <Data name="Address"><value>10301 Creditview Rd, Brampton, ON L7A 0W5, Canada</value></Data>
+          <Data name="Phone"><value>(905) 459-4511</value></Data>
+          <Data name="Website"><value>http://www.gracebrampton.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=8249502716290697928&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.827033,43.681984,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Grace Canadian Reformed Church</name>
+        <address>27968 Kerwood Rd, Adelaide Metcalfe, ON N0M 2B0, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Ontario West</value></Data>
+          <Data name="Address"><value>27968 Kerwood Rd, Adelaide Metcalfe, ON N0M 2B0, Canada</value></Data>
+          <Data name="Phone"><value>(519) 247-1106</value></Data>
+          <Data name="Email"><value>janssens@brktel.on.ca</value></Data>
+          <Data name="Website"><value>https://canrc.org/churches/kerwood-grace</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=804186351099139052&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-81.743106,42.95456,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Grace Canadian Reformed Church</name>
+        <address>730 Pandora Ave W, Winnipeg, MB R2C 2Y2, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Manitoba</value></Data>
+          <Data name="Address"><value>730 Pandora Ave W, Winnipeg, MB R2C 2Y2, Canada</value></Data>
+          <Data name="Phone"><value>(204) 661-6970</value></Data>
+          <Data name="Website"><value>http://gracecanrc.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=5808433834198928604&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-97.024885,49.893188,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Grand Rapids American Reformed Church</name>
+        <address>3169 68th St SE, Caledonia, MI 49316</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>AmerRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Ontario West</value></Data>
+          <Data name="Address"><value>3169 68th St SE, Caledonia, MI 49316</value></Data>
+          <Data name="Phone"><value>(616) 698-6360</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=15122329726156836540&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-85.58548,42.841423,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Grand Valley Canadian Reformed Church</name>
+        <address>Grand Valley, ON L9W 5R1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Northern Ontario</value></Data>
+          <Data name="Address"><value>Grand Valley, ON L9W 5R1, Canada</value></Data>
+          <Data name="Phone"><value>(289) 700-8700</value></Data>
+          <Data name="Website"><value>http://www.grandvalley.church/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=13181038392562416608&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.317398,43.905209,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Hope Canadian Reformed Church</name>
+        <address>330 Station St, Smithville, ON L0R 2A0, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Niagara</value></Data>
+          <Data name="Address"><value>330 Station St, Smithville, ON L0R 2A0, Canada</value></Data>
+          <Data name="Phone"><value>(905) 957-3204</value></Data>
+          <Data name="Website"><value>http://www.smithvillecanrc.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=8869347477963866370&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.543415,43.104978,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Hope Canadian Reformed Church</name>
+        <address>County of Barrhead No. 11, AB T7N 0C1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Alberta</value></Data>
+          <Data name="Address"><value>County of Barrhead No. 11, AB T7N 0C1, Canada</value></Data>
+          <Data name="Phone"><value>(780) 674-4660</value></Data>
+          <Data name="Email"><value>clerkneerlandiasouthcanrc@gmail.com</value></Data>
+          <Data name="Website"><value>http://hopeneerlandia.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=443905502692469022&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-114.378067,54.260532,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Houston Canadian Reformed Church</name>
+        <address>3797 Omineca Crescent, Houston, BC V0J 1Z2, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific West</value></Data>
+          <Data name="Address"><value>3797 Omineca Crescent, Houston, BC V0J 1Z2, Canada</value></Data>
+          <Data name="Phone"><value>(250) 845-2145</value></Data>
+          <Data name="Website"><value>http://www.canrc.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=9153427556491090590&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-126.633764,54.398823,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Immanuel Canadian Reformed Church</name>
+        <address>5280 Edgemont Blvd NW, Edmonton, AB T6M 2P6, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Alberta</value></Data>
+          <Data name="Address"><value>5280 Edgemont Blvd NW, Edmonton, AB T6M 2P6, Canada</value></Data>
+          <Data name="Phone"><value>(780) 444-5151</value></Data>
+          <Data name="Email"><value>info@edmontonimmanuel.ca</value></Data>
+          <Data name="Website"><value>https://www.edmontonimmanuel.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=1482821563876881585&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-113.683718,53.469063,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Jubilee Church</name>
+        <address>1061 Pinecrest Rd, Ottawa, ON K2B 6B7, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Central Ontario</value></Data>
+          <Data name="Address"><value>1061 Pinecrest Rd, Ottawa, ON K2B 6B7, Canada</value></Data>
+          <Data name="Website"><value>http://www.jubileechurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4514307560363054764&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-75.790044,45.351497,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Langley Canadian Reformed Church</name>
+        <address>21804 52 Ave, Langley, BC V2Y 1L3, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific West</value></Data>
+          <Data name="Address"><value>21804 52 Ave, Langley, BC V2Y 1L3, Canada</value></Data>
+          <Data name="Phone"><value>(604) 530-7612</value></Data>
+          <Data name="Email"><value>office@langleycanrc.org</value></Data>
+          <Data name="Website"><value>http://www.langleycanrc.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=7525539094898466778&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.619041,49.096119,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Living Hope Canadian Reformed Church</name>
+        <address>Bellstone Christian School 6025 White Church Road Mount Hope, Ontario Canada L0R 1W0 Parking is off Nebo Road. The entrance used on Sundays is through the long parking lot at the back of the school near the gym.</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Ontario West</value></Data>
+          <Data name="Address"><value>Bellstone Christian School 6025 White Church Road Mount Hope, Ontario Canada L0R 1W0 Parking is off Nebo Road. The entrance used on Sundays is through the long parking lot at the back of the school near the gym.</value></Data>
+          <Data name="Website"><value>https://www.livinghopecaledonia.ca</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.865415,43.13203,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Living Light Canadian Reformed Church</name>
+        <address>10 Mountain St, Grimsby, ON L3M 3J6, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Niagara</value></Data>
+          <Data name="Address"><value>10 Mountain St, Grimsby, ON L3M 3J6, Canada</value></Data>
+          <Data name="Phone"><value>(289) 797-1035</value></Data>
+          <Data name="Website"><value>https://www.livinglightgrimsby.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=11747701732112335801&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.56311,43.193251,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Living Word Canadian Reformed Church</name>
+        <address>206 Victoria Rd N, Guelph, ON N1E 5H8, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Northern Ontario</value></Data>
+          <Data name="Address"><value>206 Victoria Rd N, Guelph, ON N1E 5H8, Canada</value></Data>
+          <Data name="Website"><value>http://livingwordguelph.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2919309095736299558&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.244914,43.566253,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Lynden American Reformed Church</name>
+        <address>8868 Northwood Rd, Lynden, WA 98264</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>AmerRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific East</value></Data>
+          <Data name="Address"><value>8868 Northwood Rd, Lynden, WA 98264</value></Data>
+          <Data name="Phone"><value>(360) 354-0507</value></Data>
+          <Data name="Website"><value>https://lyndenchurch.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=5310462275196397152&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.406857,48.96283,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Maranatha Canadian Reformed Church</name>
+        <address>12300 92 Ave, Surrey, BC V3V 1G4, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific West</value></Data>
+          <Data name="Address"><value>12300 92 Ave, Surrey, BC V3V 1G4, Canada</value></Data>
+          <Data name="Phone"><value>(604) 317-4754</value></Data>
+          <Data name="Website"><value>http://maranatha-canrc.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=6466386854093298383&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.881916,49.16998,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Maranatha Canadian Reformed Church</name>
+        <address>600 Belsyde Ave E, Fergus, ON N1M 3J4, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Northern Ontario</value></Data>
+          <Data name="Address"><value>600 Belsyde Ave E, Fergus, ON N1M 3J4, Canada</value></Data>
+          <Data name="Phone"><value>(519) 843-1118</value></Data>
+          <Data name="Website"><value>http://maranathacanrcf.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=10121320606818584003&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.360476,43.708894,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mercy Christian Church</name>
+        <address>350 Albright Rd, Hamilton Ontario</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Central Ontario</value></Data>
+          <Data name="Address"><value>Guido de Brès Christian High School, 350 Albright Rd, Hamilton Ontario</value></Data>
+          <Data name="Phone"><value>(289) 680-0284</value></Data>
+          <Data name="Email"><value>info@mercychurch.ca</value></Data>
+          <Data name="Website"><value>http://mercychurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=13278142201045579291&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.797433,43.219157,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Messiah Canadian Reformed Church</name>
+        <address>4110 15th Ave, Prince George, BC V2M 1V8, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific West</value></Data>
+          <Data name="Address"><value>4110 15th Ave, Prince George, BC V2M 1V8, Canada</value></Data>
+          <Data name="Phone"><value>(250) 613-1496</value></Data>
+          <Data name="Email"><value>pastortim@messiahcanrc.ca</value></Data>
+          <Data name="Website"><value>http://messiahcanrc.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=8222429354757493378&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.798004,53.910739,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Neerlandia Canadian Reformed Church</name>
+        <address>4705 50 Ave, Neerlandia, AB T7N 1G5, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Alberta</value></Data>
+          <Data name="Address"><value>4705 50 Ave, Neerlandia, AB T7N 1G5, Canada</value></Data>
+          <Data name="Phone"><value>(780) 674-4660</value></Data>
+          <Data name="Website"><value>https://canrc.org/churches/neerlandia</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=14419981971028676433&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-114.373135,54.318832,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Niagara South Canadian Reformed Church</name>
+        <address>335 Fitch St, Welland, ON L3C 4W7, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Niagara</value></Data>
+          <Data name="Address"><value>335 Fitch St, Welland, ON L3C 4W7, Canada</value></Data>
+          <Data name="Email"><value>info@niagarasouth.ca</value></Data>
+          <Data name="Website"><value>https://niagarasouth.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=6391477345476950828&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.27215,42.994086,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nooksack Valley American Reformed Church</name>
+        <address>602 E 2nd St, Nooksack, WA 98276</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>AmerRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific East</value></Data>
+          <Data name="Address"><value>602 E 2nd St, Nooksack, WA 98276</value></Data>
+          <Data name="Phone"><value>(360) 966-7903</value></Data>
+          <Data name="Email"><value>clerk@nooksackvalleychurch.org</value></Data>
+          <Data name="Website"><value>https://www.nooksackvalleyreformed.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=11299882071101210404&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.318012,48.927948,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Orangeville Canadian Reformed Church</name>
+        <address>55 C Line, Orangeville, ON L9W 2Y9, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Northern Ontario</value></Data>
+          <Data name="Address"><value>55 C Line, Orangeville, ON L9W 2Y9, Canada</value></Data>
+          <Data name="Phone"><value>(519) 941-0557</value></Data>
+          <Data name="Website"><value>http://www.orangevillechurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=1044400208714042672&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.123734,43.910989,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Owen Sound Canadian Reformed Church</name>
+        <address>177551 Concession 5, Owen Sound, ON N4K 5N3, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Northern Ontario</value></Data>
+          <Data name="Address"><value>177551 Concession 5, Owen Sound, ON N4K 5N3, Canada</value></Data>
+          <Data name="Phone"><value>(519) 371-7341</value></Data>
+          <Data name="Email"><value>owensound.canadianreformed@gmail.com</value></Data>
+          <Data name="Website"><value>http://oschurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=1648158441852629736&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.979117,44.515942,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Pathway Christian Church</name>
+        <address>3215 Trethewey St, Abbotsford, BC V2T 4C1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific East</value></Data>
+          <Data name="Address"><value>3215 Trethewey St, Abbotsford, BC V2T 4C1, Canada</value></Data>
+          <Data name="Phone"><value>(604) 614-6182</value></Data>
+          <Data name="Email"><value>office@pathwaychristianchurch.ca</value></Data>
+          <Data name="Website"><value>http://pathwaychristian.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=6769776823229857309&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.328217,49.060415,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Pilgrim Canadian Reformed Church</name>
+        <address>266 High St, London, ON N6C 4L4, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Ontario West</value></Data>
+          <Data name="Address"><value>266 High St, London, ON N6C 4L4, Canada</value></Data>
+          <Data name="Phone"><value>(519) 601-8400</value></Data>
+          <Data name="Website"><value>http://www.londoncanrc.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=12110401473064534149&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-81.235971,42.963226,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Providence Canadian Reformed Church</name>
+        <address>582 Southcote Rd, Ancaster, ON L9G 3L1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Ontario West</value></Data>
+          <Data name="Address"><value>582 Southcote Rd, Ancaster, ON L9G 3L1, Canada</value></Data>
+          <Data name="Phone"><value>(905) 304-0621</value></Data>
+          <Data name="Email"><value>contact@providence.hamilton.canrc.org</value></Data>
+          <Data name="Website"><value>https://providencechurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=5555194303596112072&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.957767,43.204073,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Providence Canadian Reformed Church</name>
+        <address>12905 122 Ave NW, Edmonton, AB T5L 2T8, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Alberta</value></Data>
+          <Data name="Address"><value>12905 122 Ave NW, Edmonton, AB T5L 2T8, Canada</value></Data>
+          <Data name="Phone"><value>(780) 455-9511</value></Data>
+          <Data name="Email"><value>info@providencereformed.ca</value></Data>
+          <Data name="Website"><value>https://www.providencereformed.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=16110914806690324184&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-113.544949,53.576364,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Redeemer Canadian Reformed Church</name>
+        <address>15 Bates Ave, Winnipeg, MB R2C 3G8, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Manitoba</value></Data>
+          <Data name="Address"><value>15 Bates Ave, Winnipeg, MB R2C 3G8, Canada</value></Data>
+          <Data name="Phone"><value>(204) 222-1217</value></Data>
+          <Data name="Email"><value>info@redeemer-canrc.ca</value></Data>
+          <Data name="Website"><value>http://www.redeemer-canrc.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2793794218692670292&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-97.014989,49.885534,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Redemption Canadian Reformed Church</name>
+        <address>823 Safari Rd, Millgrove, ON L8B 1S4, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Central Ontario</value></Data>
+          <Data name="Address"><value>823 Safari Rd, Millgrove, ON L8B 1S4, Canada</value></Data>
+          <Data name="Email"><value>info@redemption-church.ca</value></Data>
+          <Data name="Website"><value>http://redemptionchristian.church/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=7492769746025666366&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-80.02584,43.3626,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Refuge Church</name>
+        <address>5521 Brydon Crescent, Langley, BC V3A 3X3, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific West</value></Data>
+          <Data name="Address"><value>5521 Brydon Crescent, Langley, BC V3A 3X3, Canada</value></Data>
+          <Data name="Email"><value>pastor@therefugechurch.ca</value></Data>
+          <Data name="Website"><value>http://therefugechurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=5174558751710860897&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.672735,49.10305,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sardis Canadian Reformed Church</name>
+        <address>45625 S Sumas Rd, Chilliwack, BC V2R 4M7, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific East</value></Data>
+          <Data name="Address"><value>Community Church, 45625 S Sumas Rd, Chilliwack, BC V2R 4M7, Canada</value></Data>
+          <Data name="Email"><value>clerk@sardisreformed.ca</value></Data>
+          <Data name="Website"><value>https://sardisreformed.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=106468216642765781&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-121.961475,49.118847,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Smithers Canadian Reformed Church</name>
+        <address>2788 Upper, Viewmount Rd S, Smithers, BC V0J 2N6, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific West</value></Data>
+          <Data name="Address"><value>2788 Upper, Viewmount Rd S, Smithers, BC V0J 2N6, Canada</value></Data>
+          <Data name="Phone"><value>(780) 444-5151</value></Data>
+          <Data name="Website"><value>https://canrc.org/churches/smithers</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=678053191739308340&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-127.108989,54.765984,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Smithville Canadian Reformed Church</name>
+        <address>330 Station St, Smithville, ON L0R 2A0, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Niagara</value></Data>
+          <Data name="Address"><value>330 Station St, Smithville, ON L0R 2A0, Canada</value></Data>
+          <Data name="Phone"><value>(905) 957-3204</value></Data>
+          <Data name="Email"><value>smithvilleclerk@gmail.com</value></Data>
+          <Data name="Website"><value>http://www.smithvillecanrc.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=8869347477963866370&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.543415,43.104978,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Spring Creek Canadian Reformed Church</name>
+        <address>3981 Spring Creek Rd, Vineland, ON L0R 2C0, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Niagara</value></Data>
+          <Data name="Address"><value>3981 Spring Creek Rd, Vineland, ON L0R 2C0, Canada</value></Data>
+          <Data name="Phone"><value>(905) 563-9933</value></Data>
+          <Data name="Website"><value>https://www.springcreekcanrc.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=11294104716533024378&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.42004,43.104543,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Albert Canadian Reformed Church</name>
+        <address>54203 Range Rd 261, St. Albert, AB T8T 1J1, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Alberta</value></Data>
+          <Data name="Address"><value>54203 Range Rd 261, St. Albert, AB T8T 1J1, Canada</value></Data>
+          <Data name="Email"><value>info@stalbercanrd.com</value></Data>
+          <Data name="Website"><value>http://www.stalbertcanrc.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=15661887252087463524&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-113.713231,53.659245,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Streetlight Christian Church</name>
+        <address>82 Ferguson Ave N, Hamilton, ON L8R 1L4, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Central Ontario</value></Data>
+          <Data name="Address"><value>82 Ferguson Ave N, Hamilton, ON L8R 1L4, Canada</value></Data>
+          <Data name="Phone"><value>(289) 309-1818</value></Data>
+          <Data name="Email"><value>info@streetlightministries.ca</value></Data>
+          <Data name="Website"><value>https://www.streetlightchurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=8184789299714104476&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.860228,43.256684,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Taber Canadian Reformed Church</name>
+        <address>5402 38 Ave, Taber, AB T1G 1B8, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Alberta</value></Data>
+          <Data name="Address"><value>5402 38 Ave, Taber, AB T1G 1B8, Canada</value></Data>
+          <Data name="Phone"><value>(403) 223-4584</value></Data>
+          <Data name="Website"><value>http://www.tabercanrc.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=1061197756702690204&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-112.13855,49.775625,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Trinity Canadian Reformed Church</name>
+        <address>3081 Tisdale Rd, Mount Hope, ON L0R 1W0, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Ontario West</value></Data>
+          <Data name="Address"><value>3081 Tisdale Rd, Mount Hope, ON L0R 1W0, Canada</value></Data>
+          <Data name="Phone"><value>(289) 425-0126</value></Data>
+          <Data name="Website"><value>https://trinitycanrc.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=13031908892837386705&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.851488,43.126037,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Unity Canadian Reformed Church</name>
+        <address>607 Dynes Rd, Burlington, ON L7N 2V4, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Central Ontario</value></Data>
+          <Data name="Address"><value>607 Dynes Rd, Burlington, ON L7N 2V4, Canada</value></Data>
+          <Data name="Phone"><value>(905) 333-3555</value></Data>
+          <Data name="Website"><value>https://unitychurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2066543798426592565&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.785622,43.347033,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vernon Canadian Reformed Church</name>
+        <address>5600 MacDonald Rd, Vernon, BC V1B 3L2, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific East</value></Data>
+          <Data name="Address"><value>5600 MacDonald Rd, Vernon, BC V1B 3L2, Canada</value></Data>
+          <Data name="Phone"><value>(250) 877-1077</value></Data>
+          <Data name="Email"><value>pastor@vernon.canrc.org</value></Data>
+          <Data name="Website"><value>https://vernoncanrc.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=7371125520752835563&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-119.246378,50.286916,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vineyard Canadian Reformed Church of Lincoln</name>
+        <address>4628 John St, Beamsville, ON L3J 1C3, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Niagara</value></Data>
+          <Data name="Address"><value>4628 John St, Beamsville, ON L3J 1C3, Canada</value></Data>
+          <Data name="Phone"><value>(905) 348-6884</value></Data>
+          <Data name="Email"><value>mail@lincolnvineyard.org</value></Data>
+          <Data name="Website"><value>https://lincolnvineyard.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=9003554025814640903&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-79.457425,43.171178,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Willoughby Heights Canadian Reformed Church</name>
+        <address>7949 202a St, Langley Twp, BC V2Y 1W8, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific West</value></Data>
+          <Data name="Address"><value>7949 202a St, Langley Twp, BC V2Y 1W8, Canada</value></Data>
+          <Data name="Phone"><value>(604) 882-2997</value></Data>
+          <Data name="Email"><value>clerk@whcanrc.com</value></Data>
+          <Data name="Website"><value>http://whcanrc.com/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=11251021841073751266&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.661903,49.147566,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Yarrow Canadian Reformed Church</name>
+        <address>42285 Yarrow Central Rd, Chilliwack, BC V2R 5E4, Canada</address>
+        <Style>
+          <IconStyle><color>ffbdbdbd</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Canadian and American Reformed Churches</value></Data>
+          <Data name="Denom Acronym"><value>CanRC</value></Data>
+          <Data name="Classis/Presbytery"><value>Classis Pacific East</value></Data>
+          <Data name="Address"><value>42285 Yarrow Central Rd, Chilliwack, BC V2R 5E4, Canada</value></Data>
+          <Data name="Phone"><value>(604) 823-7340</value></Data>
+          <Data name="Website"><value>https://yarrowchurch.ca/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=5938673605658064819&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-122.054134,49.082494,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

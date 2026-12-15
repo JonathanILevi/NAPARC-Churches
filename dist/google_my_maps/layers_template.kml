@@ -66,15 +66,6 @@
     <Folder>
       <name>CanRC / AmerRC</name>
       <Placemark>
-        <name>[Placeholder - delete] AmerRC</name>
-        <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
-        <Style>
-          <IconStyle><color>ff757575</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
-          <LabelStyle><scale>0.0</scale></LabelStyle>
-        </Style>
-        <Point><coordinates>-98.5795,39.8283,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
         <name>[Placeholder - delete] CanRC</name>
         <description>Placeholder pin so Google My Maps creates and styles this layer. Delete after importing.</description>
         <Style>

@@ -6,7 +6,7 @@
       <name>RCUS</name>
       <Placemark>
         <name>Christ Reformed Church</name>
-        <address>600 W 21st St, Casper, WY</address>
+        <address>600 W 21st St, Casper, WY 82601</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -15,17 +15,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>South Central</value></Data>
-          <Data name="Address"><value>600 W 21st St, Casper, WY</value></Data>
-          <Data name="Mailing Address"><value>600 W 21st St. Casper WY 82601</value></Data>
+          <Data name="Address"><value>600 W 21st St, Casper, WY 82601</value></Data>
           <Data name="Phone"><value>307-277-5901christreformedrcus.orgsermonaudio.com/christreformedrcus</value></Data>
-          <Data name="Website"><value>https://christreformedrcus.org</value></Data>
+          <Data name="Website"><value>https://christreformedrcus.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4449038054394043863&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-106.33325,42.829031,0</coordinates></Point>
+        <Point><coordinates>-106.333237,42.829051,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Christ Reformed Church</name>
-        <address>234 14th Ave SE, Minot, ND</address>
+        <address>234 14th Ave SE #206, Minot, ND 58701</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -34,17 +34,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>234 14th Ave SE, Minot, ND</value></Data>
-          <Data name="Mailing Address"><value>234 14th Ave SE Minot ND 58701</value></Data>
-          <Data name="Phone"><value>816-442-1068christreformedchurchminot.comsermonaudio.com/christreformedchurchminot</value></Data>
-          <Data name="Website"><value>https://www.christreformedchurchminot.com/</value></Data>
+          <Data name="Address"><value>234 14th Ave SE #206, Minot, ND 58701</value></Data>
+          <Data name="Phone"><value>816-442-1068More Details: christreformedchurchminot.comsermonaudio.com/christreformedchurchminot</value></Data>
+          <Data name="Website"><value>https://www.christreformedchurchminot.com/contact?utm_source=google&amp;utm_medium=wix_google_business_profile&amp;utm_campaign=11299261438937712977</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=7075872612248480656&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
         <Point><coordinates>-101.288535,48.22105,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Covenant Reformed Church</name>
-        <address>3612 Hicks Ln, Chico, CA</address>
+        <address>3612 Hicks Ln, Chico, CA 95973</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -53,16 +53,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Western</value></Data>
-          <Data name="Address"><value>3612 Hicks Ln, Chico, CA</value></Data>
+          <Data name="Address"><value>3612 Hicks Ln, Chico, CA 95973</value></Data>
           <Data name="Phone"><value>530-345-2732chicorcus.org</value></Data>
-          <Data name="Website"><value>https://chicorcus.org/?_gl=1%2A18938z9%2A_ga%2AMTk5OTM3NTYwMi4xNjkzMzUzOTY0%2A_ga_XL7PKL5FQR%2AMTY5MzY2MjIxNS40LjEuMTY5MzY2Mzc2NS4wLjAuMA..%2A_gcl_au%2AMjgyODUxODA2LjE2OTMzNTM5NjQ.%2A_ga_TVF0QNC9R4%2AMTY5MzY2MjIxNS40LjEuMTY5MzY2Mzc2NS42MC4wLjA.&amp;_ga=2.143568373.1924883371.1693586245-1999375602.1693353964</value></Data>
+          <Data name="Website"><value>http://www.chicorcus.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=13374609312439926632&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-121.871871,39.78175,0</coordinates></Point>
+        <Point><coordinates>-121.871953,39.781794,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Covenant Reformed Church</name>
-        <address>1495 Biglerville Rd, Gettysburg, PA</address>
+        <address>1495 Biglerville Rd, Gettysburg, PA 17325</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -71,18 +72,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Covenant East</value></Data>
-          <Data name="Address"><value>1495 Biglerville Rd, Gettysburg, PA</value></Data>
-          <Data name="Mailing Address"><value>330 Montclair Rd. Gettysburg PA 17325</value></Data>
+          <Data name="Address"><value>1495 Biglerville Rd, Gettysburg, PA 17325</value></Data>
           <Data name="Phone"><value>717-253-6591Email: rodriguezsam6@gmail.comcovenantreformedchurchgettysburg.comsermonaudio.com/covenantreformedchurchgettysburg</value></Data>
           <Data name="Email"><value>rodriguezsam6@gmail.comcovenantreformedchurchgettysburg.comsermonaudio.com/covenantreformedchurchgettysburg</value></Data>
-          <Data name="Website"><value>https://www.covenantreformedchurchgettysburg.com/</value></Data>
+          <Data name="Website"><value>http://www.covenantreformedchurchgettysburg.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=99227195735533471&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-77.239187,39.865757,0</coordinates></Point>
+        <Point><coordinates>-77.237949,39.86638,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Covenant Reformed Church</name>
-        <address>305 North Fifth Street, Manhattan, MT</address>
+        <address>1828 Amsterdam Rd unit 104, Belgrade, MT 59714</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -91,17 +92,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>305 North Fifth Street, Manhattan, MT</value></Data>
-          <Data name="Mailing Address"><value>305 N. 5th St. Manhattan MT 59741</value></Data>
+          <Data name="Address"><value>1828 Amsterdam Rd unit 104, Belgrade, MT 59714</value></Data>
           <Data name="Phone"><value>(406) 579-4020</value></Data>
           <Data name="Website"><value>https://covenantreformedmt.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=8040887860251486409&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-111.328356,45.858688,0</coordinates></Point>
+        <Point><coordinates>-111.219621,45.77204,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Covenant Reformed Church</name>
-        <address>2020 16th Avenue, Sacramento, CA</address>
+        <address>2020 16th Ave, Sacramento, CA 95822</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -110,17 +111,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Western</value></Data>
-          <Data name="Address"><value>2020 16th Avenue, Sacramento, CA</value></Data>
-          <Data name="Mailing Address"><value>2020 16th Ave. Sacramento CA 95822</value></Data>
+          <Data name="Address"><value>2020 16th Ave, Sacramento, CA 95822</value></Data>
           <Data name="Phone"><value>916-451-1190covenantreformedchurch.orgsermonaudio.com/covenantreformedchurch</value></Data>
-          <Data name="Website"><value>https://www.covenantreformedchurch.org</value></Data>
+          <Data name="Website"><value>https://www.covenantreformedchurch.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=5414722419632801443&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-121.4925,38.536188,0</coordinates></Point>
+        <Point><coordinates>-121.4925,38.536111,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Covenant Reformed Church</name>
-        <address>3902 Kenwood Dr, Spring Valley, CA</address>
+        <address>3902 Kenwood Dr, Spring Valley, CA 91977</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -129,18 +130,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Western</value></Data>
-          <Data name="Address"><value>3902 Kenwood Dr, Spring Valley, CA</value></Data>
-          <Data name="Mailing Address"><value>3902 Kenwood Dr. Spring Valley CA 91977</value></Data>
+          <Data name="Address"><value>3902 Kenwood Dr, Spring Valley, CA 91977</value></Data>
           <Data name="Phone"><value>619-948-8527Email: sdcrc2012@gmail.comsermonaudio.com/covenantreformedchurch</value></Data>
           <Data name="Email"><value>sdcrc2012@gmail.comsermonaudio.com/covenantreformedchurch</value></Data>
-          <Data name="Website"><value>http://www.sermonaudio.com/3in1godisfasonhs</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=14947059092158291554&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-117.007638,32.749585,0</coordinates></Point>
+        <Point><coordinates>-117.0075,32.749657,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Covenant Reformed Church</name>
-        <address>3902 Kenwood Dr, Spring Valley, CA</address>
+        <address>3902 Kenwood Dr, Spring Valley, CA 91977</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -148,17 +148,17 @@
         <ExtendedData>
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
-          <Data name="Address"><value>3902 Kenwood Dr, Spring Valley, CA</value></Data>
+          <Data name="Address"><value>3902 Kenwood Dr, Spring Valley, CA 91977</value></Data>
           <Data name="Phone"><value>619-948-8527Email: sdcrc2012@gmail.comsermonaudio.com/covenantreformedchurch</value></Data>
           <Data name="Email"><value>sdcrc2012@gmail.comsermonaudio.com/covenantreformedchurch</value></Data>
-          <Data name="Website"><value>http://www.sermonaudio.com/3in1godisfasonhs</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=14947059092158291554&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-117.007638,32.749585,0</coordinates></Point>
+        <Point><coordinates>-117.0075,32.749657,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Covenant Reformed Church</name>
-        <address>15 12th Ave NE, Watertown, SD</address>
+        <address>810 10th St SW, Watertown, SD 57201</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -167,18 +167,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>15 12th Ave NE, Watertown, SD</value></Data>
-          <Data name="Mailing Address"><value>15 12th Ave NE Watertown SD 57201</value></Data>
-          <Data name="Phone"><value>605-881-4997Email: watertownrcus@icloud.comwatertownrcus.orgsermonaudio.com/watertownrcus</value></Data>
-          <Data name="Email"><value>watertownrcus@icloud.comwatertownrcus.orgsermonaudio.com/watertownrcus</value></Data>
-          <Data name="Website"><value>https://www.watertownrcus.org/</value></Data>
+          <Data name="Address"><value>810 10th St SW, Watertown, SD 57201</value></Data>
+          <Data name="Phone"><value>605-881-4997Email: watertownrcus@icloud.comMore Details: watertownrcus.orgsermonaudio.com/watertownrcus</value></Data>
+          <Data name="Email"><value>watertownrcus@icloud.comMore</value></Data>
+          <Data name="Website"><value>http://www.watertownrcus.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=7372123453771867407&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-97.112157,44.916959,0</coordinates></Point>
+        <Point><coordinates>-97.131441,44.891304,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Ebenezer Reformed Church</name>
-        <address>235 James Street, Shafter, CA</address>
+        <address>235 James St, Shafter, CA 93263</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -187,18 +187,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Western</value></Data>
-          <Data name="Address"><value>235 James Street, Shafter, CA</value></Data>
-          <Data name="Mailing Address"><value>235 James St. Shafter CA 93263</value></Data>
+          <Data name="Address"><value>235 James St, Shafter, CA 93263</value></Data>
           <Data name="Phone"><value>661-776-5075Email: EbenezerReformedShafter@gmail.comebenezerreformed.orgsermonaudio.com/ebenezerreformed</value></Data>
           <Data name="Email"><value>EbenezerReformedShafter@gmail.comebenezerreformed.orgsermonaudio.com/ebenezerreformed</value></Data>
-          <Data name="Website"><value>https://ebenezerreformed.org</value></Data>
+          <Data name="Website"><value>http://ebenezerreformed.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=14341917151496447383&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-119.278051,35.503622,0</coordinates></Point>
+        <Point><coordinates>-119.277858,35.503491,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Emmanuel Reformed Church</name>
-        <address>110 S Way Ave, Sutton, NE</address>
+        <address>110 S Way Ave, Sutton, NE 68979</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -207,14 +207,14 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>110 S Way Ave, Sutton, NE</value></Data>
-          <Data name="Mailing Address"><value>110 S. Way Ave. Sutton NE 68979</value></Data>
+          <Data name="Address"><value>110 S Way Ave, Sutton, NE 68979</value></Data>
           <Data name="Phone"><value>847-989-4676Email: emmanuelreformedrcus@gmail.comemmanuelreformedrcus.orgsermonaudio.com/emmanuelreformed</value></Data>
           <Data name="Email"><value>emmanuelreformedrcus@gmail.comemmanuelreformedrcus.orgsermonaudio.com/emmanuelreformed</value></Data>
-          <Data name="Website"><value>https://emmanuelreformedrcus.org/</value></Data>
+          <Data name="Website"><value>http://emmanuelreformedrcus.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=10624041930559099485&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-97.856218,40.605752,0</coordinates></Point>
+        <Point><coordinates>-97.856295,40.605682,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Emmanuel Reformed Church</name>
@@ -227,11 +227,13 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Address"><value>10290 Wadsworth Blvd, Westminster, CO 80021</value></Data>
+          <Data name="Phone"><value>(720) 430-2494</value></Data>
           <Data name="Email"><value>info@emmanuelarc.orgWebsite:</value></Data>
-          <Data name="Website"><value>https://www.emmanuelarc.org/</value></Data>
+          <Data name="Website"><value>http://emmanueldenver.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=7493774057909418786&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-105.080979,39.883208,0</coordinates></Point>
+        <Point><coordinates>-105.080911,39.883191,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Emmanuel Reformed Church</name>
@@ -244,15 +246,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Address"><value>10290 Wadsworth Blvd, Westminster, CO 80021</value></Data>
+          <Data name="Phone"><value>(720) 430-2494</value></Data>
           <Data name="Email"><value>info@emmanuelarc.orgWebsite:</value></Data>
-          <Data name="Website"><value>https://www.emmanuelarc.org/</value></Data>
+          <Data name="Website"><value>http://emmanueldenver.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=7493774057909418786&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-105.080979,39.883208,0</coordinates></Point>
+        <Point><coordinates>-105.080911,39.883191,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Emmaus Road Reformed Church</name>
-        <address>6817 Antrim Road, Edina, MN 55439</address>
+        <address>6817 Antrim Rd, Edina, MN 55439</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -261,18 +265,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Covenant East</value></Data>
-          <Data name="Address"><value>6817 Antrim Road, Edina, MN 55439</value></Data>
-          <Data name="Mailing Address"><value>3510 Williston Rd. Minnetonka MN 55345</value></Data>
+          <Data name="Address"><value>6817 Antrim Rd, Edina, MN 55439</value></Data>
           <Data name="Phone"><value>612-751-2096emmausrcus.orgsermonaudio.com/emmausrcus</value></Data>
           <Data name="Email"><value>pastor@emmausrcus.org</value></Data>
-          <Data name="Website"><value>https://emmausrcus.org/?_gl=1%2Ao8i9c6%2A_ga%2AMTk5OTM3NTYwMi4xNjkzMzUzOTY0%2A_ga_XL7PKL5FQR%2AMTY5MzY3MDY2Ni41LjEuMTY5MzY3MDkyNi4wLjAuMA..%2A_gcl_au%2AMjgyODUxODA2LjE2OTMzNTM5NjQ.%2A_ga_TVF0QNC9R4%2AMTY5MzY3MDY2Ni41LjEuMTY5MzY3MDkyNi42MC4wLjA.&amp;_ga=2.130001228.1924883371.1693586245-1999375602.1693353964</value></Data>
+          <Data name="Website"><value>http://www.emmausrcus.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=14828723162805059264&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-93.373118,44.878655,0</coordinates></Point>
+        <Point><coordinates>-93.373016,44.878665,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Eureka Reformed Church</name>
-        <address>310 F Avenue, Eureka, SD</address>
+        <address>310 F Ave, Eureka, SD 57437</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -281,17 +285,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>310 F Avenue, Eureka, SD</value></Data>
-          <Data name="Mailing Address"><value>310 F Ave. Eureka SD 57437</value></Data>
-          <Data name="Phone"><value>605-284-2392</value></Data>
-          <Data name="Website"><value>https://rcus.org</value></Data>
+          <Data name="Address"><value>310 F Ave, Eureka, SD 57437</value></Data>
+          <Data name="Phone"><value>605-284-2392facebook.com/EurekaRCUSsermonaudio.com/Hall</value></Data>
+          <Data name="Website"><value>http://www.rcus.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4346713683340191999&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-99.615651,45.77106,0</coordinates></Point>
+        <Point><coordinates>-99.615663,45.770907,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>First Reformed Church</name>
-        <address>818 9th Avenue Southeast, Aberdeen, SD</address>
+        <address>818 9th Ave SE #1, Aberdeen, SD 57401</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -300,18 +304,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>818 9th Avenue Southeast, Aberdeen, SD</value></Data>
-          <Data name="Mailing Address"><value>818 9th Ave SE Aberdeen SD 87401</value></Data>
-          <Data name="Phone"><value>(605)-824-8108Email: reformedaberdeen@gmail.comaberdeenreformed.comsermonaudio.com/Bowen</value></Data>
-          <Data name="Email"><value>reformedaberdeen@gmail.comaberdeenreformed.comsermonaudio.com/Bowen</value></Data>
-          <Data name="Website"><value>https://aberdeenreformed.com/</value></Data>
+          <Data name="Address"><value>818 9th Ave SE #1, Aberdeen, SD 57401</value></Data>
+          <Data name="Phone"><value>(605)-824-8108Email: reformedaberdeen@gmail.comMore Details: aberdeenreformed.comsermonaudio.com</value></Data>
+          <Data name="Email"><value>reformedaberdeen@gmail.comMore</value></Data>
+          <Data name="Website"><value>http://www.aberdeenreformed.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=14141642935078109637&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-98.47492,45.455736,0</coordinates></Point>
+        <Point><coordinates>-98.474946,45.455857,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>First Reformed Church</name>
-        <address>601 Main St, Herreid, SD</address>
+        <address>601 Main St, Herreid, SD 57632</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -320,37 +324,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>601 Main St, Herreid, SD</value></Data>
-          <Data name="Mailing Address"><value>601 Main St. Herreid SD 57632</value></Data>
+          <Data name="Address"><value>601 Main St, Herreid, SD 57632</value></Data>
           <Data name="Phone"><value>605-437-2209facebook.com/herreidreformedchurchsermonaudio.com/Schwichtenberg</value></Data>
           <Data name="Website"><value>https://www.facebook.com/herreidreformedchurch/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=12648575045280537476&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-100.068705,45.83892,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
-        <name>First Reformed Church</name>
-        <address>601 Main St, Herreid, SD</address>
-        <Style>
-          <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
-          <LabelStyle><scale>0.0</scale></LabelStyle>
-        </Style>
-        <ExtendedData>
-          <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
-          <Data name="Denom Acronym"><value>RCUS</value></Data>
-          <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>601 Main St, Herreid, SD</value></Data>
-          <Data name="Mailing Address"><value>209 1st Ave. Ashley ND 58413</value></Data>
-          <Data name="Phone"><value>605-437-2209facebook.com/herreidreformedchurchsermonaudio.com/Schwichtenberg</value></Data>
-          <Data name="Email"><value>salemrcus@gmail.com</value></Data>
-          <Data name="Website"><value>https://www.facebook.com/herreidreformedchurch/</value></Data>
-          <Data name="Last Verified"><value>2026-12-15</value></Data>
-        </ExtendedData>
-        <Point><coordinates>-100.068705,45.83892,0</coordinates></Point>
+        <Point><coordinates>-100.068765,45.839137,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grace Reformed Church</name>
-        <address>420 Columbus Street, Bakersfield, CA</address>
+        <address>420 Columbus St, Bakersfield, CA 93305</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -359,18 +343,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Western</value></Data>
-          <Data name="Address"><value>420 Columbus Street, Bakersfield, CA</value></Data>
-          <Data name="Mailing Address"><value>420 Columbus St. Bakersfield CA 93305</value></Data>
+          <Data name="Address"><value>420 Columbus St, Bakersfield, CA 93305</value></Data>
           <Data name="Phone"><value>(661) 706-4544Email: tgruggett@charter.netbakersfieldreformed.org</value></Data>
           <Data name="Email"><value>tgruggett@charter.netbakersfieldreformed.org</value></Data>
-          <Data name="Website"><value>https://www.bakersfieldreformed.org</value></Data>
+          <Data name="Website"><value>http://bakersfieldreformed.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=14372447693312532958&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-118.990887,35.397777,0</coordinates></Point>
+        <Point><coordinates>-118.991179,35.397771,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grace Reformed Church</name>
-        <address>229 3rd Street West, Dickinson, ND</address>
+        <address>229 3rd St W, Dickinson, ND 58601</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -379,18 +363,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>229 3rd Street West, Dickinson, ND</value></Data>
-          <Data name="Mailing Address"><value>229 3rd St. West Dickinson ND 58601</value></Data>
-          <Data name="Phone"><value>701-590-5935Email: gracercusdickinson@gmail.comfrcdickinson.comsermonaudio.com/gracereformedchurch</value></Data>
-          <Data name="Email"><value>gracercusdickinson@gmail.comfrcdickinson.comsermonaudio.com/gracereformedchurch</value></Data>
-          <Data name="Website"><value>https://www.frcdickinson.com/</value></Data>
+          <Data name="Address"><value>229 3rd St W, Dickinson, ND 58601</value></Data>
+          <Data name="Phone"><value>701-590-5935Email: gracercusdickinson@gmail.comMore Details: frcdickinson.comsermonaudio.com/gracereformedchurch</value></Data>
+          <Data name="Email"><value>gracercusdickinson@gmail.comMore</value></Data>
+          <Data name="Website"><value>http://www.grcdickinson.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2644831186590021002&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-102.788932,46.881906,0</coordinates></Point>
+        <Point><coordinates>-102.788955,46.881858,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grace Reformed Church</name>
-        <address>1501 10th Avenue, Greeley, CO</address>
+        <address>1501 10th Ave, Greeley, CO 80631</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -399,17 +383,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>South Central</value></Data>
-          <Data name="Address"><value>1501 10th Avenue, Greeley, CO</value></Data>
-          <Data name="Mailing Address"><value>1501 10th Ave. Greeley CO 80631</value></Data>
+          <Data name="Address"><value>1501 10th Ave, Greeley, CO 80631</value></Data>
           <Data name="Phone"><value>970-336-9927reformedgreeley.org</value></Data>
-          <Data name="Website"><value>https://www.reformedgreeley.org</value></Data>
+          <Data name="Website"><value>https://www.reformedgreeley.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2303972315261716132&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-104.694906,40.415447,0</coordinates></Point>
+        <Point><coordinates>-104.694933,40.415452,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grace Reformed Church</name>
-        <address>1021 South Davison Street, Mitchell, SD</address>
+        <address>1021 S Davison St, Mitchell, SD 57301</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -418,18 +402,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>1021 South Davison Street, Mitchell, SD</value></Data>
-          <Data name="Mailing Address"><value>1021 South Davison St. Mitchell SD 57301</value></Data>
+          <Data name="Address"><value>1021 S Davison St, Mitchell, SD 57301</value></Data>
           <Data name="Phone"><value>605-996-2803www.gracereformed.com</value></Data>
           <Data name="Email"><value>dr.kevin.carroll1967@gmail.com</value></Data>
-          <Data name="Website"><value>https://www.gracereformed.com/</value></Data>
+          <Data name="Website"><value>https://www.gracereformed.com/bulletin</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=6900683045557936312&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-98.020483,43.700624,0</coordinates></Point>
+        <Point><coordinates>-98.020469,43.700596,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grace Reformed Church</name>
-        <address>5626 N Haines Ave, Rapid City, SD</address>
+        <address>5626 Haines Ave, Rapid City, SD 57701</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -438,18 +422,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>South Central</value></Data>
-          <Data name="Address"><value>5626 N Haines Ave, Rapid City, SD</value></Data>
-          <Data name="Mailing Address"><value>5626 Haines Ave. Rapid City SD 57701</value></Data>
-          <Data name="Phone"><value>605-399-1711Email: contact@gracereformedrapidcity.comgracereformedrapidcity.comsermonaudio.com/gracereformed</value></Data>
+          <Data name="Address"><value>5626 Haines Ave, Rapid City, SD 57701</value></Data>
+          <Data name="Phone"><value>(605) 391-6065Rev. Joshua SavageTel: 970-515-9600Email: contact@gracereformedrapidcity.comgracereformedrapidcity.comsermonaudio.com/gracereformed</value></Data>
           <Data name="Email"><value>contact@gracereformedrapidcity.comgracereformedrapidcity.comsermonaudio.com/gracereformed</value></Data>
-          <Data name="Website"><value>https://gracereformedrapidcity.com/</value></Data>
+          <Data name="Website"><value>http://www.gracereformedrapidcity.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=11756400653376494439&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-103.227665,44.138999,0</coordinates></Point>
+        <Point><coordinates>-103.227592,44.139002,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grace Reformed Church</name>
-        <address>3320 North 2nd Street, Rogers, AR</address>
+        <address>3320 N 2nd St, Rogers, AR 72756</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -458,18 +442,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Covenant East</value></Data>
-          <Data name="Address"><value>3320 North 2nd Street, Rogers, AR</value></Data>
-          <Data name="Mailing Address"><value>3320 N 2nd St. Rogers AR 72757</value></Data>
+          <Data name="Address"><value>3320 N 2nd St, Rogers, AR 72756</value></Data>
           <Data name="Phone"><value>479-372-1108Email: srutherford77@gmail.comgracereformednwa.com</value></Data>
           <Data name="Email"><value>srutherford77@gmail.comgracereformednwa.com</value></Data>
-          <Data name="Website"><value>https://www.gracereformednwa.com/</value></Data>
+          <Data name="Website"><value>http://gracereformednwa.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=15614466584892881491&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-94.117656,36.36562,0</coordinates></Point>
+        <Point><coordinates>-94.116698,36.365627,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grace Reformed Church</name>
-        <address>3320 North 2nd Street, Rogers, AR</address>
+        <address>3320 N 2nd St, Rogers, AR 72756</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -477,17 +461,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
-          <Data name="Address"><value>3320 North 2nd Street, Rogers, AR</value></Data>
+          <Data name="Address"><value>3320 N 2nd St, Rogers, AR 72756</value></Data>
           <Data name="Phone"><value>479-372-1108Email: srutherford77@gmail.comgracereformednwa.com</value></Data>
           <Data name="Email"><value>srutherford77@gmail.comgracereformednwa.com</value></Data>
-          <Data name="Website"><value>https://www.gracereformednwa.com/</value></Data>
+          <Data name="Website"><value>http://gracereformednwa.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=15614466584892881491&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-94.117656,36.36562,0</coordinates></Point>
+        <Point><coordinates>-94.116698,36.365627,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grace Reformed Church</name>
-        <address>Rosemond Public Library, 3611 W Rosamond Blvd, Rosamond, CA 93560</address>
+        <address>3611 W Rosamond Blvd, Rosamond, CA 93560</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -495,17 +480,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
-          <Data name="Address"><value>Rosemond Public Library, 3611 W Rosamond Blvd, Rosamond, CA 93560</value></Data>
+          <Data name="Address"><value>3611 W Rosamond Blvd, Rosamond, CA 93560</value></Data>
           <Data name="Phone"><value>661-940-4669‬Email: gracereformedchurchav@gmail.comgracereformedav.comsermonaudio.com/gracereformedchurch</value></Data>
           <Data name="Email"><value>gracereformedchurchav@gmail.comgracereformedav.comsermonaudio.com/gracereformedchurch</value></Data>
           <Data name="Website"><value>https://gracereformedav.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=5956935019839450723&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-118.131111,34.676812,0</coordinates></Point>
+        <Point><coordinates>-118.195414,34.864322,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grace Reformed Church</name>
-        <address>Rosemond Public Library, 3611 W Rosamond Blvd, Rosamond, CA 93560</address>
+        <address>3611 W Rosamond Blvd, Rosamond, CA 93560</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -513,17 +499,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
-          <Data name="Address"><value>Rosemond Public Library, 3611 W Rosamond Blvd, Rosamond, CA 93560</value></Data>
+          <Data name="Address"><value>3611 W Rosamond Blvd, Rosamond, CA 93560</value></Data>
           <Data name="Phone"><value>661-940-4669‬Email: gracereformedchurchav@gmail.comgracereformedav.comsermonaudio.com/gracereformedchurch</value></Data>
           <Data name="Email"><value>gracereformedchurchav@gmail.comgracereformedav.comsermonaudio.com/gracereformedchurch</value></Data>
           <Data name="Website"><value>https://gracereformedav.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=5956935019839450723&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-118.131111,34.676812,0</coordinates></Point>
+        <Point><coordinates>-118.195414,34.864322,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Grace Reformed Church</name>
-        <address>112 S Butte St, Willows, CA</address>
+        <address>112 S Butte St, Willows, CA 95988</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -532,18 +519,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Western</value></Data>
-          <Data name="Address"><value>112 S Butte St, Willows, CA</value></Data>
-          <Data name="Mailing Address"><value>112 S Butte St. Willows CA 95988</value></Data>
+          <Data name="Address"><value>112 S Butte St, Willows, CA 95988</value></Data>
           <Data name="Phone"><value>530-330-5225Email: pastordvoytek@gracereformedwillows.orggracereformedwillows.org</value></Data>
           <Data name="Email"><value>pastordvoytek@gracereformedwillows.orggracereformedwillows.org</value></Data>
           <Data name="Website"><value>https://www.gracereformedwillows.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=15589678982679602718&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
         <Point><coordinates>-122.195158,39.520251,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Harbor of Grace Church</name>
-        <address>450 Poplar Avenue, Millbrae, CA 94030</address>
+        <address>450 Poplar Ave, Millbrae, CA 94030</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -551,16 +538,17 @@
         <ExtendedData>
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
-          <Data name="Address"><value>450 Poplar Avenue, Millbrae, CA 94030</value></Data>
+          <Data name="Address"><value>450 Poplar Ave, Millbrae, CA 94030</value></Data>
           <Data name="Phone"><value>(650) 270-8860www.hogrc.net</value></Data>
           <Data name="Website"><value>https://www.hogrc.net/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=9511044296476921043&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
         <Point><coordinates>-122.396905,37.60227,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Harbor of Grace Church</name>
-        <address>450 Poplar Avenue, Millbrae, CA 94030</address>
+        <address>450 Poplar Ave, Millbrae, CA 94030</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -568,16 +556,17 @@
         <ExtendedData>
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
-          <Data name="Address"><value>450 Poplar Avenue, Millbrae, CA 94030</value></Data>
+          <Data name="Address"><value>450 Poplar Ave, Millbrae, CA 94030</value></Data>
           <Data name="Phone"><value>(650) 270-8860www.hogrc.net</value></Data>
           <Data name="Website"><value>https://www.hogrc.net/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=9511044296476921043&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
         <Point><coordinates>-122.396905,37.60227,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Heritage Reformed Church</name>
-        <address>200 Belmont Turnpike, Waymart, PA</address>
+        <address>200 Belmont Turnpike, Waymart, PA 18472</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -586,18 +575,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Covenant East</value></Data>
-          <Data name="Address"><value>200 Belmont Turnpike, Waymart, PA</value></Data>
-          <Data name="Mailing Address"><value>136 Grand Ave. Forest City PA 18421</value></Data>
+          <Data name="Address"><value>200 Belmont Turnpike, Waymart, PA 18472</value></Data>
           <Data name="Phone"><value>(570)-702-1404Email: dwfarm@nep.netheritagercus.org</value></Data>
           <Data name="Email"><value>dwfarm@nep.netheritagercus.org</value></Data>
-          <Data name="Website"><value>https://www.heritagercus.org/</value></Data>
+          <Data name="Website"><value>http://www.heritagercus.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=15801288887002228903&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
         <Point><coordinates>-75.408296,41.580758,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Hope Reformed Church</name>
-        <address>317 South Garfield Avenue, Pierre, SD</address>
+        <address>317 S Garfield Ave, Pierre, SD 57501</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -606,18 +595,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>South Central</value></Data>
-          <Data name="Address"><value>317 South Garfield Avenue, Pierre, SD</value></Data>
-          <Data name="Mailing Address"><value>317 S Garfield Ave. Pierre SD 57501</value></Data>
+          <Data name="Address"><value>317 S Garfield Ave, Pierre, SD 57501</value></Data>
           <Data name="Phone"><value>(605) 224-8626</value></Data>
-          <Data name="Email"><value>Hopereformedpierre@gmail.comhopercus.com</value></Data>
-          <Data name="Website"><value>https://hopercus.com/</value></Data>
+          <Data name="Email"><value>Hopereformedpierre@gmail.comMore</value></Data>
+          <Data name="Website"><value>http://hopercus.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=10890009051049219529&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-100.316018,44.353487,0</coordinates></Point>
+        <Point><coordinates>-100.316982,44.361601,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Hope Reformed Church</name>
-        <address>311 East Hickory Street, Sutton, NE</address>
+        <address>311 E Hickory St, Sutton, NE 68979</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -626,17 +615,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>311 East Hickory Street, Sutton, NE</value></Data>
-          <Data name="Mailing Address"><value>311 E. Hickory St. Sutton NE 68979</value></Data>
+          <Data name="Address"><value>311 E Hickory St, Sutton, NE 68979</value></Data>
           <Data name="Phone"><value>(402) 773-4330</value></Data>
-          <Data name="Website"><value>https://hopereformedrcus.com/</value></Data>
+          <Data name="Website"><value>http://www.hopereformedrcus.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=9225625820498119999&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-97.855623,40.604846,0</coordinates></Point>
+        <Point><coordinates>-97.855639,40.604794,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Immanuel Reformed Fellowship</name>
-        <address>612 Franklin Street, Pella, IA</address>
+        <address>Oost Poort Aly, Pella, IA 50219</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -645,18 +634,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Covenant East</value></Data>
-          <Data name="Address"><value>612 Franklin Street, Pella, IA</value></Data>
-          <Data name="Mailing Address"><value>310 Praire St. Pella IA 50219</value></Data>
+          <Data name="Address"><value>Oost Poort Aly, Pella, IA 50219</value></Data>
           <Data name="Phone"><value>641-295-9264 immanuelreformedfellowship.comsermonaudio.com/immanuelreformedfellowship</value></Data>
           <Data name="Email"><value>contact@immanuelreformedfellowship.com</value></Data>
-          <Data name="Website"><value>https://www.immanuelreformedfellowship.com</value></Data>
+          <Data name="Website"><value>http://immanuelreformedfellowship.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=16003393372865057384&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-92.915294,41.40706,0</coordinates></Point>
+        <Point><coordinates>-92.915295,41.406836,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Northland Reformed Church</name>
-        <address>2901 Northwest Cookingham Drive, Kansas City, MO</address>
+        <address>2901 NW Cookingham Dr, Kansas City, MO 64164</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -665,18 +654,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Covenant East</value></Data>
-          <Data name="Address"><value>2901 Northwest Cookingham Drive, Kansas City, MO</value></Data>
-          <Data name="Mailing Address"><value>2901 NW Cookingham Dr. Kansas City MO 64089</value></Data>
+          <Data name="Address"><value>2901 NW Cookingham Dr, Kansas City, MO 64164</value></Data>
           <Data name="Phone"><value>816-420-9700 Email: info@northlandreformed.orgnorthlandreformed.orgsermonaudio.com/northlandreformed</value></Data>
           <Data name="Email"><value>info@northlandreformed.orgnorthlandreformed.orgsermonaudio.com/northlandreformed</value></Data>
-          <Data name="Website"><value>http://www.northlandreformed.org/</value></Data>
+          <Data name="Website"><value>http://northlandreformed.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=12725321948635610113&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-94.615191,39.309899,0</coordinates></Point>
+        <Point><coordinates>-94.615205,39.309934,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Omaha Reformed Church</name>
-        <address>4905 North 96th Street, Omaha, NE</address>
+        <address>4905 N 96th St, Omaha, NE 68134</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -685,18 +674,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>4905 North 96th Street, Omaha, NE</value></Data>
-          <Data name="Mailing Address"><value>4905 N 96th St. Omaha NE 68122</value></Data>
+          <Data name="Address"><value>4905 N 96th St, Omaha, NE 68134</value></Data>
           <Data name="Phone"><value>402-281-3263 omahareformed.orgsermonaudio.com/omahareformed</value></Data>
           <Data name="Email"><value>omahareformed.pastor@gmail.com</value></Data>
-          <Data name="Website"><value>https://omahareformed.org/</value></Data>
+          <Data name="Website"><value>http://www.omahareformed.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2759447982062212290&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-96.062314,41.303158,0</coordinates></Point>
+        <Point><coordinates>-96.062304,41.303095,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Peace Reformed Church</name>
-        <address>1907 200th Street, Garner, IA</address>
+        <address>1907 200th St, Garner, IA 50438</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -705,18 +694,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Covenant East</value></Data>
-          <Data name="Address"><value>1907 200th Street, Garner, IA</value></Data>
-          <Data name="Mailing Address"><value>1907 200th St. Garner IA 50438</value></Data>
+          <Data name="Address"><value>1907 200th St, Garner, IA 50438</value></Data>
           <Data name="Phone"><value>641-923-3060peacereformedchurch.org</value></Data>
           <Data name="Email"><value>info@peacereformedchurch.org</value></Data>
-          <Data name="Website"><value>http://www.peacereformedchurch.org/</value></Data>
+          <Data name="Website"><value>http://peacereformedchurch.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2691208886033132395&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-93.614597,43.053298,0</coordinates></Point>
+        <Point><coordinates>-93.614563,43.053291,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Peace Reformed Church</name>
-        <address>638 Huddle Road, Napoleon, OH</address>
+        <address>638 Huddle Rd, Napoleon, OH 43545</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -725,17 +714,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Covenant East</value></Data>
-          <Data name="Address"><value>638 Huddle Road, Napoleon, OH</value></Data>
-          <Data name="Mailing Address"><value>638 Huddle Rd. Napoleon OH 43545</value></Data>
-          <Data name="Phone"><value>419-599-3106peacercus.comsermonaudio.com/peacercus</value></Data>
-          <Data name="Website"><value>https://peacercus.com/</value></Data>
+          <Data name="Address"><value>638 Huddle Rd, Napoleon, OH 43545</value></Data>
+          <Data name="Phone"><value>419-599-3106peacercus.comhttps://www.sermonaudio.com/broadcasters/peacenapoleon/</value></Data>
+          <Data name="Website"><value>http://www.peacercus.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=3355666367794617419&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-84.130939,41.378307,0</coordinates></Point>
+        <Point><coordinates>-84.130961,41.378279,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Providence Reformed Church</name>
-        <address>725 Michigan Ave, Limon, CO</address>
+        <address>725 Michigan Ave, Limon, CO 80828</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -744,18 +733,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>South Central</value></Data>
-          <Data name="Address"><value>725 Michigan Ave, Limon, CO</value></Data>
-          <Data name="Mailing Address"><value>725 Michigan Ave. Limon CO 80828</value></Data>
+          <Data name="Address"><value>725 Michigan Ave, Limon, CO 80828</value></Data>
           <Data name="Phone"><value>(970) 425-3160Email: cbradley7703@gmail.comlimonreformed.org</value></Data>
           <Data name="Email"><value>cbradley7703@gmail.comlimonreformed.org</value></Data>
           <Data name="Website"><value>https://limonreformed.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=16471182043574344334&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-103.695095,39.252443,0</coordinates></Point>
+        <Point><coordinates>-103.695069,39.252415,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Providence Reformed Church</name>
-        <address>245 East Vine Street, Lodi, CA</address>
+        <address>245 E Vine St, Lodi, CA 95240</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -764,17 +753,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Western</value></Data>
-          <Data name="Address"><value>245 East Vine Street, Lodi, CA</value></Data>
-          <Data name="Mailing Address"><value>245 E. Vine St. Lodi CA 95240</value></Data>
+          <Data name="Address"><value>245 E Vine St, Lodi, CA 95240</value></Data>
           <Data name="Phone"><value>209-367-0552prclodi.comsermonaudio.com/prclodi</value></Data>
-          <Data name="Website"><value>http://prclodi.com/</value></Data>
+          <Data name="Website"><value>http://www.prclodi.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=9520063351794449349&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-121.267577,38.123217,0</coordinates></Point>
+        <Point><coordinates>-121.267556,38.123234,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Providence Reformed Church</name>
-        <address>1001 9th St, Rock Springs, WY</address>
+        <address>1001 9th St, Rock Springs, WY 82901</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -783,18 +772,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>South Central</value></Data>
-          <Data name="Address"><value>1001 9th St, Rock Springs, WY</value></Data>
-          <Data name="Mailing Address"><value>1001 9th St. Rock Springs WY 82901</value></Data>
+          <Data name="Address"><value>1001 9th St, Rock Springs, WY 82901</value></Data>
           <Data name="Phone"><value>307-352-9518Email: providencerocksprings@gmail.comprovidencerocksprings.orgsermonaudio.com/providencerocksprings</value></Data>
           <Data name="Email"><value>providencerocksprings@gmail.comprovidencerocksprings.orgsermonaudio.com/providencerocksprings</value></Data>
-          <Data name="Website"><value>https://providencerocksprings.org/</value></Data>
+          <Data name="Website"><value>http://www.providencerocksprings.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=642121286510310717&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
         <Point><coordinates>-109.217437,41.594436,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Providence Reformed Church</name>
-        <address>818 Madison St, Vermillion, SD</address>
+        <address>830 Madison St, Vermillion, SD 57069</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -803,18 +792,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>South Central</value></Data>
-          <Data name="Address"><value>818 Madison St, Vermillion, SD</value></Data>
-          <Data name="Mailing Address"><value>830 E. Madison St. Vermillion SD 57069</value></Data>
+          <Data name="Address"><value>830 Madison St, Vermillion, SD 57069</value></Data>
           <Data name="Phone"><value>(641)-494-8587Email: harveyopp@gmail.comprovidencercus.comsermonaudio.com/providencercus</value></Data>
           <Data name="Email"><value>harveyopp@gmail.comprovidencercus.comsermonaudio.com/providencercus</value></Data>
-          <Data name="Website"><value>https://providencercus.com/</value></Data>
+          <Data name="Website"><value>http://www.providencercus.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=2598262147834201893&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-96.91844,42.784162,0</coordinates></Point>
+        <Point><coordinates>-96.918433,42.784191,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Reformed Church of Los Angeles</name>
-        <address>3801 Cortland Street, Lynwood, CA 90262</address>
+        <address>3801 Cortland St, Lynwood, CA 90262</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -822,16 +811,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
-          <Data name="Address"><value>3801 Cortland Street, Lynwood, CA 90262</value></Data>
+          <Data name="Address"><value>3801 Cortland St, Lynwood, CA 90262</value></Data>
+          <Data name="Phone"><value>(424) 260-3231</value></Data>
           <Data name="Email"><value>info@reformedchurch.lawww.reformedchurch.la</value></Data>
-          <Data name="Website"><value>http://www.reformedchurch.la/</value></Data>
+          <Data name="Website"><value>https://www.reformedchurch.la/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=5194902833081746998&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-118.201125,33.92257,0</coordinates></Point>
+        <Point><coordinates>-118.201124,33.922562,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Reformed Church of Los Angeles</name>
-        <address>3801 Cortland Street, Lynwood, CA 90262</address>
+        <address>3801 Cortland St, Lynwood, CA 90262</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -839,16 +830,18 @@
         <ExtendedData>
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
-          <Data name="Address"><value>3801 Cortland Street, Lynwood, CA 90262</value></Data>
+          <Data name="Address"><value>3801 Cortland St, Lynwood, CA 90262</value></Data>
+          <Data name="Phone"><value>(424) 260-3231</value></Data>
           <Data name="Email"><value>info@reformedchurch.lawww.reformedchurch.la</value></Data>
-          <Data name="Website"><value>http://www.reformedchurch.la/</value></Data>
+          <Data name="Website"><value>https://www.reformedchurch.la/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=5194902833081746998&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-118.201125,33.92257,0</coordinates></Point>
+        <Point><coordinates>-118.201124,33.922562,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Salem Ebenezer Reformed Church</name>
-        <address>6524 Highway C, Manitowoc, WI 54220</address>
+        <address>6524 County Rd C, Manitowoc, WI 54220</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -857,14 +850,54 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Covenant East</value></Data>
-          <Data name="Address"><value>6524 Highway C, Manitowoc, WI 54220</value></Data>
-          <Data name="Mailing Address"><value>6524 County Rd C Manitowoc WI 54220</value></Data>
+          <Data name="Address"><value>6524 County Rd C, Manitowoc, WI 54220</value></Data>
           <Data name="Phone"><value>920-726-4940salemebenezer.orgsermonaudio.com/salemebenzer</value></Data>
           <Data name="Email"><value>info@salemebenezer.org</value></Data>
-          <Data name="Website"><value>https://www.salemebenezer.org/</value></Data>
+          <Data name="Website"><value>http://www.salemebenezer.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=563073351812617980&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-87.801487,44.126078,0</coordinates></Point>
+        <Point><coordinates>-87.740738,44.008789,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Salem Reformed Church</name>
+        <address>209 1st Ave SW, Ashley, ND 58413</address>
+        <Style>
+          <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
+          <Data name="Denom Acronym"><value>RCUS</value></Data>
+          <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
+          <Data name="Address"><value>209 1st Ave SW, Ashley, ND 58413</value></Data>
+          <Data name="Phone"><value>701-288-3265Email: salemrcus@gmail.com</value></Data>
+          <Data name="Email"><value>salemrcus@gmail.com</value></Data>
+          <Data name="Website"><value>http://www.rcus.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=10598844257367499206&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-99.373034,46.033101,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Salem Reformed Church</name>
+        <address>209 1st Ave SW, Ashley, ND 58413</address>
+        <Style>
+          <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+          <LabelStyle><scale>0.0</scale></LabelStyle>
+        </Style>
+        <ExtendedData>
+          <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
+          <Data name="Denom Acronym"><value>RCUS</value></Data>
+          <Data name="Classis/Presbytery"><value>Western</value></Data>
+          <Data name="Address"><value>209 1st Ave SW, Ashley, ND 58413</value></Data>
+          <Data name="Phone"><value>701-288-3265Email: salemrcus@gmail.comfacebook.com/SalemReformed</value></Data>
+          <Data name="Email"><value>salemrcus@gmail.comfacebook.com/SalemReformed</value></Data>
+          <Data name="Website"><value>http://www.rcus.org/</value></Data>
+          <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=10598844257367499206&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
+        </ExtendedData>
+        <Point><coordinates>-99.373034,46.033101,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Sovereign Grace Reformed Church</name>
@@ -880,6 +913,7 @@
           <Data name="Email"><value>SGRCMorrill@gmail.comWebsite:</value></Data>
           <Data name="Website"><value>https://sgrcmorrill.wixsite.com/sgrcmorrill</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=3281421605064646220&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
         <Point><coordinates>-103.921912,41.965191,0</coordinates></Point>
       </Placemark>
@@ -895,14 +929,15 @@
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Address"><value>321 Jirdon Ave, Morrill, NE 69358</value></Data>
           <Data name="Email"><value>SGRCMorrill@gmail.comWebsite:</value></Data>
-          <Data name="Website"><value>http://www.sovereigngracereformedchurch.wordpress.com/</value></Data>
+          <Data name="Website"><value>https://sgrcmorrill.wixsite.com/sgrcmorrill</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=3281421605064646220&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
         <Point><coordinates>-103.921912,41.965191,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. John’s Reformed Church</name>
-        <address>1101 South 26th Street, Lincoln, NE</address>
+        <address>1101 S 26th St, Lincoln, NE 68502</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -911,17 +946,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Northern Plains</value></Data>
-          <Data name="Address"><value>1101 South 26th Street, Lincoln, NE</value></Data>
-          <Data name="Mailing Address"><value>111 S 26th St. Licoln NE 68502</value></Data>
+          <Data name="Address"><value>1101 S 26th St, Lincoln, NE 68502</value></Data>
           <Data name="Phone"><value>(402) 476-1827</value></Data>
           <Data name="Website"><value>https://www.stjohnsreformedlincoln.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4948437003017495898&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-96.684404,40.802151,0</coordinates></Point>
+        <Point><coordinates>-96.684413,40.802159,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St. Paul’s Evangelical Reformed Church</name>
-        <address>15480 County Road 31, Hamburg, MN</address>
+        <address>15470 County Rd 31, Hamburg, MN 55339</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -930,18 +965,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Covenant East</value></Data>
-          <Data name="Address"><value>15480 County Road 31, Hamburg, MN</value></Data>
-          <Data name="Mailing Address"><value>15470 County Road 31 Hamburg MN 55339</value></Data>
+          <Data name="Address"><value>15470 County Rd 31, Hamburg, MN 55339</value></Data>
           <Data name="Phone"><value>952-467-3878Email: hello@stpaulsrcus.orgstpaulsrcus.org</value></Data>
           <Data name="Email"><value>hello@stpaulsrcus.orgstpaulsrcus.org</value></Data>
-          <Data name="Website"><value>https://www.stpaulsrcus.org/index.html</value></Data>
+          <Data name="Website"><value>http://www.stpaulsrcus.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4216653816948543458&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-93.949791,44.76797,0</coordinates></Point>
+        <Point><coordinates>-93.929232,44.723801,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Trinity Covenant Reformed Church</name>
-        <address>2511 North Logan Avenue, Colorado Springs, CO</address>
+        <address>2511 N Logan Ave, Colorado Springs, CO 80918</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -950,36 +985,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>South Central</value></Data>
-          <Data name="Address"><value>2511 North Logan Avenue, Colorado Springs, CO</value></Data>
-          <Data name="Mailing Address"><value>2511 North Logan Ave. Colorado Springs CO 80907</value></Data>
-          <Data name="Phone"><value>719-590-1477trinity-covenant.orgsermonaudio.com/trinitycovenant</value></Data>
-          <Data name="Website"><value>http://www.trinity-covenant.org</value></Data>
+          <Data name="Address"><value>2511 N Logan Ave, Colorado Springs, CO 80918</value></Data>
+          <Data name="Phone"><value>559-836-9871trinity-covenant.orgsermonaudio.com/trinitycovenant</value></Data>
+          <Data name="Website"><value>https://www.trinity-covenant.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=9095337193444246105&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-104.797485,38.869065,0</coordinates></Point>
+        <Point><coordinates>-104.797234,38.868843,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Trinity Reformed Church</name>
-        <address>960 El Terino Avenue, Modesto, CA</address>
-        <Style>
-          <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
-          <LabelStyle><scale>0.0</scale></LabelStyle>
-        </Style>
-        <ExtendedData>
-          <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
-          <Data name="Denom Acronym"><value>RCUS</value></Data>
-          <Data name="Classis/Presbytery"><value>Western</value></Data>
-          <Data name="Address"><value>960 El Terino Avenue, Modesto, CA</value></Data>
-          <Data name="Mailing Address"><value>960 El Terino Ave. Modesto CA 95350</value></Data>
-          <Data name="Phone"><value>(209) 523-3220</value></Data>
-          <Data name="Website"><value>https://www.facebook.com/trinity.reformed.165</value></Data>
-          <Data name="Last Verified"><value>2026-12-15</value></Data>
-        </ExtendedData>
-        <Point><coordinates>-120.978177,37.656813,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
-        <name>Trinity Reformed Church</name>
-        <address>7301 S Louise Ave, Sioux Falls, SD</address>
+        <address>7301 S Louise Ave, Sioux Falls, SD 57108</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -988,18 +1004,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>South Central</value></Data>
-          <Data name="Address"><value>7301 S Louise Ave, Sioux Falls, SD</value></Data>
-          <Data name="Mailing Address"><value>7301 S Louise Ave Sioux Falls SD 57108</value></Data>
+          <Data name="Address"><value>7301 S Louise Ave, Sioux Falls, SD 57108</value></Data>
           <Data name="Phone"><value>605-271-0754Email: inquiry@trinityrcus.orgtrinityrcus.orgsermonaudio.com/trinityrcus</value></Data>
           <Data name="Email"><value>inquiry@trinityrcus.orgtrinityrcus.orgsermonaudio.com/trinityrcus</value></Data>
           <Data name="Website"><value>https://trinityrcus.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=9585323324788779859&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-96.76822,43.479627,0</coordinates></Point>
+        <Point><coordinates>-96.76834,43.479683,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Valle de Gracia</name>
-        <address>235 James St, Shafter, CA</address>
+        <address>350 Pine St, Shafter, CA 93263</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -1008,18 +1024,18 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>Western</value></Data>
-          <Data name="Address"><value>235 James St, Shafter, CA</value></Data>
-          <Data name="Mailing Address"><value>235 James St. Shafter CA 93263</value></Data>
+          <Data name="Address"><value>350 Pine St, Shafter, CA 93263</value></Data>
           <Data name="Phone"><value>661-910-2898Email: valpuche@gmail.comvalledegracia.orgsermonaudio.com/valledegracia</value></Data>
           <Data name="Email"><value>valpuche@gmail.comvalledegracia.orgsermonaudio.com/valledegracia</value></Data>
-          <Data name="Website"><value>https://valledegracia.org/</value></Data>
+          <Data name="Website"><value>http://vbcshafter.com/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=4126917756460149247&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-119.278087,35.503624,0</coordinates></Point>
+        <Point><coordinates>-119.262122,35.504839,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Zion Reformed Church</name>
-        <address>2220 S Pine St, Menno, SD</address>
+        <address>220 S Pine St, Menno, SD 57045</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -1028,17 +1044,17 @@
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
           <Data name="Classis/Presbytery"><value>South Central</value></Data>
-          <Data name="Address"><value>2220 S Pine St, Menno, SD</value></Data>
-          <Data name="Mailing Address"><value>2220 S Pine St. Menno SD 57045</value></Data>
+          <Data name="Address"><value>220 S Pine St, Menno, SD 57045</value></Data>
           <Data name="Phone"><value>605-387-2816zionrcus.orgsermonaudio.com/zionrcus</value></Data>
           <Data name="Website"><value>https://zionrcus.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=17777962827572893076&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-97.572141,43.237902,0</coordinates></Point>
+        <Point><coordinates>-97.571764,43.239217,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Zion Reformed Church</name>
-        <address>2220 S Pine St, Menno, SD</address>
+        <address>220 S Pine St, Menno, SD 57045</address>
         <Style>
           <IconStyle><color>ff00eaff</color><scale>1.0</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
           <LabelStyle><scale>0.0</scale></LabelStyle>
@@ -1046,12 +1062,13 @@
         <ExtendedData>
           <Data name="Denomination"><value>Reformed Church in the United States</value></Data>
           <Data name="Denom Acronym"><value>RCUS</value></Data>
-          <Data name="Address"><value>2220 S Pine St, Menno, SD</value></Data>
+          <Data name="Address"><value>220 S Pine St, Menno, SD 57045</value></Data>
           <Data name="Phone"><value>605-387-2816zionrcus.orgsermonaudio.com/zionrcus</value></Data>
           <Data name="Website"><value>https://zionrcus.org/</value></Data>
           <Data name="Last Verified"><value>2026-12-15</value></Data>
+          <Data name="Maps"><value>https://maps.google.com/?cid=17777962827572893076&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA</value></Data>
         </ExtendedData>
-        <Point><coordinates>-97.572141,43.237902,0</coordinates></Point>
+        <Point><coordinates>-97.571764,43.239217,0</coordinates></Point>
       </Placemark>
     </Folder>
   </Document>

@@ -2,9 +2,9 @@
 
 This export stays inside Google My Maps' hard limits:
 - **Layers:** 10 church layers — limit is **10**
-- **Max rows per layer:** 1599 — limit is **2,000**
-- **Total map features:** 2,614 — limit is **10,000**
-- **CSV data cells:** 13,070 (2614 × 5) — limit is **20,000**
+- **Max rows per layer:** 1689 — limit is **2,000**
+- **Total map features:** 2,701 — limit is **10,000**
+- **CSV data cells:** 16,206 (2701 × 6) — limit is **20,000**
 
 ## Option A: Pre-Styled KML Import (Preserves Pin Colors)
 Google My Maps only preserves custom KML pin colors when importing into an **empty** layer (not via "Reimport and merge"). Use the layer template first, clear the placeholders, then import each layer's KML:
@@ -12,12 +12,12 @@ Google My Maps only preserves custom KML pin colors when importing into an **emp
 2. On the initial empty layer, click **Import** and upload `dist/google_my_maps/layers_template.kml`. This creates all 10 named layers.
 3. In each layer, delete the `[Placeholder - delete]` item(s) so every layer is empty again.
 4. Click **Import** inside each now-empty layer and upload its matching file from `dist/google_my_maps/kml/`:
-- `pca.kml` -> **PCA** (1599 churches)
+- `pca.kml` -> **PCA** (1689 churches)
 - `opc.kml` -> **OPC** (339 churches)
-- `arpc.kml` -> **ARPC** (267 churches)
+- `arpc.kml` -> **ARPC** (269 churches)
 - `urcna.kml` -> **URCNA** (141 churches)
 - `rpcna.kml` -> **RPCNA** (91 churches)
-- `canrc_amerrc.kml` -> **CanRC / AmerRC** (75 churches)
+- `canrc.kml` -> **CanRC / AmerRC** (70 churches)
 - `rcus.kml` -> **RCUS** (55 churches)
 - `frcna_hrc.kml` -> **FRCNA / HRC** (35 churches)
 - `presrc.kml` -> **PresRC** (7 churches)
@@ -25,12 +25,12 @@ Google My Maps only preserves custom KML pin colors when importing into an **emp
 
 ## Option B: CSV Layers + "Style by Data Column"
 If you prefer spreadsheets, import each file from `dist/google_my_maps/csv/` into an empty layer, choose **Address** for location and **Name** for title, then click **Uniform style -> Group places by -> Style by data column: `Denomination`**:
-- `pca.csv` — **PCA** (1599 churches)
+- `pca.csv` — **PCA** (1689 churches)
 - `opc.csv` — **OPC** (339 churches)
-- `arpc.csv` — **ARPC** (267 churches)
+- `arpc.csv` — **ARPC** (269 churches)
 - `urcna.csv` — **URCNA** (141 churches)
 - `rpcna.csv` — **RPCNA** (91 churches)
-- `canrc_amerrc.csv` — **CanRC / AmerRC** (75 churches)
+- `canrc.csv` — **CanRC / AmerRC** (70 churches)
 - `rcus.csv` — **RCUS** (55 churches)
 - `frcna_hrc.csv` — **FRCNA / HRC** (35 churches)
 - `presrc.csv` — **PresRC** (7 churches)
