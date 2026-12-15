@@ -6,7 +6,17 @@ import { test } from 'node:test';
 import * as cheerio from 'cheerio';
 import { exportAll, hexToKmlColor, MY_MAPS_COLUMNS, MY_MAPS_LIMITS, partitionLayers, sanitizeMapAddress } from '../src/export.js';
 import { geocodeChurches, simplifyForGeocode, splitUsAddress } from '../src/geocode.js';
-import { buildPlacesFieldMask, matchPlaceToChurch, syncPlaces } from '../src/places.js';
+import {
+  applyPlaceCandidate,
+  buildPlacesFieldMask,
+  canonicalChurchName,
+  extractStateOrProvince,
+  markNoMapsListing,
+  matchPlaceToChurch,
+  NO_MAPS_LISTING,
+  searchPlaceCandidates,
+  syncPlaces,
+} from '../src/places.js';
 import { appendEvents, compactChangelog, inferEventCommand, loadChurches, loadStaged, readEvents, saveChurches, saveStaged } from '../src/store.js';
 import { applyStagedChanges, checkWebsites, computeStagedChanges, rejectStagedChanges, SCRAPERS, scrapeDirectory, stageRedirectFixes } from '../src/sync.js';
 import { parseArpcDetailHtml, parseArpcStoreRecord } from '../src/scrapers/arpc.js';
@@ -743,4 +753,509 @@ test('findChurchWebsites filters Places matches and persists website and google_
     const $arpc = cheerio.load(fs.readFileSync(exported.myMapsKmls[0], 'utf8'), { xmlMode: true });
     const lastDataNames = $arpc('Placemark').map((_, pm) => $arpc(pm).find('ExtendedData Data').last().attr('name')).get();
     assert.deepEqual(lastDataNames, ['Maps', 'Maps', 'Maps']);
+  }));
+
+test('searchPlaceCandidates and applyPlaceCandidate handle moved churches and optional details pull', async () =>
+  withTempDir(async (tmp) => {
+    const church = {
+      id: 'pca-moved',
+      name: 'Grace Presbyterian Church',
+      denomination: 'PCA',
+      worship_address: '10 Old St, Greenville, SC 29601',
+      latitude: 34.85,
+      longitude: -82.39,
+      status: 'active',
+    };
+    saveChurches('PCA', [church], tmp);
+
+    let capturedBody = null;
+    let capturedMask = '';
+    const searchRes = await searchPlaceCandidates(church, {
+      apiKey: 'test-key',
+      fetchImpl: async (_url, init) => {
+        capturedBody = JSON.parse(init.body);
+        capturedMask = init.headers['X-Goog-FieldMask'];
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            places: [
+              {
+                id: 'ChIJ_moved',
+                displayName: { text: 'Grace Presbyterian Church' },
+                formattedAddress: '500 New Campus Blvd, Taylors, SC 29687, USA',
+                location: { latitude: 34.92, longitude: -82.31 },
+                googleMapsUri: 'https://maps.google.com/?cid=999',
+              },
+            ],
+          }),
+        };
+      },
+    });
+    assert.equal(capturedBody.locationBias.circle.radius, 25000);
+    assert.equal(capturedMask, buildPlacesFieldMask([], { details: false }));
+    assert.equal(searchRes.candidates.length, 1);
+    assert.ok(searchRes.candidates[0].distanceKm > 5);
+
+    const saved = applyPlaceCandidate(church, searchRes.candidates[0], {
+      updateLocation: true,
+      pullDetails: true,
+      details: { phone: '(864) 555-9999', website: 'https://gracegreenville.org/' },
+      autoApprove: true,
+      repoRoot: tmp,
+    });
+    assert.equal(saved.staged, 1);
+    assert.equal(saved.applied, 1);
+
+    const [updated] = loadChurches('PCA', tmp);
+    assert.equal(updated.google_place_id, 'ChIJ_moved');
+    assert.equal(updated.google_maps_url, 'https://maps.google.com/?cid=999');
+    assert.equal(updated.worship_address, '500 New Campus Blvd, Taylors, SC 29687');
+    assert.equal(updated.latitude, 34.92);
+    assert.equal(updated.phone, '(864) 555-9999');
+    assert.equal(updated.website, 'https://gracegreenville.org/');
+  }));
+
+test('phone and website deterministic matching finds address-less churches and syncs only missing address/coords', async () =>
+  withTempDir(async (tmp) => {
+    const noAddrChurch = {
+      id: 'pca-no-addr',
+      name: 'Abingdon Presbyterian Church',
+      denomination: 'PCA',
+      presbytery: 'Westminster',
+      phone: '(276) 628-9887',
+      status: 'active',
+    };
+    const alreadyComplete = {
+      id: 'pca-complete',
+      name: 'Complete PCA',
+      denomination: 'PCA',
+      worship_address: '100 Main St, Abingdon, VA 24210',
+      latitude: 36.71,
+      longitude: -81.97,
+      google_maps_url: 'https://maps.google.com/?cid=777',
+      status: 'active',
+    };
+    const movedChurch = {
+      id: 'pca-moved-phone',
+      name: 'Moved Fellowship PCA',
+      denomination: 'PCA',
+      worship_address: '10 Old St, Columbia, SC 29201',
+      latitude: 34.0,
+      longitude: -81.03,
+      phone: '(803) 555-1234',
+      status: 'active',
+    };
+    const stationaryChurch = {
+      id: 'pca-stationary',
+      name: 'Stationary PCA',
+      denomination: 'PCA',
+      worship_address: '50 Stay St, Columbia, SC 29201',
+      latitude: 34.01,
+      longitude: -81.03,
+      status: 'active',
+    };
+
+    // Phone and website matching work even >10km away or with requireIdentifierMatch: true
+    assert.equal(
+      matchPlaceToChurch(noAddrChurch, {
+        displayName: { text: 'Different Name Entirely' },
+        nationalPhoneNumber: '276-628-9887',
+      }, { requireIdentifierMatch: true }),
+      true
+    );
+    assert.equal(
+      matchPlaceToChurch({ ...noAddrChurch, phone: '', website: 'https://abingdonpca.org/' }, {
+        displayName: { text: 'Abingdon Reformed' },
+        websiteUri: 'http://www.abingdonpca.org/contact',
+      }, { requireIdentifierMatch: true }),
+      true
+    );
+    assert.equal(
+      matchPlaceToChurch(noAddrChurch, {
+        displayName: { text: 'Abingdon Presbyterian Church' },
+        nationalPhoneNumber: '555-000-1111',
+      }, { requireIdentifierMatch: true }),
+      false
+    );
+
+    // Same-state + canonical name auto-matching (even >2km away, ignoring acronym / spelled-out differences)
+    assert.equal(extractStateOrProvince('11738 Grant Rd, Cypress, TX 77429, USA'), 'TX');
+    assert.equal(extractStateOrProvince('Hamilton, Ontario'), 'ON');
+    assert.equal(canonicalChurchName('Faith Fellowship ARP Church'), 'faith fellowship');
+    assert.equal(canonicalChurchName('Faith Fellowship Associate Reformed Presbyterian Church'), 'faith fellowship');
+    assert.equal(canonicalChurchName('Sterling RP Church'), 'sterling');
+    assert.equal(canonicalChurchName('Sterling Reformed Presbyterian Church, RPCNA'), 'sterling');
+
+    assert.equal(
+      matchPlaceToChurch(
+        {
+          name: 'Faith Fellowship ARP Church',
+          worship_address: '11738 Grant Rd., Cypress, TX, 77429',
+          latitude: 29.947859,
+          longitude: -95.649504,
+        },
+        {
+          displayName: { text: 'Faith Fellowship Associate Reformed Presbyterian Church' },
+          formattedAddress: '11738 Grant Rd, Cypress, TX 77429, USA',
+          location: { latitude: 29.974997, longitude: -95.599051 },
+        }
+      ),
+      true
+    );
+    assert.equal(
+      matchPlaceToChurch(
+        { name: 'Sterling RP Church', worship_address: 'Sterling, KS', latitude: 38.21, longitude: -98.20 },
+        {
+          displayName: { text: 'Sterling Reformed Presbyterian Church, RPCNA' },
+          formattedAddress: '421N N 8th St, Sterling, KS 67579, USA',
+          location: { latitude: 38.7, longitude: -98.2 },
+        }
+      ),
+      true
+    );
+    assert.equal(
+      matchPlaceToChurch(
+        { name: 'Faith Fellowship ARP Church', worship_address: '11738 Grant Rd., Cypress, TX, 77429', latitude: 29.95, longitude: -95.65 },
+        {
+          displayName: { text: 'Faith Fellowship ARP Church' },
+          formattedAddress: '100 Main St, Charlotte, NC 28202, USA',
+          location: { latitude: 35.22, longitude: -80.84 },
+        }
+      ),
+      false
+    );
+    assert.equal(
+      matchPlaceToChurch(
+        { name: 'Faith Fellowship ARP Church', worship_address: '11738 Grant Rd., Cypress, TX, 77429', latitude: 29.95, longitude: -95.65 },
+        {
+          displayName: { text: 'Faith Fellowship Baptist Church' },
+          formattedAddress: '100 Oak St, Cypress, TX 77429, USA',
+          location: { latitude: 29.97, longitude: -95.60 },
+        }
+      ),
+      false
+    );
+
+    saveChurches('PCA', [noAddrChurch, alreadyComplete, movedChurch, stationaryChurch], tmp);
+
+    // places find links-only leaves stationary & moved addresses untouched when no fieldPolicies chosen
+    const linksOnly = await syncPlaces({
+      mode: 'find',
+      matchContact: true,
+      denoms: ['PCA'],
+      autoApprove: true,
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: async () => ({
+        ok: true,
+        status: 200,
+        json: async () => ({
+          places: [
+            {
+              id: 'ChIJ_stay',
+              displayName: { text: 'Stationary PCA' },
+              formattedAddress: '50 Stay Rd, Columbia, SC 29201, USA',
+              location: { latitude: 34.011, longitude: -81.031 },
+              googleMapsUri: 'https://maps.google.com/?cid=991',
+            },
+          ],
+        }),
+      }),
+    });
+    assert.equal(linksOnly.fieldsUpdated.address, 0);
+    assert.equal(linksOnly.fieldsUpdated.coords, 0);
+    assert.equal(loadChurches('PCA', tmp).find((c) => c.id === 'pca-stationary').worship_address, '50 Stay St, Columbia, SC 29201');
+
+    // Reset pca-stationary link and test places find with explicit per-field sync policies
+    saveChurches('PCA', [noAddrChurch, alreadyComplete, movedChurch, stationaryChurch], tmp);
+
+    const findRes = await syncPlaces({
+      mode: 'find',
+      matchContact: true,
+      fieldPolicies: { address: 'overwrite', coords: 'overwrite', website: 'missing' },
+      denoms: ['PCA'],
+      autoApprove: true,
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: async (_url, init) => {
+        const q = JSON.parse(init.body).textQuery;
+        if (q.includes('Abingdon')) {
+          return {
+            ok: true,
+            status: 200,
+            json: async () => ({
+              places: [
+                {
+                  id: 'ChIJ_abingdon',
+                  displayName: { text: 'Abingdon PCA' },
+                  formattedAddress: '123 Church Ln, Abingdon, VA 24210, USA',
+                  location: { latitude: 36.7098, longitude: -81.9773 },
+                  nationalPhoneNumber: '+1 276-628-9887',
+                  websiteUri: 'https://abingdonpca.org/',
+                  googleMapsUri: 'https://maps.google.com/?cid=888',
+                },
+              ],
+            }),
+          };
+        }
+        if (q.includes('Moved')) {
+          return {
+            ok: true,
+            status: 200,
+            json: async () => ({
+              places: [
+                {
+                  id: 'ChIJ_moved_phone',
+                  displayName: { text: 'Moved Fellowship PCA' },
+                  formattedAddress: '999 New St, Lexington, SC 29072, USA',
+                  location: { latitude: 33.98, longitude: -81.23 },
+                  nationalPhoneNumber: '803-555-1234',
+                  googleMapsUri: 'https://maps.google.com/?cid=990',
+                },
+              ],
+            }),
+          };
+        }
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            places: [
+              {
+                id: 'ChIJ_stay',
+                displayName: { text: 'Stationary PCA' },
+                formattedAddress: '50 Stay Rd, Columbia, SC 29201, USA',
+                location: { latitude: 34.011, longitude: -81.031 },
+                googleMapsUri: 'https://maps.google.com/?cid=991',
+              },
+            ],
+          }),
+        };
+      },
+    });
+    assert.equal(findRes.candidates, 3);
+    assert.equal(findRes.matched, 3);
+    assert.equal(findRes.detailsCalls, 0);
+    assert.equal(findRes.fieldsUpdated.address, 3); // all 3 overwritten per address: 'overwrite'
+    assert.equal(findRes.fieldsUpdated.coords, 3);
+    assert.equal(findRes.fieldsUpdated.website, 1); // Abingdon filled via website: 'missing'
+
+    const byId = Object.fromEntries(loadChurches('PCA', tmp).map((c) => [c.id, c]));
+    assert.equal(byId['pca-no-addr'].worship_address, '123 Church Ln, Abingdon, VA 24210');
+    assert.equal(byId['pca-no-addr'].website, 'https://abingdonpca.org/');
+    assert.equal(byId['pca-moved-phone'].worship_address, '999 New St, Lexington, SC 29072');
+    assert.equal(byId['pca-stationary'].worship_address, '50 Stay Rd, Columbia, SC 29201');
+    assert.equal(byId['pca-complete'].google_place_id, undefined);
+
+    // Subsequent missing-only address/coords sync needs 0 API calls
+    const syncRes = await syncPlaces({
+      mode: 'sync',
+      fieldPolicies: { address: 'missing', coords: 'missing' },
+      denoms: ['PCA'],
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: async () => {
+        throw new Error('should not call Places API');
+      },
+    });
+    assert.equal(syncRes.candidates, 0);
+
+    // Uncertain candidates from places find are returned directly for zero-extra-search review + fieldPolicies apply cleanly
+    saveChurches('ARPC', [{
+      id: 'arpc-uncertain',
+      name: 'Grace Community',
+      denomination: 'ARPC',
+      worship_address: '10 Main St, Charlotte, NC 28202',
+      latitude: 35.227,
+      longitude: -80.843,
+      status: 'active',
+    }], tmp);
+    const uncRes = await syncPlaces({
+      mode: 'find',
+      fieldPolicies: { address: 'overwrite', coords: 'overwrite', website: 'missing' },
+      denoms: ['ARPC'],
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: async () => ({
+        ok: true,
+        status: 200,
+        json: async () => ({
+          places: [{
+            id: 'ChIJ_uncertain',
+            displayName: { text: 'Charlotte Reformed Chapel' },
+            formattedAddress: '200 New St, Charlotte, NC 28203, USA',
+            location: { latitude: 35.21, longitude: -80.86 },
+            websiteUri: 'https://charlottereformed.org/',
+            googleMapsUri: 'https://maps.google.com/?cid=555',
+          }],
+        }),
+      }),
+    });
+    assert.equal(uncRes.matched, 0);
+    assert.equal(uncRes.uncertain.length, 1);
+    assert.equal(uncRes.uncertain[0].candidates[0].place_id, 'ChIJ_uncertain');
+
+    const acceptedUncertain = applyPlaceCandidate(uncRes.uncertain[0].church, uncRes.uncertain[0].candidates[0], {
+      fieldPolicies: { address: 'overwrite', coords: 'overwrite', website: 'missing' },
+      autoApprove: true,
+      repoRoot: tmp,
+    });
+    assert.equal(acceptedUncertain.applied, 1);
+    const [updatedUncertain] = loadChurches('ARPC', tmp);
+    assert.equal(updatedUncertain.google_place_id, 'ChIJ_uncertain');
+    assert.equal(updatedUncertain.worship_address, '200 New St, Charlotte, NC 28203');
+    assert.equal(updatedUncertain.website, 'https://charlottereformed.org/');
+
+    // Inline onUncertain review persists prior auto-matches immediately and aborts remaining searches on quit
+    saveChurches('KAPC', [
+      {
+        id: 'kapc-1',
+        name: 'First Korean Presbyterian',
+        denomination: 'KAPC',
+        worship_address: '10 Church St, Atlanta, GA 30303',
+        latitude: 33.749,
+        longitude: -84.388,
+        status: 'active',
+      },
+      {
+        id: 'kapc-2',
+        name: 'Hope Community',
+        denomination: 'KAPC',
+        worship_address: '20 Oak St, Atlanta, GA 30303',
+        latitude: 33.751,
+        longitude: -84.39,
+        status: 'active',
+      },
+      {
+        id: 'kapc-3',
+        name: 'Grace Korean Church',
+        denomination: 'KAPC',
+        worship_address: '30 Pine St, Atlanta, GA 30303',
+        latitude: 33.752,
+        longitude: -84.392,
+        status: 'active',
+      },
+    ], tmp);
+
+    let inlinePrompts = 0;
+    const inlineRes = await syncPlaces({
+      mode: 'find',
+      denoms: ['KAPC'],
+      autoApprove: true,
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: async (_url, init) => {
+        const { textQuery } = JSON.parse(init.body);
+        if (textQuery.includes('First Korean Presbyterian')) {
+          return {
+            ok: true,
+            status: 200,
+            json: async () => ({
+              places: [{
+                id: 'ChIJ_kapc1',
+                displayName: { text: 'First Korean Presbyterian Church' },
+                formattedAddress: '10 Church St, Atlanta, GA 30303, USA',
+                location: { latitude: 33.749, longitude: -84.388 },
+                googleMapsUri: 'https://maps.google.com/?cid=101',
+              }],
+            }),
+          };
+        }
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            places: [{
+              id: 'ChIJ_kapc2_maybe',
+              displayName: { text: 'Atlanta Korean Fellowship' },
+              formattedAddress: '999 Far Rd, Atlanta, GA 30318, USA',
+              location: { latitude: 33.8, longitude: -84.45 },
+              googleMapsUri: 'https://maps.google.com/?cid=102',
+            }],
+          }),
+        };
+      },
+      onUncertain: async ({ church }) => {
+        inlinePrompts++;
+        assert.equal(church.id, 'kapc-2');
+        // Auto-match #1 must already be persisted to disk before quit stops the rest
+        const kapcNow = loadChurches('KAPC', tmp);
+        assert.equal(kapcNow[0].google_place_id, 'ChIJ_kapc1');
+        return { quit: true };
+      },
+    });
+    assert.equal(inlinePrompts, 1);
+    assert.equal(inlineRes.searchCalls, 2);
+    assert.equal(inlineRes.matched, 1);
+    assert.equal(inlineRes.applied, 1);
+    assert.equal(inlineRes.uncertain.length, 0);
+
+    // Ignoring a church explicitly sets google_maps_url to "No Maps Listing", skips future find/sync runs,
+    // and omits the sentinel from My Maps KML/CSV while preserving it in full.csv
+    const kapcTwo = loadChurches('KAPC', tmp).find((c) => c.id === 'kapc-2');
+    const ignoreRes = markNoMapsListing(kapcTwo, { autoApprove: true, repoRoot: tmp });
+    assert.equal(ignoreRes.applied, 1);
+    const ignoredKapc = loadChurches('KAPC', tmp).find((c) => c.id === 'kapc-2');
+    assert.equal(ignoredKapc.google_maps_url, NO_MAPS_LISTING);
+
+    saveChurches('KAPC', [ignoredKapc], tmp);
+    const findIgnored = await syncPlaces({
+      mode: 'find',
+      denoms: ['KAPC'],
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: async () => {
+        throw new Error('ignored church should be skipped by find');
+      },
+    });
+    assert.equal(findIgnored.candidates, 0);
+
+    const syncIgnored = await syncPlaces({
+      mode: 'sync',
+      fields: ['website'],
+      denoms: ['KAPC'],
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: async () => {
+        throw new Error('ignored church should be skipped by sync');
+      },
+    });
+    assert.equal(syncIgnored.candidates, 0);
+
+    saveChurches('KAPC', [ignoredKapc], tmp);
+    const ignoredExport = exportAll({ repoRoot: tmp });
+    const kapcKml = fs.readFileSync(ignoredExport.myMapsKmls.find((p) => p.endsWith('kapc.kml')), 'utf8');
+    const kapcCsv = fs.readFileSync(ignoredExport.myMapsCsvs.find((p) => p.endsWith('kapc.csv')), 'utf8');
+    const ignoredFullCsv = fs.readFileSync(ignoredExport.fullCsv, 'utf8');
+    assert.ok(!kapcKml.includes(NO_MAPS_LISTING));
+    assert.ok(!kapcCsv.includes(NO_MAPS_LISTING));
+    assert.ok(ignoredFullCsv.includes(NO_MAPS_LISTING));
+
+    // Congregations with "Study" in the name are skipped without querying Places API
+    saveChurches('KAPC', [{
+      id: 'kapc-study',
+      name: 'Oak Bible Study',
+      denomination: 'KAPC',
+      worship_address: '456 Study Ln, Atlanta, GA 30303',
+      status: 'active',
+    }], tmp);
+    const findStudy = await syncPlaces({
+      mode: 'find',
+      denoms: ['KAPC'],
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: async () => {
+        throw new Error('Study group should be skipped by find');
+      },
+    });
+    assert.equal(findStudy.candidates, 0);
   }));

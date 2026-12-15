@@ -19,6 +19,7 @@
     "places": "node ./bin/cli.js places",
     "geocode": "node ./bin/cli.js geocode",
     "check-websites": "node ./bin/cli.js check-websites",
+    "verify-addresses": "node ./bin/cli.js verify-addresses",
     "review": "node ./bin/cli.js review",
     "export": "node ./bin/cli.js export",
     "tui": "node ./bin/cli.js tui",

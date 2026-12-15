@@ -54,6 +54,9 @@ export function getPaths(repoRoot) {
 
 export const cleanText = (val) => (val == null ? '' : String(val).replace(/\s+/g, ' ').trim());
 
+export const NO_MAPS_LISTING = 'No Maps Listing';
+export const isNoMapsListing = (val) => cleanText(val || '') === NO_MAPS_LISTING;
+
 export function normalizeUrl(url) {
   const val = cleanText(url);
   if (!val || ['none', 'n/a', 'na', '-'].includes(val.toLowerCase())) return '';
@@ -221,6 +224,7 @@ export function inferEventCommand(ev) {
   if (ev?.source === 'google_places') return 'places';
   if (ev?.source?.startsWith('directory_sync:')) return 'sync';
   if (ev?.source === 'website_check' || ev?.source === 'website_checker') return 'check-websites';
+  if (ev?.source === 'website_scrape') return 'verify-addresses';
   if (ev?.action === 'import') return 'import';
   return ev?.source || 'manual';
 }

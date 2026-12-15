@@ -4,11 +4,13 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { stripMeetingPrefix } from './address.js';
 import {
   bestAddress,
   ensureDenominations,
   getDenominationMap,
   getPaths,
+  isNoMapsListing,
   loadChurches,
   usingMailingFallback,
 } from './store.js';
@@ -47,11 +49,13 @@ const PLACEHOLDER_ADDR_RE = /^(?:tbd|n\/a|na|none|unknown|virtual|online|-+)$/i;
 
 export function sanitizeMapAddress(raw) {
   let addr = String(raw ?? '').replace(/\s+/g, ' ').trim();
-  if (!addr || PLACEHOLDER_ADDR_RE.test(addr) || PO_BOX_START_RE.test(addr)) return '';
+  const initialStreet = stripMeetingPrefix(addr);
+  if (!addr || !initialStreet || PLACEHOLDER_ADDR_RE.test(initialStreet) || PO_BOX_START_RE.test(initialStreet)) return '';
   addr = addr.replace(/\b0\s+0\s+(\d{3})\b/g, '00$1').replace(/\b0\s+(\d{4})\b/g, '0$1');
   addr = addr.replace(INLINE_PO_BOX_RE, ', ');
   addr = addr.replace(/\s*,\s*(?:,\s*)+/g, ', ').replace(/^,\s*|,\s*$/g, '').replace(/\s+/g, ' ').trim();
-  if (!addr || PLACEHOLDER_ADDR_RE.test(addr) || PO_BOX_START_RE.test(addr)) return '';
+  const streetOnly = stripMeetingPrefix(addr);
+  if (!streetOnly || PLACEHOLDER_ADDR_RE.test(streetOnly) || PO_BOX_START_RE.test(streetOnly)) return '';
   return addr;
 }
 
@@ -287,7 +291,7 @@ export function exportAll({ includeAddressOnly = true, repoRoot = undefined } = 
       ['Email', c.email],
       ['Website', c.website],
       ['Last Verified', c.last_verified],
-      ['Maps', c.google_maps_url],
+      ['Maps', isNoMapsListing(c.google_maps_url) ? '' : c.google_maps_url],
     ]
       .filter(([, v]) => v)
       .map(([k, v]) => `${indent}    <Data name="${escXml(k)}"><value>${escXml(v)}</value></Data>`)
@@ -295,7 +299,8 @@ export function exportAll({ includeAddressOnly = true, repoRoot = undefined } = 
     const point = c.latitude != null && c.longitude != null
       ? `\n${indent}  <Point><coordinates>${c.longitude},${c.latitude},0</coordinates></Point>`
       : '';
-    return `${indent}<Placemark>\n${indent}  <name>${escXml(c.name)}</name>${addr ? `\n${indent}  <address>${escXml(addr)}</address>` : ''}\n${buildInlineStyleXml(c.denomination, `${indent}  `)}\n${indent}  <ExtendedData>\n${extFields}\n${indent}  </ExtendedData>${point}\n${indent}</Placemark>`;
+    const kmlGeoAddr = stripMeetingPrefix(addr) || addr;
+    return `${indent}<Placemark>\n${indent}  <name>${escXml(c.name)}</name>${kmlGeoAddr ? `\n${indent}  <address>${escXml(kmlGeoAddr)}</address>` : ''}\n${buildInlineStyleXml(c.denomination, `${indent}  `)}\n${indent}  <ExtendedData>\n${extFields}\n${indent}  </ExtendedData>${point}\n${indent}</Placemark>`;
   };
 
   // 1a. Individual per-layer KML files
@@ -350,7 +355,14 @@ export function exportAll({ includeAddressOnly = true, repoRoot = undefined } = 
     const rows = [
       MY_MAPS_COLUMNS.map(csvCell).join(','),
       ...layer.churches.map((c) =>
-        [c.name, displayDenomAcronym(c), c._mapAddress ?? bestAddress(c), c.website || '', formatDetails(c), c.google_maps_url || ''].map(csvCell).join(',')
+        [
+          c.name,
+          displayDenomAcronym(c),
+          c._mapAddress ?? bestAddress(c),
+          c.website || '',
+          formatDetails(c),
+          isNoMapsListing(c.google_maps_url) ? '' : (c.google_maps_url || ''),
+        ].map(csvCell).join(',')
       ),
     ];
     const outPath = path.join(paths.myMapsCsvDir, `${layer.slug}.csv`);

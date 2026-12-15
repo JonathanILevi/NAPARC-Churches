@@ -3,6 +3,7 @@
  */
 
 import crypto from 'node:crypto';
+import { compareAddresses, preserveMeetingPrefix } from './address.js';
 import {
   SCRAPERS,
   resolveDenomAcronym,
@@ -11,6 +12,7 @@ import {
 import {
   appendEvents,
   bestAddress,
+  cleanText,
   extractCityStateHint,
   inferEventCommand,
   loadChurches,
@@ -54,13 +56,19 @@ export function computeStagedChanges(denom, existing, fetched, { source = 'direc
     const diffs = [];
     for (const f of DIFF_FIELDS) {
       const oldV = match[f] ?? null;
-      const newV = incoming[f] ?? null;
+      let newV = incoming[f] ?? null;
       if (newV == null || newV === '') continue;
+      if (f === 'worship_address' && oldV) {
+        newV = preserveMeetingPrefix(oldV, newV);
+        if (cleanText(oldV) === cleanText(newV)) continue;
+      }
       if (typeof oldV === 'number' && typeof newV === 'number' && Math.abs(oldV - newV) < 1e-5) continue;
       if (oldV !== newV) diffs.push({ field: f, old: oldV, new: newV });
     }
-    const addrChanged = diffs.some(
-      (d) => d.field === 'worship_address' || (d.field === 'mailing_address' && !match.worship_address && !incoming.worship_address)
+    const worshipDiff = diffs.find((d) => d.field === 'worship_address');
+    const addrChanged = Boolean(
+      (worshipDiff && !compareAddresses(worshipDiff.old || '', worshipDiff.new || '').samePhysicalAddress) ||
+      diffs.some((d) => d.field === 'mailing_address' && !match.worship_address && !incoming.worship_address)
     );
     const incomingHasCoords = incoming.latitude != null && incoming.longitude != null;
     if (addrChanged && !incomingHasCoords) {

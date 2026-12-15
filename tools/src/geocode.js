@@ -3,8 +3,10 @@
  * OpenStreetMap Nominatim (fallback for Canadian/international/unmatched addresses).
  */
 
+import { extractStateOrProvince, stripMeetingPrefix } from './address.js';
 import { sanitizeMapAddress } from './export.js';
-import { appendEvents, cleanText, loadChurches, saveChurches } from './store.js';
+import { haversineKm } from './places.js';
+import { appendEvents, bestAddress, cleanText, loadChurches, readEvents, saveChurches } from './store.js';
 
 const US_STATES = new Set([
   'AL', 'AK', 'AZ', 'AR', 'CA', 'CO', 'CT', 'DE', 'FL', 'GA',
@@ -24,9 +26,28 @@ const NORTH_AMERICA_CODES = new Set(['US', 'CA', 'MX', 'PR', 'GU']);
 const CA_POSTAL_RE = /\b[A-Z]\d[A-Z]\s?\d[A-Z]\d\b/i;
 
 export function simplifyForGeocode(addr) {
-  let s = cleanText(addr);
-  // Strip inline venue notes like ", Meets at Harmon Memorial Church..."
-  s = s.replace(/,?\s*\bmeets\s+at\b[^,]*/gi, '');
+  let s = cleanText(String(addr || '').replace(/[\u200B-\u200D\uFEFF]/g, ''));
+  if (!s) return '';
+  // If multiple worship times/locations are listed, geocode the primary location
+  s = s.replace(/\s+-\s+(?:afternoons?|evenings?|pm)\b.*$/i, '');
+  // Strip parenthetical venue/room/direction notes
+  s = s.replace(/\s*\([^)]*\)/g, '');
+  // Strip trailing non-ASCII tokens and country names
+  s = s.replace(/(?:,\s*|\s+)[^\x00-\x7F]+$/g, '');
+  s = s.replace(/,?\s*\b(?:United States(?: of America)?|USA|Canada)\s*$/i, '');
+  // Strip leading time-of-day prefixes and "Meeting at <Venue>" prefixes
+  s = s.replace(/^(?:mornings?|afternoons?|evenings?)\s+at\s+/i, '');
+  s = stripMeetingPrefix(cleanText(s));
+  // Drop any remaining leading non-street venue comma segments before a numbered street segment
+  const commaParts = s.split(',').map((p) => p.trim()).filter(Boolean);
+  if (commaParts.length >= 2) {
+    const streetIdx = commaParts.findIndex((p) => /^\d+(?:-[A-Za-z0-9]+)?[A-Za-z]?\s+[A-Za-z0-9]/.test(p));
+    if (streetIdx > 0 && streetIdx < commaParts.length - 1 && !/^\d+$/.test(commaParts[0])) {
+      s = commaParts.slice(streetIdx).join(', ');
+    }
+  }
+  // Simplify letter-suffixed house numbers (e.g. 800-A -> 800) while preserving numeric Queens hyphens (43-29)
+  s = s.replace(/(^|[,\s])(\d+)-[A-Za-z]\b/g, '$1$2');
   // Strip suite/unit/apt/room/bldg/# designators
   s = s.replace(/,?\s*\b(?:suite|ste\.?|unit|apt\.?|apartment|room|rm\.?|bldg\.?|building)\s+[A-Za-z0-9-]+/gi, '');
   s = s.replace(/\s+#[A-Za-z0-9-]+/g, '');
@@ -203,10 +224,18 @@ export async function geocodePhoton(items, { delayMs = 300, fetchImpl = fetch, t
         if (res.ok) {
           const payload = await res.json();
           const features = Array.isArray(payload?.features) ? payload.features : [];
+          const targetState = extractStateOrProvince(item.address);
           const hit = features.find((f) => {
             const code = String(f?.properties?.countrycode || '').toUpperCase();
             const [lon, lat] = f?.geometry?.coordinates || [];
-            return NORTH_AMERICA_CODES.has(code) && Number.isFinite(Number(lat)) && Number.isFinite(Number(lon));
+            if (!NORTH_AMERICA_CODES.has(code) || !Number.isFinite(Number(lat)) || !Number.isFinite(Number(lon))) {
+              return false;
+            }
+            if (targetState && f?.properties?.state) {
+              const featState = extractStateOrProvince(f.properties.state);
+              if (featState && featState !== targetState) return false;
+            }
+            return true;
           });
           if (hit) {
             const [lon, lat] = hit.geometry.coordinates;
@@ -280,6 +309,79 @@ export async function geocodeGoogle(items, { apiKey = '', delayMs = 100, fetchIm
   return coords;
 }
 
+async function runGeocodePipeline(
+  candidates,
+  { censusOnly = false, fetchImpl = fetch, delayMs = 1100, googleApiKey = '', onProgress = null } = {}
+) {
+  const usItems = candidates.filter((item) => item.parts !== null).map((item) => ({ id: item.church.id, parts: item.parts }));
+  const censusMatches = usItems.length ? await geocodeCensusBatch(usItems, { fetchImpl }) : new Map();
+
+  const remaining = candidates
+    .filter((item) => !censusMatches.has(item.church.id))
+    .map((item) => ({ id: item.church.id, address: item.address }));
+  const nominatimMatches = !censusOnly && remaining.length
+    ? await geocodeNominatim(remaining, { delayMs, fetchImpl, onProgress })
+    : new Map();
+
+  const afterNominatim = remaining.filter((item) => !nominatimMatches.has(item.id));
+  const photonDelayMs = delayMs === 0 ? 0 : Math.min(delayMs, 300);
+  const photonMatches = !censusOnly && afterNominatim.length
+    ? await geocodePhoton(afterNominatim, { delayMs: photonDelayMs, fetchImpl, onProgress })
+    : new Map();
+
+  const afterPhoton = afterNominatim.filter((item) => !photonMatches.has(item.id));
+  const googleDelayMs = delayMs === 0 ? 0 : Math.min(delayMs, 100);
+  const googleMatches = !censusOnly && googleApiKey && afterPhoton.length
+    ? await geocodeGoogle(afterPhoton, { apiKey: googleApiKey, delayMs: googleDelayMs, fetchImpl, onProgress })
+    : new Map();
+
+  const allMatches = new Map([...censusMatches, ...nominatimMatches, ...photonMatches, ...googleMatches]);
+  return {
+    usItems,
+    censusMatches,
+    remaining,
+    nominatimMatches,
+    afterNominatim,
+    photonMatches,
+    afterPhoton,
+    googleMatches,
+    allMatches,
+  };
+}
+
+function persistGeocodedCoords(allChurches, coordById, repoRoot, summaryPrefix = 'Geocoded coordinates') {
+  const updatedByDenom = new Map();
+  const today = new Date().toISOString().slice(0, 10);
+  const byDenom = new Map();
+
+  for (const c of allChurches) {
+    if (!byDenom.has(c.denomination)) byDenom.set(c.denomination, []);
+    const coord = coordById.get(c.id);
+    if (coord && (Number(c.latitude) !== coord.latitude || Number(c.longitude) !== coord.longitude)) {
+      byDenom.get(c.denomination).push({ ...c, ...coord, last_verified: today });
+      updatedByDenom.set(c.denomination, (updatedByDenom.get(c.denomination) || 0) + 1);
+    } else {
+      byDenom.get(c.denomination).push(c);
+    }
+  }
+
+  const now = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
+  const events = [];
+  for (const [denom, count] of [...updatedByDenom.entries()].sort(([a], [b]) => a.localeCompare(b))) {
+    saveChurches(denom, byDenom.get(denom), repoRoot);
+    events.push({
+      timestamp: now,
+      action: 'verify',
+      command: 'geocode',
+      denomination: denom,
+      source: 'geocoder',
+      summary: `${summaryPrefix} for ${count} congregation(s)`,
+    });
+  }
+  appendEvents(events, repoRoot);
+  return updatedByDenom;
+}
+
 export async function geocodeChurches({
   denoms = [],
   limit = null,
@@ -305,60 +407,21 @@ export async function geocodeChurches({
   }
   if (limit != null && limit > 0) candidates = candidates.slice(0, limit);
 
-  const usItems = candidates.filter((item) => item.parts !== null).map((item) => ({ id: item.church.id, parts: item.parts }));
-  const censusMatches = usItems.length ? await geocodeCensusBatch(usItems, { fetchImpl }) : new Map();
+  const {
+    usItems,
+    censusMatches,
+    remaining,
+    nominatimMatches,
+    afterNominatim,
+    photonMatches,
+    afterPhoton,
+    googleMatches,
+    allMatches,
+  } = await runGeocodePipeline(candidates, { censusOnly, fetchImpl, delayMs, googleApiKey, onProgress });
 
-  const remaining = candidates
-    .filter((item) => !censusMatches.has(item.church.id))
-    .map((item) => ({ id: item.church.id, address: item.address }));
-  const nominatimMatches = !censusOnly && remaining.length
-    ? await geocodeNominatim(remaining, { delayMs, fetchImpl, onProgress })
+  const updatedByDenom = !dryRun && allMatches.size
+    ? persistGeocodedCoords(allChurches, allMatches, repoRoot)
     : new Map();
-
-  const afterNominatim = remaining.filter((item) => !nominatimMatches.has(item.id));
-  const photonDelayMs = delayMs === 0 ? 0 : Math.min(delayMs, 300);
-  const photonMatches = !censusOnly && afterNominatim.length
-    ? await geocodePhoton(afterNominatim, { delayMs: photonDelayMs, fetchImpl, onProgress })
-    : new Map();
-
-  const afterPhoton = afterNominatim.filter((item) => !photonMatches.has(item.id));
-  const googleDelayMs = delayMs === 0 ? 0 : Math.min(delayMs, 100);
-  const googleMatches = !censusOnly && googleApiKey && afterPhoton.length
-    ? await geocodeGoogle(afterPhoton, { apiKey: googleApiKey, delayMs: googleDelayMs, fetchImpl, onProgress })
-    : new Map();
-
-  const allMatches = new Map([...censusMatches, ...nominatimMatches, ...photonMatches, ...googleMatches]);
-  const updatedByDenom = new Map();
-  const today = new Date().toISOString().slice(0, 10);
-
-  if (!dryRun && allMatches.size) {
-    const byDenom = new Map();
-    for (const c of allChurches) {
-      if (!byDenom.has(c.denomination)) byDenom.set(c.denomination, []);
-      const coord = allMatches.get(c.id);
-      if (coord) {
-        byDenom.get(c.denomination).push({ ...c, ...coord, last_verified: today });
-        updatedByDenom.set(c.denomination, (updatedByDenom.get(c.denomination) || 0) + 1);
-      } else {
-        byDenom.get(c.denomination).push(c);
-      }
-    }
-
-    const now = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
-    const events = [];
-    for (const [denom, count] of [...updatedByDenom.entries()].sort(([a], [b]) => a.localeCompare(b))) {
-      saveChurches(denom, byDenom.get(denom), repoRoot);
-      events.push({
-        timestamp: now,
-        action: 'verify',
-        command: 'geocode',
-        denomination: denom,
-        source: 'geocoder',
-        summary: `Geocoded coordinates for ${count} congregation(s)`,
-      });
-    }
-    appendEvents(events, repoRoot);
-  }
 
   return {
     candidates: candidates.length,
@@ -374,5 +437,159 @@ export async function geocodeChurches({
     totalMatched: allMatches.size,
     unmatched: candidates.length - allMatches.size,
     updatedByDenom: Object.fromEntries(updatedByDenom),
+  };
+}
+
+/**
+ * Re-geocode churches whose addresses were updated via `verify-addresses`:
+ * - Keeps/restores the previous (Google Places) coordinates if the newly geocoded pin is within `maxKeepKm`.
+ * - Updates to the new coordinates if the address moved farther than `maxKeepKm` (or had no prior coords).
+ * - Emits a warning if the new address could not be geocoded.
+ */
+export async function recheckVerifyAddressCoords({
+  denoms = [],
+  limit = null,
+  maxKeepKm = 0.5,
+  dryRun = false,
+  repoRoot = undefined,
+  fetchImpl = fetch,
+  delayMs = 1100,
+  googleApiKey = process.env.GOOGLE_MAPS_API_KEY || process.env.GOOGLE_GEOCODING_API_KEY || '',
+  onProgress = null,
+} = {}) {
+  const targetDenoms = denoms.length ? new Set(denoms.map((d) => d.toUpperCase())) : null;
+  const allChurches = loadChurches(null, repoRoot);
+  const byId = new Map(allChurches.map((c) => [c.id, c]));
+
+  const verifyEvents = readEvents({ repoRoot }).reverse().filter((ev) => ev.command === 'verify-addresses');
+  const oldCoordsById = new Map();
+  const targetIds = [];
+  const seenIds = new Set();
+
+  for (const ev of verifyEvents) {
+    if (!ev.church_id) continue;
+    if (!seenIds.has(ev.church_id)) {
+      seenIds.add(ev.church_id);
+      targetIds.push(ev.church_id);
+    }
+    if (!oldCoordsById.has(ev.church_id)) {
+      const latDiff = (ev.diffs || []).find((d) => d.field === 'latitude' && d.old != null);
+      const lonDiff = (ev.diffs || []).find((d) => d.field === 'longitude' && d.old != null);
+      if (latDiff && lonDiff && Number.isFinite(Number(latDiff.old)) && Number.isFinite(Number(lonDiff.old))) {
+        oldCoordsById.set(ev.church_id, { latitude: Number(latDiff.old), longitude: Number(lonDiff.old) });
+      }
+    }
+  }
+
+  let targets = [];
+  for (const id of targetIds) {
+    const church = byId.get(id);
+    if (!church) continue;
+    if (targetDenoms && !targetDenoms.has(church.denomination.toUpperCase())) continue;
+    const oldCoord = oldCoordsById.get(id) || (
+      church.latitude != null && church.longitude != null
+        ? { latitude: Number(church.latitude), longitude: Number(church.longitude) }
+        : null
+    );
+    const addr = sanitizeMapAddress(church.worship_address) || sanitizeMapAddress(church.mailing_address);
+    targets.push({ church, oldCoord, address: addr, parts: addr ? splitUsAddress(addr) : null });
+  }
+  if (limit != null && limit > 0) targets = targets.slice(0, limit);
+
+  const geocodable = targets.filter((t) => t.address);
+  const { googleMatches, allMatches } = await runGeocodePipeline(geocodable, {
+    censusOnly: false,
+    fetchImpl,
+    delayMs,
+    googleApiKey,
+    onProgress,
+  });
+
+  const coordToSave = new Map();
+  const details = [];
+  const warnings = [];
+  let restoredOld = 0;
+  let keptOld = 0;
+  let updated = 0;
+  let filled = 0;
+  let notFound = 0;
+
+  for (const t of targets) {
+    const c = t.church;
+    const newCoord = allMatches.get(c.id) || null;
+    if (!newCoord) {
+      notFound++;
+      const warnItem = {
+        church_id: c.id,
+        denomination: c.denomination,
+        name: c.name,
+        address: bestAddress(c),
+        simplified: t.address ? simplifyForGeocode(t.address) : '',
+        hadOldCoords: Boolean(t.oldCoord),
+      };
+      warnings.push(warnItem);
+      details.push({ ...warnItem, outcome: 'not_found', distanceKm: null, chosenCoord: null });
+      continue;
+    }
+
+    let chosenCoord = newCoord;
+    let outcome = 'filled';
+    let distanceKm = null;
+
+    if (t.oldCoord) {
+      distanceKm = Number(haversineKm(t.oldCoord.latitude, t.oldCoord.longitude, newCoord.latitude, newCoord.longitude).toFixed(3));
+      if (distanceKm <= maxKeepKm) {
+        chosenCoord = t.oldCoord;
+        const alreadySame =
+          c.latitude != null &&
+          c.longitude != null &&
+          Number(c.latitude) === t.oldCoord.latitude &&
+          Number(c.longitude) === t.oldCoord.longitude;
+        if (alreadySame) {
+          outcome = 'kept_old';
+          keptOld++;
+        } else {
+          outcome = 'restored_old';
+          restoredOld++;
+        }
+      } else {
+        outcome = 'updated';
+        updated++;
+      }
+    } else {
+      filled++;
+    }
+
+    coordToSave.set(c.id, chosenCoord);
+    details.push({
+      church_id: c.id,
+      denomination: c.denomination,
+      name: c.name,
+      address: bestAddress(c),
+      outcome,
+      distanceKm,
+      oldCoord: t.oldCoord,
+      newCoord,
+      chosenCoord,
+    });
+  }
+
+  const updatedByDenom = !dryRun && coordToSave.size
+    ? persistGeocodedCoords(allChurches, coordToSave, repoRoot, 'Verified/updated coordinates after verify-addresses for')
+    : new Map();
+
+  return {
+    total: targets.length,
+    matched: targets.length - notFound,
+    restoredOld,
+    keptOld,
+    updated,
+    filled,
+    notFound,
+    maxKeepKm,
+    details,
+    warnings,
+    updatedByDenom: Object.fromEntries(updatedByDenom),
+    ...(googleMatches.error ? { googleError: googleMatches.error } : {}),
   };
 }
