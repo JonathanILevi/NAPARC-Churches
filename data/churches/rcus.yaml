@@ -6,12 +6,14 @@ churches:
     name: Christ Reformed Church
     denomination: RCUS
     presbytery: South Central
-    worship_address: 600 W 21st St, Casper, WY
+    worship_address: 600 W 21st St, Casper, WY 82601
     mailing_address: 600 W 21st St. Casper WY 82601
-    latitude: 42.829031
-    longitude: -106.33325
+    latitude: 42.829051
+    longitude: -106.333237
     phone: 307-277-5901christreformedrcus.orgsermonaudio.com/christreformedrcus
-    website: https://christreformedrcus.org
+    website: https://christreformedrcus.org/
+    google_place_id: ChIJzV4miom7YIcR1x1a2Ikovj0
+    google_maps_url: https://maps.google.com/?cid=4449038054394043863&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -19,12 +21,14 @@ churches:
     name: Christ Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 234 14th Ave SE, Minot, ND
+    worship_address: "234 14th Ave SE #206, Minot, ND 58701"
     mailing_address: 234 14th Ave SE Minot ND 58701
     latitude: 48.22105
     longitude: -101.288535
-    phone: 816-442-1068christreformedchurchminot.comsermonaudio.com/christreformedchurchminot
-    website: https://www.christreformedchurchminot.com/
+    phone: "816-442-1068More Details: christreformedchurchminot.comsermonaudio.com/christreformedchurchminot"
+    website: https://www.christreformedchurchminot.com/contact?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=11299261438937712977
+    google_place_id: ChIJQ0TEo2sq31IRkGv8uKaMMmI
+    google_maps_url: https://maps.google.com/?cid=7075872612248480656&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -32,11 +36,13 @@ churches:
     name: Covenant Reformed Church
     denomination: RCUS
     presbytery: Western
-    worship_address: 3612 Hicks Ln, Chico, CA
-    latitude: 39.78175
-    longitude: -121.871871
+    worship_address: 3612 Hicks Ln, Chico, CA 95973
+    latitude: 39.781794
+    longitude: -121.871953
     phone: 530-345-2732chicorcus.org
-    website: https://chicorcus.org/?_gl=1%2A18938z9%2A_ga%2AMTk5OTM3NTYwMi4xNjkzMzUzOTY0%2A_ga_XL7PKL5FQR%2AMTY5MzY2MjIxNS40LjEuMTY5MzY2Mzc2NS4wLjAuMA..%2A_gcl_au%2AMjgyODUxODA2LjE2OTMzNTM5NjQ.%2A_ga_TVF0QNC9R4%2AMTY5MzY2MjIxNS40LjEuMTY5MzY2Mzc2NS42MC4wLjA.&_ga=2.143568373.1924883371.1693586245-1999375602.1693353964
+    website: http://www.chicorcus.org/
+    google_place_id: ChIJgQposg4og4ARaP-c1U4onLk
+    google_maps_url: https://maps.google.com/?cid=13374609312439926632&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -44,14 +50,16 @@ churches:
     name: Covenant Reformed Church
     denomination: RCUS
     presbytery: Covenant East
-    worship_address: 1495 Biglerville Rd, Gettysburg, PA
+    worship_address: 1495 Biglerville Rd, Gettysburg, PA 17325
     mailing_address: 330 Montclair Rd. Gettysburg PA 17325
-    latitude: 39.865757
-    longitude: -77.239187
+    latitude: 39.86638
+    longitude: -77.237949
     phone: "717-253-6591Email:
       rodriguezsam6@gmail.comcovenantreformedchurchgettysburg.comsermonaudio.com/covenantreformedchurchgettysburg"
     email: rodriguezsam6@gmail.comcovenantreformedchurchgettysburg.comsermonaudio.com/covenantreformedchurchgettysburg
-    website: https://www.covenantreformedchurchgettysburg.com/
+    website: http://www.covenantreformedchurchgettysburg.com/
+    google_place_id: ChIJ8wElDUJUyIkRn-ff2ZuGYAE
+    google_maps_url: https://maps.google.com/?cid=99227195735533471&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -72,12 +80,14 @@ churches:
     name: Covenant Reformed Church
     denomination: RCUS
     presbytery: Western
-    worship_address: 2020 16th Avenue, Sacramento, CA
+    worship_address: 2020 16th Ave, Sacramento, CA 95822
     mailing_address: 2020 16th Ave. Sacramento CA 95822
-    latitude: 38.536188
+    latitude: 38.536111
     longitude: -121.4925
     phone: 916-451-1190covenantreformedchurch.orgsermonaudio.com/covenantreformedchurch
-    website: https://www.covenantreformedchurch.org
+    website: https://www.covenantreformedchurch.org/
+    google_place_id: ChIJqxyw3LLRmoARo4aOK1r1JEs
+    google_maps_url: https://maps.google.com/?cid=5414722419632801443&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -85,25 +95,27 @@ churches:
     name: Covenant Reformed Church
     denomination: RCUS
     presbytery: Western
-    worship_address: 3902 Kenwood Dr, Spring Valley, CA
+    worship_address: 3902 Kenwood Dr, Spring Valley, CA 91977
     mailing_address: 3902 Kenwood Dr. Spring Valley CA 91977
-    latitude: 32.749585
-    longitude: -117.007638
+    latitude: 32.749657
+    longitude: -117.0075
     phone: "619-948-8527Email: sdcrc2012@gmail.comsermonaudio.com/covenantreformedchurch"
     email: sdcrc2012@gmail.comsermonaudio.com/covenantreformedchurch
-    website: http://www.sermonaudio.com/3in1godisfasonhs
+    google_place_id: ChIJ____RrVQ2YARYh7eKA2fbs8
+    google_maps_url: https://maps.google.com/?cid=14947059092158291554&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
   - id: rcus-covenant-reformed-church-spring-valley-ca-2
     name: Covenant Reformed Church
     denomination: RCUS
-    worship_address: 3902 Kenwood Dr, Spring Valley, CA
-    latitude: 32.749585
-    longitude: -117.007638
+    worship_address: 3902 Kenwood Dr, Spring Valley, CA 91977
+    latitude: 32.749657
+    longitude: -117.0075
     phone: "619-948-8527Email: sdcrc2012@gmail.comsermonaudio.com/covenantreformedchurch"
     email: sdcrc2012@gmail.comsermonaudio.com/covenantreformedchurch
-    website: http://www.sermonaudio.com/3in1godisfasonhs
+    google_place_id: ChIJ____RrVQ2YARYh7eKA2fbs8
+    google_maps_url: https://maps.google.com/?cid=14947059092158291554&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -115,9 +127,9 @@ churches:
     mailing_address: 15 12th Ave NE Watertown SD 57201
     latitude: 44.916959
     longitude: -97.112157
-    phone: "605-881-4997Email: watertownrcus@icloud.comwatertownrcus.orgsermonaudio.com/watertownrcus"
-    email: watertownrcus@icloud.comwatertownrcus.orgsermonaudio.com/watertownrcus
-    website: https://www.watertownrcus.org/
+    phone: "605-881-4997Email: watertownrcus@icloud.comMore Details: watertownrcus.orgsermonaudio.com/watertownrcus"
+    email: watertownrcus@icloud.comMore
+    website: https://www.watertownrcus.org/about-us
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -125,13 +137,15 @@ churches:
     name: Ebenezer Reformed Church
     denomination: RCUS
     presbytery: Western
-    worship_address: 235 James Street, Shafter, CA
+    worship_address: 235 James St, Shafter, CA 93263
     mailing_address: 235 James St. Shafter CA 93263
-    latitude: 35.503622
-    longitude: -119.278051
+    latitude: 35.503491
+    longitude: -119.277858
     phone: "661-776-5075Email: EbenezerReformedShafter@gmail.comebenezerreformed.orgsermonaudio.com/ebenezerreformed"
     email: EbenezerReformedShafter@gmail.comebenezerreformed.orgsermonaudio.com/ebenezerreformed
-    website: https://ebenezerreformed.org
+    website: http://ebenezerreformed.org/
+    google_place_id: ChIJT6HdBABX6oARlyUHnam5CMc
+    google_maps_url: https://maps.google.com/?cid=14341917151496447383&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -139,13 +153,15 @@ churches:
     name: Emmanuel Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 110 S Way Ave, Sutton, NE
+    worship_address: 110 S Way Ave, Sutton, NE 68979
     mailing_address: 110 S. Way Ave. Sutton NE 68979
-    latitude: 40.605752
-    longitude: -97.856218
+    latitude: 40.605682
+    longitude: -97.856295
     phone: "847-989-4676Email: emmanuelreformedrcus@gmail.comemmanuelreformedrcus.orgsermonaudio.com/emmanuelreformed"
     email: emmanuelreformedrcus@gmail.comemmanuelreformedrcus.orgsermonaudio.com/emmanuelreformed
-    website: https://emmanuelreformedrcus.org/
+    website: http://emmanuelreformedrcus.org/
+    google_place_id: ChIJy4q3EUzZmYcRXZLU5dgtcJM
+    google_maps_url: https://maps.google.com/?cid=10624041930559099485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -153,10 +169,13 @@ churches:
     name: Emmanuel Reformed Church
     denomination: RCUS
     worship_address: 10290 Wadsworth Blvd, Westminster, CO 80021
-    latitude: 39.883208
-    longitude: -105.080979
+    latitude: 39.883191
+    longitude: -105.080911
+    phone: (720) 430-2494
     email: "info@emmanuelarc.orgWebsite:"
-    website: https://www.emmanuelarc.org/
+    website: http://emmanueldenver.org/
+    google_place_id: ChIJmUdU_ASKa4cRInu6TM07_2c
+    google_maps_url: https://maps.google.com/?cid=7493774057909418786&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -164,10 +183,13 @@ churches:
     name: Emmanuel Reformed Church
     denomination: RCUS
     worship_address: 10290 Wadsworth Blvd, Westminster, CO 80021
-    latitude: 39.883208
-    longitude: -105.080979
+    latitude: 39.883191
+    longitude: -105.080911
+    phone: (720) 430-2494
     email: "info@emmanuelarc.orgWebsite:"
-    website: https://www.emmanuelarc.org/
+    website: http://emmanueldenver.org/
+    google_place_id: ChIJmUdU_ASKa4cRInu6TM07_2c
+    google_maps_url: https://maps.google.com/?cid=7493774057909418786&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -175,13 +197,15 @@ churches:
     name: Emmaus Road Reformed Church
     denomination: RCUS
     presbytery: Covenant East
-    worship_address: 6817 Antrim Road, Edina, MN 55439
+    worship_address: 6817 Antrim Rd, Edina, MN 55439
     mailing_address: 3510 Williston Rd. Minnetonka MN 55345
-    latitude: 44.878655
-    longitude: -93.373118
+    latitude: 44.878665
+    longitude: -93.373016
     phone: 612-751-2096emmausrcus.orgsermonaudio.com/emmausrcus
     email: pastor@emmausrcus.org
-    website: https://emmausrcus.org/?_gl=1%2Ao8i9c6%2A_ga%2AMTk5OTM3NTYwMi4xNjkzMzUzOTY0%2A_ga_XL7PKL5FQR%2AMTY5MzY3MDY2Ni41LjEuMTY5MzY3MDkyNi4wLjAuMA..%2A_gcl_au%2AMjgyODUxODA2LjE2OTMzNTM5NjQ.%2A_ga_TVF0QNC9R4%2AMTY5MzY3MDY2Ni41LjEuMTY5MzY3MDkyNi42MC4wLjA.&_ga=2.130001228.1924883371.1693586245-1999375602.1693353964
+    website: http://www.emmausrcus.org/
+    google_place_id: ChIJz21cX48Y9ocRwD6ajyY1ys0
+    google_maps_url: https://maps.google.com/?cid=14828723162805059264&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -189,12 +213,14 @@ churches:
     name: Eureka Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 310 F Avenue, Eureka, SD
+    worship_address: 310 F Ave, Eureka, SD 57437
     mailing_address: 310 F Ave. Eureka SD 57437
-    latitude: 45.77106
-    longitude: -99.615651
-    phone: 605-284-2392
-    website: https://rcus.org
+    latitude: 45.770907
+    longitude: -99.615663
+    phone: 605-284-2392facebook.com/EurekaRCUSsermonaudio.com/Hall
+    website: http://www.rcus.org/
+    google_place_id: ChIJU8TWqawB1FIR_2jSqxChUjw
+    google_maps_url: https://maps.google.com/?cid=4346713683340191999&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -202,13 +228,15 @@ churches:
     name: First Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 818 9th Avenue Southeast, Aberdeen, SD
+    worship_address: "818 9th Ave SE #1, Aberdeen, SD 57401"
     mailing_address: 818 9th Ave SE Aberdeen SD 87401
-    latitude: 45.455736
-    longitude: -98.47492
-    phone: "(605)-824-8108Email: reformedaberdeen@gmail.comaberdeenreformed.comsermonaudio.com/Bowen"
-    email: reformedaberdeen@gmail.comaberdeenreformed.comsermonaudio.com/Bowen
-    website: https://aberdeenreformed.com/
+    latitude: 45.455857
+    longitude: -98.474946
+    phone: "(605)-824-8108Email: reformedaberdeen@gmail.comMore Details: aberdeenreformed.comsermonaudio.com"
+    email: reformedaberdeen@gmail.comMore
+    website: http://www.aberdeenreformed.com/
+    google_place_id: ChIJPW42rcJE0lIRxUG-5VI1QcQ
+    google_maps_url: https://maps.google.com/?cid=14141642935078109637&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -216,12 +244,14 @@ churches:
     name: First Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 601 Main St, Herreid, SD
+    worship_address: 601 Main St, Herreid, SD 57632
     mailing_address: 601 Main St. Herreid SD 57632
-    latitude: 45.83892
-    longitude: -100.068705
+    latitude: 45.839137
+    longitude: -100.068765
     phone: 605-437-2209facebook.com/herreidreformedchurchsermonaudio.com/Schwichtenberg
     website: https://www.facebook.com/herreidreformedchurch/
+    google_place_id: ChIJ-6kTrQGc1lIRhBvRGP3DiK8
+    google_maps_url: https://maps.google.com/?cid=12648575045280537476&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -229,13 +259,15 @@ churches:
     name: Grace Reformed Church
     denomination: RCUS
     presbytery: Western
-    worship_address: 420 Columbus Street, Bakersfield, CA
+    worship_address: 420 Columbus St, Bakersfield, CA 93305
     mailing_address: 420 Columbus St. Bakersfield CA 93305
-    latitude: 35.397777
-    longitude: -118.990887
+    latitude: 35.397771
+    longitude: -118.991179
     phone: "(661) 706-4544Email: tgruggett@charter.netbakersfieldreformed.org"
     email: tgruggett@charter.netbakersfieldreformed.org
-    website: https://www.bakersfieldreformed.org
+    website: http://bakersfieldreformed.org/
+    google_place_id: ChIJm0I-slJp6oAR3qHGUAcxdcc
+    google_maps_url: https://maps.google.com/?cid=14372447693312532958&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -243,13 +275,15 @@ churches:
     name: Grace Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 229 3rd Street West, Dickinson, ND
+    worship_address: 229 3rd St W, Dickinson, ND 58601
     mailing_address: 229 3rd St. West Dickinson ND 58601
-    latitude: 46.881906
-    longitude: -102.788932
-    phone: "701-590-5935Email: gracercusdickinson@gmail.comfrcdickinson.comsermonaudio.com/gracereformedchurch"
-    email: gracercusdickinson@gmail.comfrcdickinson.comsermonaudio.com/gracereformedchurch
-    website: https://www.frcdickinson.com/
+    latitude: 46.881858
+    longitude: -102.788955
+    phone: "701-590-5935Email: gracercusdickinson@gmail.comMore Details: frcdickinson.comsermonaudio.com/gracereformedchurch"
+    email: gracercusdickinson@gmail.comMore
+    website: http://www.grcdickinson.org/
+    google_place_id: ChIJ9bsj01A9JlMRirWSh_NTtCQ
+    google_maps_url: https://maps.google.com/?cid=2644831186590021002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -257,12 +291,14 @@ churches:
     name: Grace Reformed Church
     denomination: RCUS
     presbytery: South Central
-    worship_address: 1501 10th Avenue, Greeley, CO
+    worship_address: 1501 10th Ave, Greeley, CO 80631
     mailing_address: 1501 10th Ave. Greeley CO 80631
-    latitude: 40.415447
-    longitude: -104.694906
+    latitude: 40.415452
+    longitude: -104.694933
     phone: 970-336-9927reformedgreeley.org
-    website: https://www.reformedgreeley.org
+    website: https://www.reformedgreeley.org/
+    google_place_id: ChIJY1CQMoahbocRpEaCH51a-R8
+    google_maps_url: https://maps.google.com/?cid=2303972315261716132&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -270,13 +306,15 @@ churches:
     name: Grace Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 1021 South Davison Street, Mitchell, SD
+    worship_address: 1021 S Davison St, Mitchell, SD 57301
     mailing_address: 1021 South Davison St. Mitchell SD 57301
-    latitude: 43.700624
-    longitude: -98.020483
+    latitude: 43.700596
+    longitude: -98.020469
     phone: 605-996-2803www.gracereformed.com
     email: dr.kevin.carroll1967@gmail.com
-    website: https://www.gracereformed.com/
+    website: https://www.gracereformed.com/bulletin
+    google_place_id: ChIJCxjtDwoRhocRuKAKJqsmxF8
+    google_maps_url: https://maps.google.com/?cid=6900683045557936312&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -284,13 +322,16 @@ churches:
     name: Grace Reformed Church
     denomination: RCUS
     presbytery: South Central
-    worship_address: 5626 N Haines Ave, Rapid City, SD
+    worship_address: 5626 Haines Ave, Rapid City, SD 57701
     mailing_address: 5626 Haines Ave. Rapid City SD 57701
-    latitude: 44.138999
-    longitude: -103.227665
-    phone: "605-399-1711Email: contact@gracereformedrapidcity.comgracereformedrapidcity.comsermonaudio.com/gracereformed"
+    latitude: 44.139002
+    longitude: -103.227592
+    phone: "(605) 391-6065Rev. Joshua SavageTel: 970-515-9600Email:
+      contact@gracereformedrapidcity.comgracereformedrapidcity.comsermonaudio.com/gracereformed"
     email: contact@gracereformedrapidcity.comgracereformedrapidcity.comsermonaudio.com/gracereformed
-    website: https://gracereformedrapidcity.com/
+    website: http://www.gracereformedrapidcity.com/
+    google_place_id: ChIJI32j7jZcfYcRZxutLRsgJ6M
+    google_maps_url: https://maps.google.com/?cid=11756400653376494439&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -298,25 +339,29 @@ churches:
     name: Grace Reformed Church
     denomination: RCUS
     presbytery: Covenant East
-    worship_address: 3320 North 2nd Street, Rogers, AR
+    worship_address: 3320 N 2nd St, Rogers, AR 72756
     mailing_address: 3320 N 2nd St. Rogers AR 72757
-    latitude: 36.36562
-    longitude: -94.117656
+    latitude: 36.365627
+    longitude: -94.116698
     phone: "479-372-1108Email: srutherford77@gmail.comgracereformednwa.com"
     email: srutherford77@gmail.comgracereformednwa.com
-    website: https://www.gracereformednwa.com/
+    website: http://gracereformednwa.com/
+    google_place_id: ChIJWZM9vPYQyYcRUzq_RaG6sdg
+    google_maps_url: https://maps.google.com/?cid=15614466584892881491&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
   - id: rcus-grace-reformed-church-rogers-ar-2
     name: Grace Reformed Church
     denomination: RCUS
-    worship_address: 3320 North 2nd Street, Rogers, AR
-    latitude: 36.36562
-    longitude: -94.117656
+    worship_address: 3320 N 2nd St, Rogers, AR 72756
+    latitude: 36.365627
+    longitude: -94.116698
     phone: "479-372-1108Email: srutherford77@gmail.comgracereformednwa.com"
     email: srutherford77@gmail.comgracereformednwa.com
-    website: https://www.gracereformednwa.com/
+    website: http://gracereformednwa.com/
+    google_place_id: ChIJWZM9vPYQyYcRUzq_RaG6sdg
+    google_maps_url: https://maps.google.com/?cid=15614466584892881491&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -348,35 +393,41 @@ churches:
     name: Grace Reformed Church
     denomination: RCUS
     presbytery: Western
-    worship_address: 112 S Butte St, Willows, CA
+    worship_address: 112 S Butte St, Willows, CA 95988
     mailing_address: 112 S Butte St. Willows CA 95988
     latitude: 39.520251
     longitude: -122.195158
     phone: "530-330-5225Email: pastordvoytek@gracereformedwillows.orggracereformedwillows.org"
     email: pastordvoytek@gracereformedwillows.orggracereformedwillows.org
     website: https://www.gracereformedwillows.org/
+    google_place_id: ChIJ8_XXTT4Fg4ARHqb95G-qWdg
+    google_maps_url: https://maps.google.com/?cid=15589678982679602718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
   - id: rcus-harbor-of-grace-church-millbrae-ca-94030
     name: Harbor of Grace Church
     denomination: RCUS
-    worship_address: 450 Poplar Avenue, Millbrae, CA 94030
+    worship_address: 450 Poplar Ave, Millbrae, CA 94030
     latitude: 37.60227
     longitude: -122.396905
     phone: (650) 270-8860www.hogrc.net
     website: https://www.hogrc.net/
+    google_place_id: ChIJPS75fQB3j4AR0wyDXmUE_oM
+    google_maps_url: https://maps.google.com/?cid=9511044296476921043&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
   - id: rcus-harbor-of-grace-church-millbrae-ca-94030-2
     name: Harbor of Grace Church
     denomination: RCUS
-    worship_address: 450 Poplar Avenue, Millbrae, CA 94030
+    worship_address: 450 Poplar Ave, Millbrae, CA 94030
     latitude: 37.60227
     longitude: -122.396905
     phone: (650) 270-8860www.hogrc.net
     website: https://www.hogrc.net/
+    google_place_id: ChIJPS75fQB3j4AR0wyDXmUE_oM
+    google_maps_url: https://maps.google.com/?cid=9511044296476921043&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -384,13 +435,15 @@ churches:
     name: Heritage Reformed Church
     denomination: RCUS
     presbytery: Covenant East
-    worship_address: 200 Belmont Turnpike, Waymart, PA
+    worship_address: 200 Belmont Turnpike, Waymart, PA 18472
     mailing_address: 136 Grand Ave. Forest City PA 18421
     latitude: 41.580758
     longitude: -75.408296
     phone: "(570)-702-1404Email: dwfarm@nep.netheritagercus.org"
     email: dwfarm@nep.netheritagercus.org
-    website: https://www.heritagercus.org/
+    website: http://www.heritagercus.org/
+    google_place_id: ChIJmcgCBgvLxIkRp2gYH4Z0Sds
+    google_maps_url: https://maps.google.com/?cid=15801288887002228903&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -398,13 +451,15 @@ churches:
     name: Hope Reformed Church
     denomination: RCUS
     presbytery: South Central
-    worship_address: 317 South Garfield Avenue, Pierre, SD
+    worship_address: 317 S Garfield Ave, Pierre, SD 57501
     mailing_address: 317 S Garfield Ave. Pierre SD 57501
-    latitude: 44.353487
-    longitude: -100.316018
+    latitude: 44.361601
+    longitude: -100.316982
     phone: (605) 224-8626
-    email: Hopereformedpierre@gmail.comhopercus.com
-    website: https://hopercus.com/
+    email: Hopereformedpierre@gmail.comMore
+    website: http://hopercus.com/
+    google_place_id: ChIJExYHOEMSgIcRydWTwIgVIZc
+    google_maps_url: https://maps.google.com/?cid=10890009051049219529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -412,12 +467,14 @@ churches:
     name: Hope Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 311 East Hickory Street, Sutton, NE
+    worship_address: 311 E Hickory St, Sutton, NE 68979
     mailing_address: 311 E. Hickory St. Sutton NE 68979
-    latitude: 40.604846
-    longitude: -97.855623
+    latitude: 40.604794
+    longitude: -97.855639
     phone: (402) 773-4330
-    website: https://hopereformedrcus.com/
+    website: http://www.hopereformedrcus.com/
+    google_place_id: ChIJnyVxt07ZmYcRP0125c0BCIA
+    google_maps_url: https://maps.google.com/?cid=9225625820498119999&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -425,13 +482,15 @@ churches:
     name: Immanuel Reformed Fellowship
     denomination: RCUS
     presbytery: Covenant East
-    worship_address: 612 Franklin Street, Pella, IA
+    worship_address: Oost Poort Aly, Pella, IA 50219
     mailing_address: 310 Praire St. Pella IA 50219
-    latitude: 41.40706
-    longitude: -92.915294
+    latitude: 41.406836
+    longitude: -92.915295
     phone: 641-295-9264 immanuelreformedfellowship.comsermonaudio.com/immanuelreformedfellowship
     email: contact@immanuelreformedfellowship.com
-    website: https://www.immanuelreformedfellowship.com
+    website: http://immanuelreformedfellowship.com/
+    google_place_id: ChIJUZItO-Yx74cRaFJ2pnt5F94
+    google_maps_url: https://maps.google.com/?cid=16003393372865057384&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -439,13 +498,15 @@ churches:
     name: Northland Reformed Church
     denomination: RCUS
     presbytery: Covenant East
-    worship_address: 2901 Northwest Cookingham Drive, Kansas City, MO
+    worship_address: 2901 NW Cookingham Dr, Kansas City, MO 64164
     mailing_address: 2901 NW Cookingham Dr. Kansas City MO 64089
-    latitude: 39.309899
-    longitude: -94.615191
+    latitude: 39.309934
+    longitude: -94.615205
     phone: "816-420-9700 Email: info@northlandreformed.orgnorthlandreformed.orgsermonaudio.com/northlandreformed"
     email: info@northlandreformed.orgnorthlandreformed.orgsermonaudio.com/northlandreformed
-    website: http://www.northlandreformed.org/
+    website: http://northlandreformed.org/
+    google_place_id: ChIJLWEB3WJZwIcRATzoAORsmbA
+    google_maps_url: https://maps.google.com/?cid=12725321948635610113&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -453,13 +514,15 @@ churches:
     name: Omaha Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 4905 North 96th Street, Omaha, NE
+    worship_address: 4905 N 96th St, Omaha, NE 68134
     mailing_address: 4905 N 96th St. Omaha NE 68122
-    latitude: 41.303158
-    longitude: -96.062314
+    latitude: 41.303095
+    longitude: -96.062304
     phone: 402-281-3263 omahareformed.orgsermonaudio.com/omahareformed
     email: omahareformed.pastor@gmail.com
-    website: https://omahareformed.org/
+    website: http://www.omahareformed.org/
+    google_place_id: ChIJn_Sp9MmSk4cRwpT8ylGHSyY
+    google_maps_url: https://maps.google.com/?cid=2759447982062212290&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -467,13 +530,15 @@ churches:
     name: Peace Reformed Church
     denomination: RCUS
     presbytery: Covenant East
-    worship_address: 1907 200th Street, Garner, IA
+    worship_address: 1907 200th St, Garner, IA 50438
     mailing_address: 1907 200th St. Garner IA 50438
-    latitude: 43.053298
-    longitude: -93.614597
+    latitude: 43.053291
+    longitude: -93.614563
     phone: 641-923-3060peacereformedchurch.org
     email: info@peacereformedchurch.org
-    website: http://www.peacereformedchurch.org/
+    website: http://peacereformedchurch.org/
+    google_place_id: ChIJ258Gp3GD8YcRaythJDkYWSU
+    google_maps_url: https://maps.google.com/?cid=2691208886033132395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -481,12 +546,14 @@ churches:
     name: Peace Reformed Church
     denomination: RCUS
     presbytery: Covenant East
-    worship_address: 638 Huddle Road, Napoleon, OH
+    worship_address: 638 Huddle Rd, Napoleon, OH 43545
     mailing_address: 638 Huddle Rd. Napoleon OH 43545
-    latitude: 41.378307
-    longitude: -84.130939
-    phone: 419-599-3106peacercus.comsermonaudio.com/peacercus
-    website: https://peacercus.com/
+    latitude: 41.378279
+    longitude: -84.130961
+    phone: 419-599-3106peacercus.comhttps://www.sermonaudio.com/broadcasters/peacenapoleon/
+    website: http://www.peacercus.com/
+    google_place_id: ChIJk65gvjE3PIgRS5wfTci4kS4
+    google_maps_url: https://maps.google.com/?cid=3355666367794617419&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -494,13 +561,15 @@ churches:
     name: Providence Reformed Church
     denomination: RCUS
     presbytery: South Central
-    worship_address: 725 Michigan Ave, Limon, CO
+    worship_address: 725 Michigan Ave, Limon, CO 80828
     mailing_address: 725 Michigan Ave. Limon CO 80828
-    latitude: 39.252443
-    longitude: -103.695095
+    latitude: 39.252415
+    longitude: -103.695069
     phone: "(970) 425-3160Email: cbradley7703@gmail.comlimonreformed.org"
     email: cbradley7703@gmail.comlimonreformed.org
     website: https://limonreformed.org/
+    google_place_id: ChIJOQFMDYhRbYcRjpoK8sxkleQ
+    google_maps_url: https://maps.google.com/?cid=16471182043574344334&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -508,12 +577,14 @@ churches:
     name: Providence Reformed Church
     denomination: RCUS
     presbytery: Western
-    worship_address: 245 East Vine Street, Lodi, CA
+    worship_address: 245 E Vine St, Lodi, CA 95240
     mailing_address: 245 E. Vine St. Lodi CA 95240
-    latitude: 38.123217
-    longitude: -121.267577
+    latitude: 38.123234
+    longitude: -121.267556
     phone: 209-367-0552prclodi.comsermonaudio.com/prclodi
-    website: http://prclodi.com/
+    website: http://www.prclodi.com/
+    google_place_id: ChIJq_LoTQGgmoARxTvs0i0PHoQ
+    google_maps_url: https://maps.google.com/?cid=9520063351794449349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -521,13 +592,15 @@ churches:
     name: Providence Reformed Church
     denomination: RCUS
     presbytery: South Central
-    worship_address: 1001 9th St, Rock Springs, WY
+    worship_address: 1001 9th St, Rock Springs, WY 82901
     mailing_address: 1001 9th St. Rock Springs WY 82901
     latitude: 41.594436
     longitude: -109.217437
     phone: "307-352-9518Email: providencerocksprings@gmail.comprovidencerocksprings.orgsermonaudio.com/providencerocksprings"
     email: providencerocksprings@gmail.comprovidencerocksprings.orgsermonaudio.com/providencerocksprings
-    website: https://providencerocksprings.org/
+    website: http://www.providencerocksprings.org/
+    google_place_id: ChIJ7fMk6OtgWocRPfUpcehF6Qg
+    google_maps_url: https://maps.google.com/?cid=642121286510310717&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -535,35 +608,43 @@ churches:
     name: Providence Reformed Church
     denomination: RCUS
     presbytery: South Central
-    worship_address: 818 Madison St, Vermillion, SD
+    worship_address: 830 Madison St, Vermillion, SD 57069
     mailing_address: 830 E. Madison St. Vermillion SD 57069
-    latitude: 42.784162
-    longitude: -96.91844
+    latitude: 42.784191
+    longitude: -96.918433
     phone: "(641)-494-8587Email: harveyopp@gmail.comprovidencercus.comsermonaudio.com/providencercus"
     email: harveyopp@gmail.comprovidencercus.comsermonaudio.com/providencercus
-    website: https://providencercus.com/
+    website: http://www.providencercus.com/
+    google_place_id: ChIJp-VAX2JFjocRJUcAQ6jhDiQ
+    google_maps_url: https://maps.google.com/?cid=2598262147834201893&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
   - id: rcus-reformed-church-of-los-angeles-lynwood-ca-90262
     name: Reformed Church of Los Angeles
     denomination: RCUS
-    worship_address: 3801 Cortland Street, Lynwood, CA 90262
-    latitude: 33.92257
-    longitude: -118.201125
+    worship_address: 3801 Cortland St, Lynwood, CA 90262
+    latitude: 33.922562
+    longitude: -118.201124
+    phone: (424) 260-3231
     email: info@reformedchurch.lawww.reformedchurch.la
-    website: http://www.reformedchurch.la/
+    website: https://www.reformedchurch.la/
+    google_place_id: ChIJeYJhmXnMwoARNgaCWJoAGEg
+    google_maps_url: https://maps.google.com/?cid=5194902833081746998&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
   - id: rcus-reformed-church-of-los-angeles-lynwood-ca-90262-2
     name: Reformed Church of Los Angeles
     denomination: RCUS
-    worship_address: 3801 Cortland Street, Lynwood, CA 90262
-    latitude: 33.92257
-    longitude: -118.201125
+    worship_address: 3801 Cortland St, Lynwood, CA 90262
+    latitude: 33.922562
+    longitude: -118.201124
+    phone: (424) 260-3231
     email: info@reformedchurch.lawww.reformedchurch.la
-    website: http://www.reformedchurch.la/
+    website: https://www.reformedchurch.la/
+    google_place_id: ChIJeYJhmXnMwoARNgaCWJoAGEg
+    google_maps_url: https://maps.google.com/?cid=5194902833081746998&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -582,16 +663,18 @@ churches:
     source: directory_sync:rcus
     last_verified: 2026-12-15
   - id: rcus-salem-reformed-church-ashley-nd
-    name: First Reformed Church
+    name: Salem Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 601 Main St, Herreid, SD
+    worship_address: 209 1st Ave SW, Ashley, ND 58413
     mailing_address: 209 1st Ave. Ashley ND 58413
-    latitude: 45.83892
-    longitude: -100.068705
-    phone: 605-437-2209facebook.com/herreidreformedchurchsermonaudio.com/Schwichtenberg
+    latitude: 46.033101
+    longitude: -99.373034
+    phone: "701-288-3265Email: salemrcus@gmail.com"
     email: salemrcus@gmail.com
-    website: https://www.facebook.com/herreidreformedchurch/
+    website: http://www.rcus.org/
+    google_place_id: ChIJOy4I-XRE0VIRxiEUbrKoFpM
+    google_maps_url: https://maps.google.com/?cid=10598844257367499206&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -603,6 +686,8 @@ churches:
     longitude: -103.921912
     email: "SGRCMorrill@gmail.comWebsite:"
     website: https://sgrcmorrill.wixsite.com/sgrcmorrill
+    google_place_id: ChIJSz1adnpqZYcRTJ4raJDziS0
+    google_maps_url: https://maps.google.com/?cid=3281421605064646220&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -613,7 +698,9 @@ churches:
     latitude: 41.965191
     longitude: -103.921912
     email: "SGRCMorrill@gmail.comWebsite:"
-    website: http://www.sovereigngracereformedchurch.wordpress.com/
+    website: https://sgrcmorrill.wixsite.com/sgrcmorrill
+    google_place_id: ChIJSz1adnpqZYcRTJ4raJDziS0
+    google_maps_url: https://maps.google.com/?cid=3281421605064646220&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -621,12 +708,14 @@ churches:
     name: St. John’s Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 1101 South 26th Street, Lincoln, NE
+    worship_address: 1101 S 26th St, Lincoln, NE 68502
     mailing_address: 111 S 26th St. Licoln NE 68502
-    latitude: 40.802151
-    longitude: -96.684404
+    latitude: 40.802159
+    longitude: -96.684413
     phone: (402) 476-1827
     website: https://www.stjohnsreformedlincoln.org/
+    google_place_id: ChIJAZbWlmC-locRWqVBfjxhrEQ
+    google_maps_url: https://maps.google.com/?cid=4948437003017495898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -648,25 +737,30 @@ churches:
     name: Trinity Covenant Reformed Church
     denomination: RCUS
     presbytery: South Central
-    worship_address: 2511 North Logan Avenue, Colorado Springs, CO
+    worship_address: 2511 N Logan Ave, Colorado Springs, CO 80918
     mailing_address: 2511 North Logan Ave. Colorado Springs CO 80907
-    latitude: 38.869065
-    longitude: -104.797485
-    phone: 719-590-1477trinity-covenant.orgsermonaudio.com/trinitycovenant
-    website: http://www.trinity-covenant.org
+    latitude: 38.868843
+    longitude: -104.797234
+    phone: 559-836-9871trinity-covenant.orgsermonaudio.com/trinitycovenant
+    website: https://www.trinity-covenant.org/
+    google_place_id: ChIJdQTpP4BFE4cRWYKk__wgOX4
+    google_maps_url: https://maps.google.com/?cid=9095337193444246105&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
   - id: rcus-trinity-reformed-church-modesto-ca
-    name: Trinity Reformed Church
+    name: Salem Reformed Church
     denomination: RCUS
     presbytery: Western
-    worship_address: 960 El Terino Avenue, Modesto, CA
+    worship_address: 209 1st Ave SW, Ashley, ND 58413
     mailing_address: 960 El Terino Ave. Modesto CA 95350
-    latitude: 37.656813
-    longitude: -120.978177
-    phone: (209) 523-3220
-    website: https://www.facebook.com/trinity.reformed.165
+    latitude: 46.033101
+    longitude: -99.373034
+    phone: "701-288-3265Email: salemrcus@gmail.comfacebook.com/SalemReformed"
+    email: salemrcus@gmail.comfacebook.com/SalemReformed
+    website: http://www.rcus.org/
+    google_place_id: ChIJOy4I-XRE0VIRxiEUbrKoFpM
+    google_maps_url: https://maps.google.com/?cid=10598844257367499206&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -674,13 +768,15 @@ churches:
     name: Trinity Reformed Church
     denomination: RCUS
     presbytery: South Central
-    worship_address: 7301 S Louise Ave, Sioux Falls, SD
+    worship_address: 7301 S Louise Ave, Sioux Falls, SD 57108
     mailing_address: 7301 S Louise Ave Sioux Falls SD 57108
-    latitude: 43.479627
-    longitude: -96.76822
+    latitude: 43.479683
+    longitude: -96.76834
     phone: "605-271-0754Email: inquiry@trinityrcus.orgtrinityrcus.orgsermonaudio.com/trinityrcus"
     email: inquiry@trinityrcus.orgtrinityrcus.orgsermonaudio.com/trinityrcus
     website: https://trinityrcus.org/
+    google_place_id: ChIJORVzJcDJjocRUytNV8foBYU
+    google_maps_url: https://maps.google.com/?cid=9585323324788779859&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -688,13 +784,15 @@ churches:
     name: Valle de Gracia
     denomination: RCUS
     presbytery: Western
-    worship_address: 235 James St, Shafter, CA
+    worship_address: 350 Pine St, Shafter, CA 93263
     mailing_address: 235 James St. Shafter CA 93263
-    latitude: 35.503624
-    longitude: -119.278087
+    latitude: 35.504839
+    longitude: -119.262122
     phone: "661-910-2898Email: valpuche@gmail.comvalledegracia.orgsermonaudio.com/valledegracia"
     email: valpuche@gmail.comvalledegracia.orgsermonaudio.com/valledegracia
-    website: https://valledegracia.org/
+    website: http://vbcshafter.com/
+    google_place_id: ChIJRXcTaQlX6oAR_ykPi9XBRTk
+    google_maps_url: https://maps.google.com/?cid=4126917756460149247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -702,23 +800,27 @@ churches:
     name: Zion Reformed Church
     denomination: RCUS
     presbytery: South Central
-    worship_address: 2220 S Pine St, Menno, SD
+    worship_address: 220 S Pine St, Menno, SD 57045
     mailing_address: 2220 S Pine St. Menno SD 57045
-    latitude: 43.237902
-    longitude: -97.572141
+    latitude: 43.239217
+    longitude: -97.571764
     phone: 605-387-2816zionrcus.orgsermonaudio.com/zionrcus
     website: https://zionrcus.org/
+    google_place_id: ChIJEQky64ZCj4cRlNWU__8CuPY
+    google_maps_url: https://maps.google.com/?cid=17777962827572893076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
   - id: rcus-zion-reformed-church-menno-sd-2
     name: Zion Reformed Church
     denomination: RCUS
-    worship_address: 2220 S Pine St, Menno, SD
-    latitude: 43.237902
-    longitude: -97.572141
+    worship_address: 220 S Pine St, Menno, SD 57045
+    latitude: 43.239217
+    longitude: -97.571764
     phone: 605-387-2816zionrcus.orgsermonaudio.com/zionrcus
     website: https://zionrcus.org/
+    google_place_id: ChIJEQky64ZCj4cRlNWU__8CuPY
+    google_maps_url: https://maps.google.com/?cid=17777962827572893076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15

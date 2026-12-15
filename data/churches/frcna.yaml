@@ -5,26 +5,30 @@ churches:
   - id: frcna-bethel-free-reformed-church-monarch-ab
     name: Monarch Free Reformed Church
     denomination: FRCNA
-    worship_address: 314 Eastman Ave., Monarch, Alberta, T0L 1M0
+    worship_address: AB-3A, Monarch, AB T0L 1M0, Canada
     mailing_address: P.O. Box 10 Monarch AB T0L 1M0
-    latitude: 49.801277
-    longitude: -113.109978
+    latitude: 49.801218
+    longitude: -113.109915
     phone: (403) 381-7770
     email: clerk@monarch.frcna.org
-    website: https://bethelfrc.ca
+    website: https://www.bethelfrc.ca/
+    google_place_id: ChIJF6bocWJmblMRi_mzkNrihgw
+    google_maps_url: https://maps.google.com/?cid=902658203692824971&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-bethel-free-reformed-church-of-mitchell-mitchell-on
     name: Mitchell Free Reformed Church
     denomination: FRCNA
-    worship_address: 6011 26 Line, Mitchell, Ontario, N0K 1N0
+    worship_address: 6011 26 Line, West Perth, ON N0K 1N0, Canada
     mailing_address: 26 Line Mitchell ON N0K 1N0
-    latitude: 43.420865
-    longitude: -81.23805
+    latitude: 43.42092
+    longitude: -81.238407
     phone: (519) 348-8322
     email: clerk@mitchell.frcna.org
-    website: https://www.mitchellfrc.com
+    website: https://mitchellfrc.com/
+    google_place_id: ChIJ2ULlJ3fLLogRx0siM8I5J-A
+    google_maps_url: https://maps.google.com/?cid=16151942094831897543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
@@ -70,7 +74,6 @@ churches:
     longitude: -112.779834
     phone: (905) 628-8933
     email: clerk@dundas.frcna.org
-    website: https://www.sermonaudio.com/source_about.asp?sourceid=bethelchurchplant
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
@@ -103,13 +106,15 @@ churches:
   - id: frcna-free-reformed-church-of-calgary-calgary-ab
     name: Calgary Free Reformed Church
     denomination: FRCNA
-    worship_address: 2419 54th Ave. SW, Calgary, Alberta, T3E 1M2
+    worship_address: 2419 54 Ave SW, Calgary, AB T3E 1M3, Canada
     mailing_address: 2419 54th Ave. SE Calgary AB T3E 1M2
-    latitude: 51.005005
-    longitude: -114.115646
+    latitude: 51.004759
+    longitude: -114.116042
     phone: (403) 259-6591
     email: clerk@calgary.frcna.org
-    website: http://calgaryfrc.com
+    website: http://www.calgaryfrc.com/
+    google_place_id: ChIJTwRFU_FwcVMRCZ0hHcBXiFo
+    google_maps_url: https://maps.google.com/?cid=6523560542880242953&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
@@ -129,24 +134,29 @@ churches:
   - id: frcna-free-reformed-church-of-langley-langley-bc
     name: Langley Free Reformed Church
     denomination: FRCNA
-    worship_address: 20757 80th Ave., Langley, British Columbia, V2Y 1X6
+    worship_address: 20757 80 Ave, Langley Twp, BC V2Y 2A6, Canada
     mailing_address: 20757 - 80th Ave. Langley BC V2Y 1X6
-    latitude: 49.148048
-    longitude: -122.647339
+    latitude: 49.148472
+    longitude: -122.646942
     phone: (604) 888-0316
     email: dendekker.john.47@gmail.com
-    website: http://www.freereformedchurchlangley.org/
+    website: https://www.freereformedchurchlangley.org/
+    google_place_id: ChIJ61-aV9bRhVQRtDf9MDl1Dj8
+    google_maps_url: https://maps.google.com/?cid=4543697962558896052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-free-reformed-church-of-oxford-county-norwich-on
     name: Oxford Free Reformed Church
     denomination: FRCNA
-    worship_address: 284799 Pleasant Valley Rd., Norwich, Ontario, N0J 1P0
+    worship_address: 284799 Pleasant Valley Rd, Norwich, ON N0J 1P0, Canada
     mailing_address: P.O. Box 837 Norwich ON N0J 1P0
-    latitude: 42.956527
-    longitude: -80.706759
-    website: https://oxfordfrc.com/
+    latitude: 42.956542
+    longitude: -80.706735
+    phone: (519) 290-1968
+    website: http://oxfordfrc.com/
+    google_place_id: ChIJlyrPzPYlLIgRUC76HfHqMzg
+    google_maps_url: https://maps.google.com/?cid=4049838811247160912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
@@ -179,12 +189,14 @@ churches:
   - id: frcna-hope-reformed-church-powassan-on
     name: Powassan Free Reformed Church
     denomination: FRCNA
-    worship_address: (please check website for current location), Powassan, Ontario, P0H 1Z0
-    latitude: 46.081447
-    longitude: -79.361115
+    worship_address: 462 Main St, Powassan, ON P0H 1Z0, Canada
+    latitude: 46.082588
+    longitude: -79.361236
     phone: (705) 724-5070
     email: vandood@frcna.org
-    website: https://hopereformed.ca/
+    website: https://www.powassanunitedchurch.com/
+    google_place_id: ChIJP9wXX0ujKU0R7OQRnyC20Yg
+    google_maps_url: https://maps.google.com/?cid=9858861310514685164&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
@@ -217,52 +229,60 @@ churches:
   - id: frcna-maranatha-free-reformed-church-hamilton-on
     name: Hamilton Free Reformed Church
     denomination: FRCNA
-    worship_address: 1114 Old Mohawk Rd., Ancaster, Ontario, L9G 3K9
+    worship_address: 1114 Old Mohawk Rd, West Mountain, ON L9G 3K9, Canada
     mailing_address: 1114 Old Mohawk Rd. Ancaster ON L9G 3K9
-    latitude: 43.232662
-    longitude: -79.942566
+    latitude: 43.231733
+    longitude: -79.939482
     phone: (289) 426-1630
     email: clerk@hamilton.frcna.org
-    website: https://hamiltonfrc.com/
+    website: http://hamiltonfrc.com/
+    google_place_id: ChIJmQIUGyCFLIgRdxMrJJ1eZyY
+    google_maps_url: https://maps.google.com/?cid=2767284525052138359&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-providence-free-reformed-church-st-george-on
     name: St. George Free Reformed Church
     denomination: FRCNA
-    worship_address: 269 St. George Rd., St. George, Ontario, N0E 1N0
+    worship_address: 9 Beverly St E, St George, ON N0E 1N0, Canada
     mailing_address: P.O. Box 534 St. George ON N0E 1N0
-    latitude: 43.254126
-    longitude: -80.256741
+    latitude: 43.245876
+    longitude: -80.252356
     phone: (519) 448-4747
     email: clerk@stgeorge.frcna.org
-    website: http://stgeorgefrc.org/
+    website: https://www.stgeorgeunitedchurch.com/
+    google_place_id: ChIJRV5Mm-x6LIgRlSh0MtXUFeI
+    google_maps_url: https://maps.google.com/?cid=16291161239222233237&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-st-thomas-free-reformed-church-st-thomas-on
     name: St. Thomas Free Reformed Church
     denomination: FRCNA
-    worship_address: 145 St. George St., St. Thomas, Ontario, N5P 2M3
+    worship_address: 145 St George St, St Thomas, ON N5P 2M3, Canada
     mailing_address: 145 St. George St. St. Thomas ON N5P 2M3
-    latitude: 42.792215
-    longitude: -81.203706
+    latitude: 42.791118
+    longitude: -81.203704
     phone: (519) 631-6800
     email: clerk@stthomas.frcna.org
     website: http://stthomasfrc.com/
+    google_place_id: ChIJYYeG3V1eLogR1uS-gibKzGs
+    google_maps_url: https://maps.google.com/?cid=7767805724058379478&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-vineland-free-reformed-church-vineland-on
     name: Vineland Free Reformed Church
     denomination: FRCNA
-    worship_address: 3685 King St., Vineland, Ontario, L0R 2C0
+    worship_address: 3685 King St, Vineland, ON L0R 2C0, Canada
     mailing_address: 3685 King St. Vineland ON L0R 2C0
-    latitude: 43.155937
-    longitude: -79.406798
+    latitude: 43.156529
+    longitude: -79.408177
     phone: (905) 562-4521
     email: clerk@vineland.frcna.org
-    website: http://vinelandfrc.org/
+    website: http://www.vinelandfrc.org/
+    google_place_id: ChIJCUtMb1qtLIgRNeffl2dtWAM
+    google_maps_url: https://maps.google.com/?cid=241062871761413941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15

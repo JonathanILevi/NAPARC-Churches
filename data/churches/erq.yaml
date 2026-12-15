@@ -5,10 +5,13 @@ churches:
   - id: erq-eglise-de-beauce-saint-georges-quebec-g5y-4j9
     name: Église de Beauce
     denomination: ERQ
-    worship_address: 470, 27E rue, Saint-Georges, Quebec G5Y 4J9
-    latitude: 46.112203
+    worship_address: 470 27e Rue, Saint-Georges, QC G5Y 4J9, Canada
+    latitude: 46.112166
     longitude: -70.670265
-    website: https://beauce.erq.qc.ca
+    phone: (418) 227-0151
+    website: http://beauce.erq.qc.ca/
+    google_place_id: ChIJNYO8vfu_uUwR5itrWkEQutQ
+    google_maps_url: https://maps.google.com/?cid=15328582154584796134&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:erq
     last_verified: 2026-12-15
@@ -18,37 +21,45 @@ churches:
     worship_address: 5377 Ave. du Maréchal-Joffre, Charny, QC G6X 3C9
     latitude: 46.716903
     longitude: -71.260453
-    website: https://errs.erq.qc.ca
+    website: https://errs.erq.qc.ca/fr/
     status: active
-    source: directory_sync:erq
+    source: website_check
     last_verified: 2026-12-15
   - id: erq-eglise-st-jean-montreal-qc-h2s-1w3
     name: Église St-Jean
     denomination: ERQ
-    worship_address: 163 Rue de Bellechasse, Montréal, QC H2S 1W3
-    latitude: 45.530309
-    longitude: -73.60431
-    website: https://ersj.erq.qc.ca
+    worship_address: 163 Rue de Bellechasse, Montréal, QC H2S 1W3, Canada
+    latitude: 45.530305
+    longitude: -73.60411
+    phone: (438) 502-7682
+    website: http://ersj.erq.qc.ca/
+    google_place_id: ChIJVy6RC3AyVUAR6xkM-5Os068
+    google_maps_url: https://maps.google.com/?cid=12669659928295381483&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:erq
     last_verified: 2026-12-15
   - id: erq-eglise-st-marc-quebec-qc-g1p-3v5
     name: Église St-Marc
     denomination: ERQ
-    worship_address: 2620 Rue Darveau, Québec, QC G1P 3V5
-    latitude: 46.812578
-    longitude: -71.298128
-    website: https://stmarc.erq.qc.ca
+    worship_address: Sous-sol, 2620 Rue Darveau, Québec, QC G1P 3V5, Canada
+    latitude: 46.812447
+    longitude: -71.298029
+    phone: (418) 956-4092
+    website: https://stmarc.erq.qc.ca/
+    google_place_id: ChIJh8k2Wz2XuEwRRCimJnbaEOY
+    google_maps_url: https://maps.google.com/?cid=16577990429340215364&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:erq
     last_verified: 2026-12-15
   - id: erq-eglise-st-paul-repentigny-qc-j6a-2z6
     name: Église St-Paul
     denomination: ERQ
-    worship_address: 50 Rue Thouin, Repentigny, QC J6A 2Z6
-    latitude: 45.734393
-    longitude: -73.450941
-    website: https://stpaul.erq.qc.ca
+    worship_address: 50 Rue Thouin, Repentigny, QC J6A 2Z6, Canada
+    latitude: 45.733552
+    longitude: -73.450347
+    website: https://stpaul.erq.qc.ca/
+    google_place_id: ChIJs142QszlyEwRpD_0nkfRmE8
+    google_maps_url: https://maps.google.com/?cid=5735564230996017060&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:erq
     last_verified: 2026-12-15

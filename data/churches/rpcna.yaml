@@ -20,13 +20,15 @@ churches:
     name: All Saints RP Church of Irvine
     denomination: RPCNA
     presbytery: Pacific Coast
-    worship_address: 14 Brentwood, Irvine, CA 92620
+    worship_address: 4531 Bryan Ave, Irvine, CA 92620
     mailing_address: 14 Breantwood Irvine CA 92620
-    latitude: 33.724154
-    longitude: -117.764369
+    latitude: 33.71157
+    longitude: -117.768478
     phone: 949-751-7816
     email: irvinerpc@gmail.com
-    website: https://asrpci.org
+    website: http://asrpci.org/
+    google_place_id: ChIJs__MyOzc3IARalxqV5zX7VE
+    google_maps_url: https://maps.google.com/?cid=5903611753034046570&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -144,13 +146,15 @@ churches:
     name: Christ Presbyterian Church
     denomination: RPCNA
     presbytery: Midwest
-    worship_address: 6625 E. 134 Terr., Grandview, MO 64030
+    worship_address: 13604 Norby Rd, Grandview, MO 64030
     mailing_address: 12708 US-71 Grandview MO 64030
-    latitude: 38.879616
-    longitude: -94.516347
+    latitude: 38.878307
+    longitude: -94.539226
     phone: (913) 206-3681
     email: pastor@cpc-kc.com
-    website: https://cpc-kc.com
+    website: http://www.cpc-kc.com/
+    google_place_id: ChIJmyqnim_dwIcRe3WbImiPNXs
+    google_maps_url: https://maps.google.com/?cid=8878159917850785147&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -251,13 +255,15 @@ churches:
     name: Covenant Fellowship RP Church
     denomination: RPCNA
     presbytery: Allegheny
-    worship_address: Wilkinsburg, PA
+    worship_address: 1300 E Swissvale Ave, Pittsburgh, PA 15221
     mailing_address: 1300 Swissvale Ave. Wilkinsburg PA 15221
-    latitude: 40.441807
-    longitude: -79.881961
+    latitude: 40.44399
+    longitude: -79.875729
     phone: 412-371-6118
     email: admin@covenantfellowship.org
-    website: https://covenantfellowship.org
+    website: https://www.covenantfellowship.org/
+    google_place_id: ChIJkdaLXc3tNIgR8ga4PbYmQi4
+    google_maps_url: https://maps.google.com/?cid=3333269238368962290&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -293,13 +299,15 @@ churches:
     name: Eastvale RP Church
     denomination: RPCNA
     presbytery: Allegheny
-    worship_address: Beaver Falls, PA
+    worship_address: 504 2nd Ave E, Beaver Falls, PA 15010
     mailing_address: 504 Second Ave. East Beaver Falls PA 15010
-    latitude: 40.75201
-    longitude: -80.31923
+    latitude: 40.768728
+    longitude: -80.31504
     phone: 724-847-2080
     email: pastor.micah.ramsey@gmail.com
-    website: https://sermonaudio.com/solo/eastvale
+    website: https://eastvalerpchurch.org/
+    google_place_id: ChIJUze8ruZwNIgR2LXzr-p4l9g
+    google_maps_url: https://maps.google.com/?cid=15607075983045408216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -335,13 +343,15 @@ churches:
     name: First RP Church of Beaver Falls
     denomination: RPCNA
     presbytery: Allegheny
-    worship_address: Beaver Falls, PA
+    worship_address: 209 Darlington Rd, Beaver Falls, PA 15010
     mailing_address: 209 Darlington Rd. Beaver Falls PA 15010
-    latitude: 40.75201
-    longitude: -80.31923
+    latitude: 40.742871
+    longitude: -80.333733
     phone: 724-846-6877
     email: pastormatt@firstrpchurch.org
-    website: https://firstrpchurch.org
+    website: https://firstrpchurch.org/
+    google_place_id: ChIJAwMtkLpxNIgRNIYWQ-c6_Gk
+    google_maps_url: https://maps.google.com/?cid=7637043833050924596&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -349,13 +359,15 @@ churches:
     name: First RP Church of Durham
     denomination: RPCNA
     presbytery: Allegheny
-    worship_address: Durham, NC
+    worship_address: 305 E Main St, Durham, NC 27701
     mailing_address: 1316 Watts St. Durham NC 27701
-    latitude: 35.996653
-    longitude: -78.901805
+    latitude: 35.993742
+    longitude: -78.898092
     phone: 919-908-8327
     email: kentbutterfield@yahoo.com
-    website: https://firstrpcdurham.org
+    website: https://firstpres-durham.org/
+    google_place_id: ChIJNQ0AVW7krIkRmZ5uRVp81Gs
+    google_maps_url: https://maps.google.com/?cid=7769971984274726553&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -363,13 +375,15 @@ churches:
     name: First RP Church of Cambridge
     denomination: RPCNA
     presbytery: Atlantic
-    worship_address: 106 Antrim St., Cambridge, MA 02139
+    worship_address: 53 Antrim St, Cambridge, MA 02139
     mailing_address: 53 Antrim St. Cambridge MA 0 2139
-    latitude: 42.372279
-    longitude: -71.102288
+    latitude: 42.371663
+    longitude: -71.103111
     phone: 617-864-3185
     email: Session@reformedprescambridge.com
-    website: https://reformedprescambridge.com
+    website: https://www.reformedprescambridge.com/
+    google_place_id: ChIJb85e1E1344kRuoe446IrzXY
+    google_maps_url: https://maps.google.com/?cid=8560546445306398650&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -518,13 +532,15 @@ churches:
     name: Hebron RP Church
     denomination: RPCNA
     presbytery: Midwest
-    worship_address: Clay Center, KS
+    worship_address: 1328 Goodin Dr, Clay Center, KS 67432
     mailing_address: 1328 Goodin Drive Clay Center KS 67423
-    latitude: 39.376941
-    longitude: -97.124743
+    latitude: 39.383434
+    longitude: -97.111406
     phone: 785-630-8403
     email: info@claycenterreformed.org
-    website: https://claycenterreformed.org
+    website: https://claycenterreformed.org/
+    google_place_id: ChIJVWxhQCoLvYcR-AzLSYymia8
+    google_maps_url: https://maps.google.com/?cid=12648824149910424824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -823,16 +839,18 @@ churches:
     source: directory_sync:rpcna
     last_verified: 2026-12-15
   - id: rpcna-ridgefield-park-reformed-presbyterian-church-ridgefield-park-nj
-    name: Ridgefield Park RP Church
+    name: Covenant Reformed Mission Church
     denomination: RPCNA
     presbytery: Atlantic
-    worship_address: Ridgefield Park, NJ
+    worship_address: 23-17 Francis Lewis Blvd, Whitestone, NY 11357
     mailing_address: 310 Main St. Ridgefield Park NJ 0 7660
-    latitude: 40.856386
-    longitude: -74.024919
+    latitude: 40.77621
+    longitude: -73.798929
     phone: 201-440-5993
-    email: handrewkerr@gmail.com
-    website: https://rpc-nj.org
+    email: clerk@rpcna.org
+    website: http://www.covenantchurchpca.com/
+    google_place_id: ChIJL1n6XIaKwokR6VST3KKUQNk
+    google_maps_url: https://maps.google.com/?cid=15654675731946099945&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -850,12 +868,14 @@ churches:
   - id: rpcna-river-valley-reformed-church-monaca-pa
     name: River Valley Reformed Church
     denomination: RPCNA
-    worship_address: Monaca, PA
-    latitude: 40.687289
-    longitude: -80.271451
+    worship_address: 999 Mcclelland St, Monaca, PA 15061
+    latitude: 40.684023
+    longitude: -80.28546
     phone: (724) 891-0464
     email: info@rivervalleyreformed.org
-    website: https://rivervalleyreformed.com
+    website: https://rivervalleyreformed.com/
+    google_place_id: ChIJiRw1tB9vNIgRji0IGO0cmbk
+    google_maps_url: https://maps.google.com/?cid=13373752373089414542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -972,11 +992,14 @@ churches:
   - id: rpcna-shoals-area-rp-fellowship-sheffield-al
     name: Shoals Area RP Fellowship
     denomination: RPCNA
-    worship_address: Sheffield, AL
-    latitude: 34.76087
-    longitude: -87.697594
+    worship_address: 1109 E 32nd St, Sheffield, AL 35660
+    latitude: 34.765459
+    longitude: -87.679587
+    phone: (256) 389-3850
     email: shoalsarearpc@gmail.com
-    website: https://shoalsarearpc.com
+    website: http://www.abouttheway.church/
+    google_place_id: ChIJtcnz7RBJfYgRVmqnCll-GRc
+    google_maps_url: https://maps.google.com/?cid=1664500458186041942&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -1024,13 +1047,15 @@ churches:
     name: Springs Reformed Church
     denomination: RPCNA
     presbytery: Midwest
-    worship_address: 2315 N Circle Drive, Colorado Springs, CO 80909
+    worship_address: 2315 N Circle Dr, Colorado Springs, CO 80909
     mailing_address: 2315 N. Circle Dr. Colorado Springs CO 80909
-    latitude: 38.865942
-    longitude: -104.775636
+    latitude: 38.86585
+    longitude: -104.775294
     phone: (719) 299-2708
     email: office@springsreformed.org
-    website: https://springsreformed.org
+    website: https://springsreformed.org/
+    google_place_id: ChIJG_AYJR9FE4cRCWtj8429XeQ
+    google_maps_url: https://maps.google.com/?cid=16455517030853077769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -1066,13 +1091,15 @@ churches:
     name: Sycamore RP Church
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
-    worship_address: Kokomo, IN
+    worship_address: 300 E Mulberry St, Kokomo, IN 46901
     mailing_address: 300 East Mulberry St. Kokomo IN 46901
-    latitude: 40.486444
-    longitude: -86.133635
+    latitude: 40.488631
+    longitude: -86.128544
     phone: 765-854-0850
     email: shawn.anderson@yahoo.com
-    website: https://sycamorerpc.org
+    website: http://www.sycamorerpc.org/
+    google_place_id: ChIJgRt8HNaFFIgRzw15bRAs-U0
+    google_maps_url: https://maps.google.com/?cid=5618570459189153231&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -1118,13 +1145,15 @@ churches:
     name: Treasure Valley RP Church
     denomination: RPCNA
     presbytery: Pacific Coast
-    worship_address: Meridian, ID
+    worship_address: 50 W Spicewood Dr, Meridian, ID 83646
     mailing_address: 237 E State Ave Meridian ID 83642
-    latitude: 43.608629
-    longitude: -116.392326
+    latitude: 43.62528
+    longitude: -116.394052
     phone: (206) 614-2207
     email: webmaster@reformedpresbyterian.org
-    website: https://boisereformedpresbyterian.com
+    website: http://www.tvwcidaho.org/
+    google_place_id: ChIJp1GmBYZTrlQRCoMApOoqlK0
+    google_maps_url: https://maps.google.com/?cid=12507669252376920842&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15
@@ -1132,13 +1161,15 @@ churches:
     name: Trinity RP Church
     denomination: RPCNA
     presbytery: Allegheny
-    worship_address: Burtonsville, MD
+    worship_address: 4515 Sandy Spring Rd, Burtonsville, MD 20866
     mailing_address: 4515 Sanyd Spring Rd. Burtonsville MD 20866
-    latitude: 39.109679
-    longitude: -76.930493
+    latitude: 39.105379
+    longitude: -76.917491
     phone: 240-554-5520
     email: elders@trinityrpc.org
-    website: https://trinityrpc.org
+    website: https://www.trinityrpc.org/
+    google_place_id: ChIJG2dBkp3ct4kRkffXayNN8t0
+    google_maps_url: https://maps.google.com/?cid=15992930041274562449&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rpcna
     last_verified: 2026-12-15

@@ -10,7 +10,6 @@ churches:
     longitude: -82.559826
     phone: 616-608-5464
     email: makelderman@gmail.com
-    website: https://www.mukhanyo.ac.za/
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
@@ -22,7 +21,7 @@ churches:
     longitude: -79.556013
     phone: 905-539-4510
     email: overbeek610@gmail.com
-    website: https://www.mukhanyo.ac.za/
+    website: http://www.heritagereformedgta.org/
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
@@ -34,19 +33,21 @@ churches:
     longitude: -80.653369
     phone: 519-424-3066
     email: clerk@hnrc.ca
-    website: https://www.mukhanyo.ac.za/
+    website: https://hnrc.ca/
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
   - id: hrc-chilliwack-british-columbia-heritage-reformed-congregation-chilliwack-britis
     name: Chilliwack, British Columbia Heritage Reformed Congregation
     denomination: HRC
-    worship_address: Chilliwack, British Columbia
-    latitude: 49.170979
-    longitude: -121.95255
+    worship_address: 46336 First Ave, Chilliwack, BC V2P 1W7, Canada
+    latitude: 49.168534
+    longitude: -121.942217
     phone: 604-798-7114
     email: clerkhrcchwk@gmail.com
-    website: https://www.mukhanyo.ac.za/
+    website: http://www.chilliwackhrc.com/
+    google_place_id: ChIJD6WIEUBrhFQR0-lw0jNjBNk
+    google_maps_url: https://maps.google.com/?cid=15637732880362301907&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
@@ -58,7 +59,6 @@ churches:
     longitude: -92.434583
     phone: 501-314-2591
     email: pastor.lipsy@gmail.com
-    website: https://www.mukhanyo.ac.za/
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
@@ -70,7 +70,7 @@ churches:
     longitude: -85.655946
     phone: (616) 427-1996
     email: admin@hrcgr.org
-    website: https://www.mukhanyo.ac.za/
+    website: http://www.heritagereformedgr.org
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
@@ -82,7 +82,7 @@ churches:
     longitude: -93.007195
     phone: 870-280-9218
     email: terreth.klaver@gmail.com
-    website: https://www.mukhanyo.ac.za/
+    website: http://www.thereformedchurch.net/
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
@@ -94,7 +94,7 @@ churches:
     longitude: -96.130759
     phone: 712-439-1630
     email: Johnz@zomertrucks.com
-    website: https://www.mukhanyo.ac.za/
+    website: http://www.hullhrc.com/
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
@@ -106,7 +106,7 @@ churches:
     longitude: -79.348374
     phone: 905-892-6391
     email: hrcjordanclerk@gmail.com
-    website: https://www.mukhanyo.ac.za/
+    website: http://www.hrcj.org/
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
@@ -118,19 +118,21 @@ churches:
     longitude: -74.367096
     phone: (616) 264-2193
     email: welcome@hrcnj.org
-    website: https://www.mukhanyo.ac.za/
+    website: http://www.hrcnj.org
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
   - id: hrc-plymouth-wisconsin-heritage-reformed-congregation-plymouth-wisconsin-53073
     name: Plymouth, Wisconsin Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 1419 Roberts Place, Plymouth, Wisconsin 53073
-    latitude: 43.745842
-    longitude: -87.963261
+    worship_address: 1419 Roberts Pl, Plymouth, WI 53073
+    latitude: 43.745497
+    longitude: -87.962693
     phone: 920-894-2394
     email: mngplants@tcei.com
-    website: https://www.mukhanyo.ac.za/
+    website: http://www.plymouthhrc.com/
+    google_place_id: ChIJ19qay7qdBIgRI3N3N-2D7yQ
+    google_maps_url: https://maps.google.com/?cid=2661490959660315427&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
@@ -142,7 +144,8 @@ churches:
     longitude: -80.726501
     phone: (226) 231-8619
     email: clerk@hopereformedtillsonburg.com
-    website: https://www.mukhanyo.ac.za/
+    website: https://www.hopereformedtillsonburg.com
+    google_maps_url: https://maps.google.com/?cid=2805963819103256031&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15

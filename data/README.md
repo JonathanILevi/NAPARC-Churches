@@ -17,6 +17,6 @@ Each congregation entry in `churches/<denom>.yaml` may include:
 - `name`, `denomination`, `presbytery`
 - `worship_address`, `mailing_address`
 - `latitude`, `longitude`
-- `phone`, `email`, `website`
+- `phone`, `email`, `website`, `google_place_id`, `google_maps_url`
 - `status` (`active`, `closed`, or `unverified`)
 - `source`, `last_verified`, `notes`
