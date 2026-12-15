@@ -6,6 +6,7 @@
 import { parseArgs } from 'node:util';
 import { exportAll, filterMappableChurches, MY_MAPS_COLUMNS, MY_MAPS_LIMITS, partitionLayers, validateDirectory } from '../src/export.js';
 import { geocodeChurches } from '../src/geocode.js';
+import { PLACES_FIELDS, syncPlaces } from '../src/places.js';
 import {
   bestAddress,
   compactChangelog,
@@ -29,21 +30,22 @@ import {
 import { runTui } from '../src/tui.js';
 
 const HELP = `Usage:
-  npm start                  Launch the interactive terminal interface
-  npm run <command>          Run a command directly (pass flags after --)
+  npm start                           Launch the interactive terminal interface
+  npm run <command>                   Run a command directly (pass flags after --)
 
 Commands:
-  stats                      Show denomination counts, data health, and Google My Maps capacity
-  validate                   Validate IDs, addresses, and Google My Maps limits
-  sync -- [DENOM...]         Sync from official denomination directories (--all, --html-file, --auto-approve, --no-removals)
-  geocode -- [DENOM...]      Geocode missing coordinates via US Census + Nominatim (--limit N, --census-only, --dry-run)
-  check-sites -- [DENOM...]  Check congregation websites (--limit N, --concurrency N, --stage-redirects)
-  review -- [DENOM]          Review staged changes (--approve-all, --tui)
-  tui                        Launch interactive terminal menu
-  changelog                  Show recent changelog events (--limit N, --denom X, --render)
-  compact-changelog          Combine >10 same-day/command/action changelog events (--threshold N, --dry-run)
-  export                     Generate Google My Maps KML, CSVs, full CSV, GeoJSON, and guide (--coords-only | --include-ungeocoded)
-  help                       Show this help message
+  stats                               Show denomination counts, data health, and Google My Maps capacity
+  validate                            Validate IDs, addresses, and Google My Maps limits
+  sync -- [DENOM...]                  Sync from official denomination directories (--all, --html-file, --no-removals, --auto-approve)
+  places -- <find|sync> [DENOM...]    Find Maps URLs & Place IDs, or sync fields via Place Details (--fields website[:missing|overwrite],address,phone,coords, --missing-only, --prefer-places, --all, --limit N, --auto-approve, --dry-run)
+  geocode -- [DENOM...]               Update coordinates via Census/Nominatim/Photon/Google (--all, --census-only, --limit N, --dry-run)
+  check-websites -- [DENOM...]        Check congregation websites (--limit N, --concurrency N, --stage-redirects)
+  review -- [DENOM]                   Review staged changes (--approve-all, --reject-all, --tui)
+  changelog                           View recent changelog events (--limit N, --denom X, --render)
+  changelog -- compact                Combine >10 same-day/command/action entries (--threshold N, --dry-run)
+  export                              Export Google My Maps KML/CSV, full CSV, GeoJSON, and guide (--coords-only | --include-ungeocoded)
+  tui                                 Launch interactive terminal menu
+  help                                Show this help message
 `;
 
 const { values: opts, positionals } = parseArgs({
@@ -59,10 +61,14 @@ const { values: opts, positionals } = parseArgs({
     concurrency: { type: 'string' },
     'stage-redirects': { type: 'boolean' },
     'approve-all': { type: 'boolean' },
+    'reject-all': { type: 'boolean' },
     tui: { type: 'boolean' },
     denom: { type: 'string' },
     render: { type: 'boolean' },
     threshold: { type: 'string' },
+    fields: { type: 'string' },
+    'missing-only': { type: 'boolean' },
+    'prefer-places': { type: 'boolean' },
     'census-only': { type: 'boolean' },
     'dry-run': { type: 'boolean' },
     'coords-only': { type: 'boolean' },
@@ -152,7 +158,7 @@ switch (cmd) {
     break;
   }
 
-  case 'check-sites': {
+  case 'check-websites': {
     let churches = args.length ? args.flatMap((d) => loadChurches(d)) : loadChurches();
     if (opts.limit) churches = churches.slice(0, Number(opts.limit));
     if (!churches.length) {
@@ -190,6 +196,12 @@ switch (cmd) {
       console.log(`Approved ${total} staged change(s).`);
       break;
     }
+    if (opts['reject-all']) {
+      const denoms = [...new Set(staged.map((s) => s.denomination))].sort();
+      const total = denoms.reduce((s, d) => s + rejectStagedChanges(d, new Set(staged.filter((x) => x.denomination === d).map((x) => x.change_id))), 0);
+      console.log(`Rejected ${total} staged change(s).`);
+      break;
+    }
     const { select } = await import('@inquirer/prompts');
     for (const ch of staged) {
       console.log(`\n${ch.action.toUpperCase()} [${ch.denomination}] ${ch.church_name} (${ch.source})`);
@@ -215,6 +227,7 @@ switch (cmd) {
     const res = await geocodeChurches({
       denoms: args,
       limit: opts.limit ? Number(opts.limit) : null,
+      all: Boolean(opts.all),
       censusOnly: Boolean(opts['census-only']),
       dryRun: Boolean(opts['dry-run']),
       onProgress: (done, total, _item, stage = 'nominatim') => {
@@ -237,11 +250,72 @@ switch (cmd) {
     break;
   }
 
+  case 'places': {
+    const [sub, ...denomArgs] = args;
+    if (!['find', 'sync'].includes(sub)) {
+      console.error(`Usage: npm run places -- <find|sync> [DENOM...]\nAvailable sync fields: ${PLACES_FIELDS.join(', ')}`);
+      process.exit(2);
+    }
+    const defaultPolicy = opts['prefer-places'] && !opts['missing-only'] ? 'overwrite' : 'missing';
+    let fieldPolicies = null;
+    if (sub === 'sync') {
+      const specs = opts.fields
+        ? opts.fields.split(',').map((s) => s.trim().toLowerCase()).filter(Boolean)
+        : ['website'];
+      fieldPolicies = {};
+      for (const spec of specs) {
+        const [field, modeSpec] = spec.split(':');
+        if (!PLACES_FIELDS.includes(field)) {
+          console.error(`Unknown Places field: "${field}". Valid: ${PLACES_FIELDS.join(', ')}`);
+          process.exit(2);
+        }
+        if (modeSpec && !['missing', 'overwrite'].includes(modeSpec)) {
+          console.error(`Invalid mode "${modeSpec}" for field "${field}". Use :missing or :overwrite.`);
+          process.exit(2);
+        }
+        fieldPolicies[field] = modeSpec || defaultPolicy;
+      }
+    }
+    let lastCount = 0;
+    const res = await syncPlaces({
+      mode: sub,
+      fieldPolicies,
+      all: Boolean(opts.all),
+      denoms: denomArgs,
+      limit: opts.limit ? Number(opts.limit) : null,
+      autoApprove: Boolean(opts['auto-approve']),
+      dryRun: Boolean(opts['dry-run']),
+      onProgress: (done, total) => {
+        lastCount = done;
+        if (done % 10 === 0 || done === total) process.stdout.write(`\r  Google Places (${sub}): ${done}/${total}`);
+      },
+    });
+    if (lastCount > 0) console.log('');
+    if (res.error) console.error(`Google Places stopped: ${res.error}`);
+    const fieldSummary = Object.entries(res.fieldsUpdated).filter(([, n]) => n > 0).map(([k, n]) => `${k}: ${n}`).join(', ');
+    console.log(
+      `Google Places ${sub} complete: ${res.matched}/${res.candidates} matched ` +
+      `(Place Details: ${res.detailsCalls}, Text Search: ${res.searchCalls}, staged: ${res.staged}, applied: ${res.applied}${fieldSummary ? `, updated: ${fieldSummary}` : ''}).`
+    );
+    if (Object.keys(res.updatedByDenom).length) console.table(res.updatedByDenom);
+    if (res.error && res.candidates === 0) process.exit(1);
+    break;
+  }
+
   case 'tui':
     await runTui();
     break;
 
   case 'changelog': {
+    if (args[0] === 'compact') {
+      const threshold = opts.threshold ? Number(opts.threshold) : 10;
+      const dryRun = Boolean(opts['dry-run']);
+      const res = compactChangelog({ threshold, dryRun });
+      const mode = dryRun ? 'Dry run: would compact' : 'Compacted';
+      console.log(`${mode} ${res.groupsCompacted} group(s) (${res.beforeCount} -> ${res.afterCount} changelog entry/entries).`);
+      if (res.summaries.length) console.table(res.summaries);
+      break;
+    }
     if (opts.render) console.log(`Regenerated ${renderChangelogMd()}`);
     const events = readEvents({ limit: Number(opts.limit || 20), denom: opts.denom || null });
     console.table(events.map((e) => ({
@@ -252,16 +326,6 @@ switch (cmd) {
       Subject: e.church_name || e.church_id || '-',
       Summary: e.summary,
     })));
-    break;
-  }
-
-  case 'compact-changelog': {
-    const threshold = opts.threshold ? Number(opts.threshold) : 10;
-    const dryRun = Boolean(opts['dry-run']);
-    const res = compactChangelog({ threshold, dryRun });
-    const mode = dryRun ? 'Dry run: would compact' : 'Compacted';
-    console.log(`${mode} ${res.groupsCompacted} group(s) (${res.beforeCount} -> ${res.afterCount} changelog entry/entries).`);
-    if (res.summaries.length) console.table(res.summaries);
     break;
   }
 

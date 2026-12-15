@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import * as cheerio from 'cheerio';
 import { cleanText } from '../store.js';
-import { buildChurch, fetchText, mapConcurrent } from './helpers.js';
+import { buildChurch, fetchText, mapConcurrent, pickChurchWebsite } from './helpers.js';
 
 export const directoryUrl = 'https://heritagereformed.com/locations/';
 
@@ -21,14 +21,20 @@ export function parseHrcIndexHtml(html) {
   return rows;
 }
 
-function parseHrcDetailHtml(html, base) {
+export function parseHrcDetailHtml(html, base = {}) {
   const $ = cheerio.load(html);
-  const mainText = $('main, article, .maranatha-entry-content').first().text().replace(/\s+/g, ' ');
+  const $scope = $('main, article, .maranatha-entry-full-content, .maranatha-entry-content').first();
+  const root = $scope.length ? $scope : $.root();
+  const mainText = root.text().replace(/\s+/g, ' ');
   const addrMatch = mainText.match(/(\d{1,6}\s+[A-Za-z0-9.\s'#-]+,\s*[A-Za-z.\s-]+,\s*[A-Za-z]{2,}\s+(?:\d{5}(?:-\d{4})?|[A-Z]\d[A-Z]\s?\d[A-Z]\d))/);
   const phoneMatch = mainText.match(/Phone\s*([+\d()\s.-]{7,20})/i);
-  const email = ($('a[href^="mailto:"]').first().attr('href') || '').replace(/^mailto:/i, '') ||
+  const email = (root.find('a[href^="mailto:"]').first().attr('href') || '').replace(/^mailto:/i, '') ||
     (mainText.match(/Email\s*([^\s]+@[^\s]+)/i) || [])[1] || '';
-  const website = $('a[href^="http"]').not('[href*="heritagereformed.com"],[href*="google.com"],[href*="sermonaudio"]').first().attr('href') || '';
+  const links = root.find('a[href^="http"]')
+    .filter((_, el) => $(el).closest('header, nav, footer').length === 0)
+    .map((_, el) => $(el).attr('href'))
+    .get();
+  const website = pickChurchWebsite(links, { ignoreHosts: ['heritagereformed.com'] });
   return {
     ...base,
     worship_address: addrMatch ? cleanText(addrMatch[1]) : base.location_hint,

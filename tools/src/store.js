@@ -120,6 +120,8 @@ function compactChurch(c) {
   if (c.phone) out.phone = c.phone;
   if (c.email) out.email = c.email;
   if (c.website) out.website = c.website;
+  if (c.google_place_id) out.google_place_id = c.google_place_id;
+  if (c.google_maps_url) out.google_maps_url = c.google_maps_url;
   out.status = c.status || 'active';
   if (c.source) out.source = c.source;
   if (c.last_verified) out.last_verified = c.last_verified;
@@ -216,8 +218,9 @@ export function appendEvents(events, repoRoot) {
 export function inferEventCommand(ev) {
   if (ev?.command) return ev.command;
   if (ev?.source === 'geocoder') return 'geocode';
+  if (ev?.source === 'google_places') return 'places';
   if (ev?.source?.startsWith('directory_sync:')) return 'sync';
-  if (ev?.source === 'website_check' || ev?.source === 'website_checker') return 'check-sites';
+  if (ev?.source === 'website_check' || ev?.source === 'website_checker') return 'check-websites';
   if (ev?.action === 'import') return 'import';
   return ev?.source || 'manual';
 }

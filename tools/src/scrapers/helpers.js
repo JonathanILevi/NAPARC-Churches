@@ -50,6 +50,45 @@ export function decodeHtml(str) {
   return cheerio.load(`<span>${str}</span>`)('span').text();
 }
 
+const NON_CHURCH_HOSTS = [
+  'sermonaudio.com', 'youtube.com', 'youtu.be', 'vimeo.com',
+  'churchsocial.com', 'compasscreative.ca', 'arp365.org', 'mukhanyo.ac.za',
+  'naparc.org', 'goo.gl', 'maps.app.goo.gl', 'maps.google.com', 'calendar.google.com',
+];
+const SOCIAL_ONLY_HOSTS = ['facebook.com', 'fb.com', 'instagram.com', 'twitter.com', 'x.com'];
+
+function matchesHost(host, target) {
+  const cleanTarget = target.toLowerCase().replace(/^www\./, '');
+  return host === cleanTarget || host.endsWith(`.${cleanTarget}`);
+}
+
+/** Pick the first real church website from candidate URLs, rejecting audio/calendar/CMS links and preferring non-social URLs. */
+export function pickChurchWebsite(candidates, { ignoreHosts = [], ignoreExactHosts = [] } = {}) {
+  const list = Array.isArray(candidates) ? candidates : [candidates];
+  const exactSet = new Set(ignoreExactHosts.map((h) => h.toLowerCase().replace(/^www\./, '')));
+  let socialFallback = '';
+  for (const raw of list) {
+    const url = normalizeUrl(raw);
+    if (!url) continue;
+    let parsed;
+    try {
+      parsed = new URL(url);
+    } catch {
+      continue;
+    }
+    const host = parsed.hostname.toLowerCase().replace(/^www\./, '');
+    if (NON_CHURCH_HOSTS.some((h) => matchesHost(host, h))) continue;
+    if (host === 'google.com' && /^\/(?:maps|calendar)\b/i.test(parsed.pathname)) continue;
+    if (exactSet.has(host) || ignoreHosts.some((h) => matchesHost(host, h))) continue;
+    if (SOCIAL_ONLY_HOSTS.some((h) => matchesHost(host, h))) {
+      if (!socialFallback) socialFallback = url;
+      continue;
+    }
+    return url;
+  }
+  return socialFallback;
+}
+
 export function buildChurch(denom, fields, usedIds) {
   const name = cleanText(fields.name);
   const worship_address = cleanText(fields.worship_address);

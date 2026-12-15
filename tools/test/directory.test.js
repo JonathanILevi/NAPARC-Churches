@@ -6,11 +6,15 @@ import { test } from 'node:test';
 import * as cheerio from 'cheerio';
 import { exportAll, hexToKmlColor, MY_MAPS_COLUMNS, MY_MAPS_LIMITS, partitionLayers, sanitizeMapAddress } from '../src/export.js';
 import { geocodeChurches, simplifyForGeocode, splitUsAddress } from '../src/geocode.js';
+import { buildPlacesFieldMask, matchPlaceToChurch, syncPlaces } from '../src/places.js';
 import { appendEvents, compactChangelog, inferEventCommand, loadChurches, loadStaged, readEvents, saveChurches, saveStaged } from '../src/store.js';
 import { applyStagedChanges, checkWebsites, computeStagedChanges, rejectStagedChanges, SCRAPERS, scrapeDirectory, stageRedirectFixes } from '../src/sync.js';
-import { parseCanrcListHtml } from '../src/scrapers/canrc.js';
+import { parseArpcDetailHtml, parseArpcStoreRecord } from '../src/scrapers/arpc.js';
+import { parseCanrcDetailHtml, parseCanrcListHtml } from '../src/scrapers/canrc.js';
 import { parseErqHtml } from '../src/scrapers/erq.js';
 import { parseFrcnaJson } from '../src/scrapers/frcna.js';
+import { pickChurchWebsite } from '../src/scrapers/helpers.js';
+import { parseHrcDetailHtml } from '../src/scrapers/hrc.js';
 import { parseKpcaBoardPage } from '../src/scrapers/kpca.js';
 import { parseOpcPoints } from '../src/scrapers/opc.js';
 import { parseRcusMarkers } from '../src/scrapers/rcus.js';
@@ -201,10 +205,64 @@ test('custom per-denomination scrapers and mocked fetch website checker', async 
     assert.equal(rpcna[0].name, 'All Saints RP Church');
     assert.equal(rpcna[0].email, 'i@x.org');
 
-    // CanRC var churches + ERQ cards + KPCA board
+    // CanRC var churches + ERQ cards + KPCA board + ARPC store/detail
     assert.equal(parseCanrcListHtml('<script>var churches = [{"name":"Cloverdale","slug":"cloverdale","worship_latitude":"49.1","worship_longitude":"-122.7"}]\n</script>')[0].slug, 'cloverdale');
     assert.equal(parseErqHtml('<a href="https://beauce.erq.qc.ca"><h3>Église de Beauce</h3><p>470, 27E rue, Saint-Georges, QC</p></a>')[0].name, 'Église de Beauce');
     assert.equal(parseKpcaBoardPage('<table><tr><td class="subject"><span class="small"><a href="#">중부</a></span><a href="board.php?bo_table=m5_1&wr_id=1">세계로제자교회</a></td></tr></table>').rows[0].presbytery, '중부');
+
+    const arpcStore = parseArpcStoreRecord({
+      store: 'King&#8217;s Cross Church',
+      address: '3936 Craig Ave',
+      city: 'Charlotte',
+      state: 'NC',
+      zip: '28211',
+      lat: '35.186497',
+      lng: '-80.784695',
+      phone: '704-441-1733',
+      email: 'kingscrosscharlotte@gmail.com',
+      url: 'http://www.kingscrosscharlotte.org/',
+    });
+    assert.equal(arpcStore.name, 'King’s Cross Church');
+    assert.equal(arpcStore.website, 'http://www.kingscrosscharlotte.org/');
+    assert.equal(arpcStore.latitude, 35.186497);
+    const arpcDetail = parseArpcDetailHtml(
+      '<header><a href="http://arp365.org/">Calendar</a></header><article><div class="entry-content"><div class="wpsl-locations-details"><div class="wpsl-location-address"><span>1010 Schieffelin Rd</span><span>Apex</span><span>NC</span><span>27502</span></div></div></div></article>',
+      { name: 'Ambassador' }
+    );
+    assert.equal(arpcDetail.website, '');
+    assert.equal(arpcDetail.worship_address, '1010 Schieffelin Rd, Apex, NC, 27502');
+
+    // Shared church website filtering + HRC + CanRC detail parsing
+    assert.equal(
+      pickChurchWebsite([
+        'https://www.sermonaudio.com/solo/test',
+        'https://www.youtube.com/@test',
+        'https://churchsocial.com',
+        'https://www.mukhanyo.ac.za/',
+        'https://www.facebook.com/testchurch',
+        'https://www.testchurch.org/',
+      ]),
+      'https://www.testchurch.org/'
+    );
+    assert.equal(
+      pickChurchWebsite(['https://canrc.org/news/843', 'http://yarrow.canrc.org'], { ignoreExactHosts: ['canrc.org'] }),
+      'http://yarrow.canrc.org'
+    );
+    const hrcDetail = parseHrcDetailHtml(
+      '<header><a href="https://www.mukhanyo.ac.za/">Mukhanyo</a></header><main><p>https://www.sermonaudio.com/source_detail.asp?sourceid=test</p><p><a href="https://www.hopereformedtillsonburg.com">www.hopereformedtillsonburg.com</a></p></main>',
+      { name: 'Tillsonburg HRC', location_hint: 'Tillsonburg, ON' }
+    );
+    assert.equal(hrcDetail.website, 'https://www.hopereformedtillsonburg.com');
+    const hrcNoSite = parseHrcDetailHtml(
+      '<header><a href="https://www.mukhanyo.ac.za/">Mukhanyo</a></header><main><p>Directions only</p></main>',
+      { name: 'Conway HRC', location_hint: 'Conway, AR' }
+    );
+    assert.equal(hrcNoSite.website, '');
+    const canrcDetail = parseCanrcDetailHtml(
+      '<main><div class="mt-2"><a href="http://yarrow.canrc.org">yarrow.canrc.org</a></div><div class="mt-2"><a href="https://www.sermonaudio.com/search.asp?keyword=yarrow">Sermon Archive</a></div><a href="https://canrc.org/news/123">News</a></main><footer><a href="https://churchsocial.com">Church Social</a></footer>',
+      { name: 'Yarrow Canadian Reformed Church' }
+    );
+    assert.equal(canrcDetail.website, 'http://yarrow.canrc.org');
 
     const mockFetch = async (url) => {
       if (url.includes('ok.example')) return { status: 200, url };
@@ -319,6 +377,12 @@ test('simplifyForGeocode, splitUsAddress, and geocodeChurches work offline with 
     assert.equal(pca3.longitude, -80.654321);
     const [erq] = loadChurches('ERQ', tmp);
     assert.equal(erq.latitude, 46.1201);
+
+    // Default geocode skips already-geocoded churches; all: true re-geocodes them
+    const skipRes = await geocodeChurches({ repoRoot: tmp, fetchImpl: mockFetch, delayMs: 0 });
+    assert.equal(skipRes.candidates, 0);
+    const reGeoRes = await geocodeChurches({ all: true, repoRoot: tmp, fetchImpl: mockFetch, delayMs: 0 });
+    assert.equal(reGeoRes.candidates, 4);
   }));
 
 test('computeStagedChanges clears stale coordinates on address change and exportAll can exclude ungeocoded churches', () =>
@@ -410,11 +474,273 @@ test('compactChangelog combines >10 same-day/command/action events without mixin
     assert.deepEqual(compactedVerify.fields_touched, ['latitude', 'longitude']);
 
     const siteEv = events.find((e) => !e.compacted && e.church_id === 'site-1');
-    assert.equal(inferEventCommand(siteEv), 'check-sites');
+    assert.equal(inferEventCommand(siteEv), 'check-websites');
     assert.equal(readEvents({ denom: 'OPC', repoRoot: tmp }).some((e) => e.compacted && e.action === 'update'), true);
 
     const md = fs.readFileSync(path.join(tmp, 'CHANGELOG.md'), 'utf8');
     assert.match(md, /\*\*UPDATE\*\* \(`sync`\)/);
     assert.match(md, /\*\*VERIFY\*\* \(`geocode`\)/);
     assert.match(md, /OPC, PCA/);
+  }));
+
+test('findChurchWebsites filters Places matches and persists website and google_maps_url cleanly', async () =>
+  withTempDir(async (tmp) => {
+    const church = {
+      id: 'arpc-abbeville',
+      name: 'Abbeville-Mt. Carmel ARP Church',
+      denomination: 'ARPC',
+      worship_address: '103 Vienna St, Abbeville, SC, 29620',
+      latitude: 34.176547,
+      longitude: -82.380075,
+      status: 'active',
+    };
+
+    assert.equal(
+      matchPlaceToChurch(church, {
+        displayName: { text: 'Abbeville-Mt. Carmel ARP Church' },
+        location: { latitude: 34.177, longitude: -82.38 },
+      }),
+      true
+    );
+    assert.equal(
+      matchPlaceToChurch(church, {
+        displayName: { text: 'Abbeville-Mt. Carmel ARP Church' },
+        location: { latitude: 35.0, longitude: -82.38 },
+      }),
+      false
+    );
+    assert.equal(
+      matchPlaceToChurch(church, {
+        displayName: { text: 'First Baptist Church of Abbeville' },
+        location: { latitude: 34.177, longitude: -82.38 },
+      }),
+      false
+    );
+
+    saveChurches('ARPC', [
+      church,
+      {
+        id: 'arpc-audio-only',
+        name: 'Calvary ARP Church',
+        denomination: 'ARPC',
+        worship_address: '200 Main St, Charlotte, NC 28202',
+        latitude: 35.227,
+        longitude: -80.843,
+        status: 'active',
+      },
+      {
+        id: 'arpc-existing-site',
+        name: 'Grace ARP Church',
+        denomination: 'ARPC',
+        worship_address: '300 Oak St, Greenville, SC 29601',
+        latitude: 34.852,
+        longitude: -82.394,
+        phone: '864-555-0000',
+        website: 'https://www.gracearp.org/',
+        status: 'active',
+      },
+    ], tmp);
+
+    const calls = [];
+    const mockFetch = async (url, init) => {
+      const mask = init.headers['X-Goog-FieldMask'];
+      if (url.includes('places:searchText')) {
+        const body = JSON.parse(init.body);
+        calls.push({ kind: 'search', q: body.textQuery, mask });
+        if (body.textQuery.includes('Abbeville')) {
+          return {
+            ok: true,
+            status: 200,
+            json: async () => ({
+              places: [
+                {
+                  id: 'ChIJ_abbeville',
+                  displayName: { text: 'Mt. Carmel ARP Church' },
+                  formattedAddress: '103 Vienna St, Abbeville, SC 29620, USA',
+                  nationalPhoneNumber: '(864) 555-0100',
+                  location: { latitude: 34.1769, longitude: -82.3809 },
+                  websiteUri: 'https://www.abbevillearp.org/',
+                  googleMapsUri: 'https://maps.google.com/?cid=111',
+                },
+              ],
+            }),
+          };
+        }
+        if (body.textQuery.includes('Grace ARP')) {
+          return {
+            ok: true,
+            status: 200,
+            json: async () => ({
+              places: [
+                {
+                  id: 'ChIJ_grace',
+                  displayName: { text: 'Grace ARP Church' },
+                  formattedAddress: '999 New Oak St, Greenville, SC 29601, USA',
+                  location: { latitude: 34.8521, longitude: -82.3941 },
+                  googleMapsUri: 'https://maps.google.com/?cid=333',
+                },
+              ],
+            }),
+          };
+        }
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            places: [
+              {
+                id: 'ChIJ_calvary',
+                displayName: { text: 'Calvary ARP Church' },
+                location: { latitude: 35.2271, longitude: -80.8431 },
+                websiteUri: 'https://www.sermonaudio.com/solo/calvaryarp',
+                googleMapsUri: 'https://maps.google.com/?cid=222',
+              },
+            ],
+          }),
+        };
+      }
+
+      // Place Details GET /v1/places/{placeId}
+      const placeId = decodeURIComponent(url.split('/v1/places/')[1]);
+      calls.push({ kind: 'details', placeId, mask });
+      if (placeId === 'ChIJ_grace') {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            id: 'ChIJ_grace',
+            displayName: { text: 'Grace ARP Church' },
+            formattedAddress: '999 New Oak St, Greenville, SC 29601, USA',
+            location: { latitude: 34.8521, longitude: -82.3941 },
+            googleMapsUri: 'https://maps.google.com/?cid=333',
+          }),
+        };
+      }
+      if (placeId === 'ChIJ_calvary') {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            id: 'ChIJ_calvary',
+            displayName: { text: 'Calvary ARP Church' },
+            location: { latitude: 35.2271, longitude: -80.8431 },
+            websiteUri: 'https://www.sermonaudio.com/solo/calvaryarp',
+            googleMapsUri: 'https://maps.google.com/?cid=222',
+          }),
+        };
+      }
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          id: placeId,
+          displayName: { text: 'Mt. Carmel ARP Church' },
+          formattedAddress: '103 Vienna St, Abbeville, SC 29620, USA',
+          nationalPhoneNumber: '(864) 555-0100',
+          location: { latitude: 34.1769, longitude: -82.3809 },
+          websiteUri: 'https://www.abbevillearp.org/',
+          googleMapsUri: 'https://maps.google.com/?cid=111',
+        }),
+      };
+    };
+
+    // 1. places find stores both google_place_id and google_maps_url with Pro-only mask
+    const findRes = await syncPlaces({
+      mode: 'find',
+      autoApprove: true,
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: mockFetch,
+    });
+    assert.equal(findRes.candidates, 3);
+    assert.equal(findRes.searchCalls, 3);
+    assert.equal(findRes.detailsCalls, 0);
+    assert.equal(findRes.fieldsUpdated.place_id, 3);
+    assert.equal(findRes.fieldsUpdated.maps, 3);
+    assert.ok(calls.every((c) => c.mask === buildPlacesFieldMask([], { details: false })));
+
+    // 2. Subsequent places find skips all 3 unless all: true
+    const findMissing = await syncPlaces({ mode: 'find', apiKey: 'test-key', delayMs: 0, repoRoot: tmp });
+    assert.equal(findMissing.candidates, 0);
+
+    // 3. places sync uses Place Details (GET /v1/places/{id}) instead of Text Search when google_place_id exists
+    calls.length = 0;
+    const res = await syncPlaces({
+      mode: 'sync',
+      fields: ['website', 'address', 'phone', 'coords'],
+      autoApprove: true,
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: mockFetch,
+    });
+    assert.equal(res.candidates, 2); // Grace already has website, address, phone, coords
+    assert.equal(res.detailsCalls, 2);
+    assert.equal(res.searchCalls, 0);
+    assert.equal(res.fieldsUpdated.website, 1);
+    assert.equal(res.fieldsUpdated.phone, 1);
+    assert.ok(calls.every((c) => c.kind === 'details' && !c.mask.includes('places.')));
+
+    // 4. Per-field policies: overwrite address while keeping website missing-only (zero websiteUri calls for Grace)
+    calls.length = 0;
+    const preferRes = await syncPlaces({
+      mode: 'sync',
+      fieldPolicies: { website: 'missing', address: 'overwrite' },
+      denoms: ['ARPC'],
+      autoApprove: true,
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: mockFetch,
+    });
+    assert.equal(preferRes.detailsCalls, 3);
+    assert.equal(preferRes.searchCalls, 0);
+    assert.equal(preferRes.fieldsUpdated.address, 2); // Grace + Abbeville (comma vs space before ZIP)
+    assert.equal(preferRes.fieldsUpdated.website, 0);
+    const gracePolicyCall = calls.find((c) => c.placeId === 'ChIJ_grace');
+    assert.equal(gracePolicyCall.mask, buildPlacesFieldMask(['address'], { details: true }));
+    assert.equal(gracePolicyCall.mask.includes('websiteUri'), false);
+
+    // 5. Missing-only policy skips API calls entirely when all selected fields are already populated
+    let noCallCount = 0;
+    const noApiRes = await syncPlaces({
+      mode: 'sync',
+      fieldPolicies: { address: 'missing', coords: 'missing' },
+      denoms: ['ARPC'],
+      apiKey: 'test-key',
+      delayMs: 0,
+      repoRoot: tmp,
+      fetchImpl: async () => {
+        noCallCount++;
+        return { ok: true, status: 200, json: async () => ({}) };
+      },
+    });
+    assert.equal(noApiRes.candidates, 0);
+    assert.equal(noApiRes.detailsCalls, 0);
+    assert.equal(noApiRes.searchCalls, 0);
+    assert.equal(noCallCount, 0);
+
+    const byId = Object.fromEntries(loadChurches('ARPC', tmp).map((c) => [c.id, c]));
+    assert.equal(byId['arpc-abbeville'].google_place_id, 'ChIJ_abbeville');
+    assert.equal(byId['arpc-abbeville'].website, 'https://www.abbevillearp.org/');
+    assert.equal(byId['arpc-abbeville'].phone, '(864) 555-0100');
+    assert.equal(byId['arpc-abbeville'].google_maps_url, 'https://maps.google.com/?cid=111');
+    assert.equal(byId['arpc-audio-only'].website, undefined);
+    assert.equal(byId['arpc-audio-only'].google_maps_url, 'https://maps.google.com/?cid=222');
+    assert.equal(byId['arpc-existing-site'].google_place_id, 'ChIJ_grace');
+    assert.equal(byId['arpc-existing-site'].google_maps_url, 'https://maps.google.com/?cid=333');
+    assert.equal(byId['arpc-existing-site'].worship_address, '999 New Oak St, Greenville, SC 29601');
+
+    const events = readEvents({ repoRoot: tmp });
+    assert.ok(events.length >= 3);
+    assert.equal(events[0].command, 'places');
+
+    const exported = exportAll({ repoRoot: tmp });
+    const fullCsv = fs.readFileSync(exported.fullCsv, 'utf8');
+    assert.match(fullCsv, /google_maps_url/);
+    assert.match(fullCsv, /https:\/\/maps\.google\.com\/\?cid=111/);
+    const $arpc = cheerio.load(fs.readFileSync(exported.myMapsKmls[0], 'utf8'), { xmlMode: true });
+    const lastDataNames = $arpc('Placemark').map((_, pm) => $arpc(pm).find('ExtendedData Data').last().attr('name')).get();
+    assert.deepEqual(lastDataNames, ['Maps', 'Maps', 'Maps']);
   }));

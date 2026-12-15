@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import * as cheerio from 'cheerio';
 import { cleanText } from '../store.js';
-import { buildChurch, fetchText, mapConcurrent } from './helpers.js';
+import { buildChurch, fetchText, mapConcurrent, pickChurchWebsite } from './helpers.js';
 
 export const directoryUrl = 'https://www.reformedpresbyterian.org/congregations/list';
 
@@ -54,9 +54,12 @@ function parseRpcnaDetailHtml(html, baseRow) {
   const $ = cheerio.load(html);
   const crumbs = $('.breadcrumb a, nav[aria-label="breadcrumb"] a').map((_, a) => cleanText($(a).text())).get();
   const presbytery = crumbs.find((c) => c && !/home|congregations/i.test(c)) || '';
-  const text = $('main, .content, body').first().text();
-  const website = ($('a[href^="http"]').filter((_, a) => /Website:/i.test($(a).parent().text())).first().attr('href')) ||
-    (text.match(/Website:\s*([A-Za-z0-9.-]+\.[A-Za-z]{2,}[^\s]*)/i) || [])[1] || '';
+  const $scope = $('main, .content').first();
+  const root = $scope.length ? $scope : $.root();
+  const text = root.text();
+  const explicitLinks = root.find('a[href^="http"]').filter((_, a) => /Website:/i.test($(a).parent().text())).map((_, a) => $(a).attr('href')).get();
+  const regexMatch = (text.match(/Website:\s*([A-Za-z0-9.-]+\.[A-Za-z]{2,}[^\s]*)/i) || [])[1] || '';
+  const website = pickChurchWebsite([...explicitLinks, regexMatch], { ignoreHosts: ['reformedpresbyterian.org'] });
   const email = decodeEeEmail(html) || baseRow.email;
   const addrMatch = text.match(/(\d{1,6}\s+[A-Za-z0-9.\s'#-]+,\s*[A-Za-z.\s-]+,\s*[A-Z]{2}\s+\d{5}(?:-\d{4})?)/);
   return {

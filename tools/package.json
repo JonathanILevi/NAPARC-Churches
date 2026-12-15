@@ -16,13 +16,13 @@
     "stats": "node ./bin/cli.js stats",
     "validate": "node ./bin/cli.js validate",
     "sync": "node ./bin/cli.js sync",
+    "places": "node ./bin/cli.js places",
     "geocode": "node ./bin/cli.js geocode",
-    "check-sites": "node ./bin/cli.js check-sites",
+    "check-websites": "node ./bin/cli.js check-websites",
     "review": "node ./bin/cli.js review",
     "export": "node ./bin/cli.js export",
     "tui": "node ./bin/cli.js tui",
     "changelog": "node ./bin/cli.js changelog",
-    "compact-changelog": "node ./bin/cli.js compact-changelog",
     "test": "node --test test/*.test.js"
   },
   "dependencies": {

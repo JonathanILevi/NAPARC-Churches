@@ -5,7 +5,7 @@
 
 import fs from 'node:fs';
 import { cleanText } from '../store.js';
-import { buildChurch, fetchJson } from './helpers.js';
+import { buildChurch, fetchJson, pickChurchWebsite } from './helpers.js';
 
 export const directoryUrl = 'https://frcna.org/api/churches/';
 
@@ -26,7 +26,7 @@ export function parseFrcnaJson(payload) {
           longitude: row.longitude,
           phone: row.phone,
           email: row.email,
-          website: row.website || row.url || '',
+          website: pickChurchWebsite([row.website, row.url], { ignoreHosts: ['frcna.org'] }),
         },
         usedIds
       );

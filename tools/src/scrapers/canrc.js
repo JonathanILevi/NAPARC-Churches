@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import * as cheerio from 'cheerio';
 import { cleanText } from '../store.js';
-import { buildChurch, fetchText, mapConcurrent } from './helpers.js';
+import { buildChurch, fetchText, mapConcurrent, pickChurchWebsite } from './helpers.js';
 
 export const directoryUrl = 'https://canrc.org/churches';
 
@@ -36,14 +36,26 @@ export function parseCanrcListHtml(html) {
   }));
 }
 
-function parseCanrcDetailHtml(html, base) {
+export function parseCanrcDetailHtml(html, base = {}) {
   const $ = cheerio.load(html);
   const text = $('main, .content, body').first().text().replace(/\s+/g, ' ');
   const worshipMatch = text.match(/Worship Address:\s*(.+?)\s*(?:Mailing Address:|Clerk:|Bulletin Editor:|Email:|Ministers|$)/i);
   const mailingMatch = text.match(/Mailing Address:\s*(.+?)\s*(?:Clerk:|Bulletin Editor:|Email:|Ministers|$)/i);
   const emailMatch = text.match(/Email:\s*([^\s]+@[^\s]+)/i);
-  const website =
-    $('a[href^="http"]').filter((_, a) => /website|church site/i.test($(a).text()) || (!$(a).attr('href').includes('canrc.org') && !$(a).attr('href').includes('google'))).first().attr('href') || '';
+  const collectLinks = (selector) =>
+    $(selector)
+      .filter((_, a) => {
+        if ($(a).closest('header, nav, footer').length) return false;
+        const href = $(a).attr('href') || '';
+        const label = cleanText($(a).text());
+        if (/\/(?:news|ministers|assemblies|churches\/classis)\b/i.test(href)) return false;
+        if (/watch live|sermon archive|livestream/i.test(label)) return false;
+        return true;
+      })
+      .map((_, a) => $(a).attr('href'))
+      .get();
+  const candidates = [...collectLinks('.mt-2 a[href^="http"]'), ...collectLinks('a[href^="http"]')];
+  const website = pickChurchWebsite(candidates, { ignoreExactHosts: ['canrc.org'] });
   return {
     ...base,
     worship_address: worshipMatch ? cleanText(worshipMatch[1]) : '',

@@ -283,6 +283,7 @@ export async function geocodeGoogle(items, { apiKey = '', delayMs = 100, fetchIm
 export async function geocodeChurches({
   denoms = [],
   limit = null,
+  all = false,
   censusOnly = false,
   dryRun = false,
   repoRoot = undefined,
@@ -297,7 +298,7 @@ export async function geocodeChurches({
   let candidates = [];
   for (const c of allChurches) {
     if (targetDenoms && !targetDenoms.has(c.denomination.toUpperCase())) continue;
-    if (c.latitude != null && c.longitude != null) continue;
+    if (!all && c.latitude != null && c.longitude != null) continue;
     const addr = sanitizeMapAddress(c.worship_address) || sanitizeMapAddress(c.mailing_address);
     if (!addr) continue;
     candidates.push({ church: c, address: addr, parts: splitUsAddress(addr) });

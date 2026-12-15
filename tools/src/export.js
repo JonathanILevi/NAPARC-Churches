@@ -21,10 +21,10 @@ export const MY_MAPS_LIMITS = {
   cells: 20000,
 };
 
-export const MY_MAPS_COLUMNS = ['Name', 'Denomination', 'Address', 'Website', 'Details'];
+export const MY_MAPS_COLUMNS = ['Name', 'Denomination', 'Address', 'Website', 'Details', 'Maps'];
 const FULL_CSV_COLUMNS = [
   'id', 'name', 'denomination', 'presbytery', 'worship_address', 'mailing_address',
-  'latitude', 'longitude', 'phone', 'email', 'website', 'status', 'source', 'last_verified', 'notes',
+  'latitude', 'longitude', 'phone', 'email', 'website', 'google_maps_url', 'status', 'source', 'last_verified', 'notes',
 ];
 const PIN_ICON_URL = 'https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png';
 
@@ -287,6 +287,7 @@ export function exportAll({ includeAddressOnly = true, repoRoot = undefined } = 
       ['Email', c.email],
       ['Website', c.website],
       ['Last Verified', c.last_verified],
+      ['Maps', c.google_maps_url],
     ]
       .filter(([, v]) => v)
       .map(([k, v]) => `${indent}    <Data name="${escXml(k)}"><value>${escXml(v)}</value></Data>`)
@@ -349,7 +350,7 @@ export function exportAll({ includeAddressOnly = true, repoRoot = undefined } = 
     const rows = [
       MY_MAPS_COLUMNS.map(csvCell).join(','),
       ...layer.churches.map((c) =>
-        [c.name, displayDenomAcronym(c), c._mapAddress ?? bestAddress(c), c.website || '', formatDetails(c)].map(csvCell).join(',')
+        [c.name, displayDenomAcronym(c), c._mapAddress ?? bestAddress(c), c.website || '', formatDetails(c), c.google_maps_url || ''].map(csvCell).join(',')
       ),
     ];
     const outPath = path.join(paths.myMapsCsvDir, `${layer.slug}.csv`);
@@ -392,6 +393,7 @@ export function exportAll({ includeAddressOnly = true, repoRoot = undefined } = 
         phone: c.phone || '',
         email: c.email || '',
         website: c.website || '',
+        google_maps_url: c.google_maps_url || '',
         status: c.status || 'active',
         last_verified: c.last_verified || null,
       },

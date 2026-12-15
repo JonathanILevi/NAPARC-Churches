@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import * as cheerio from 'cheerio';
 import { cleanText } from '../store.js';
-import { buildChurch, fetchJson } from './helpers.js';
+import { buildChurch, fetchJson, pickChurchWebsite } from './helpers.js';
 
 export const directoryUrl = 'https://rcus.org/wp-json/wpgmza/v1/markers';
 
@@ -20,7 +20,8 @@ export function parseRcusMarkers(markers) {
     const text = $.text();
     const phone = (text.match(/Tel:\s*([^\n\r]+)/i) || [])[1] || '';
     const email = (text.match(/Email:\s*([^\s\n\r]+@[^\s\n\r]+)/i) || [])[1] || '';
-    const descLink = $('a[href^="http"]').first().attr('href') || '';
+    const links = $('a[href^="http"]').map((_, el) => $(el).attr('href')).get();
+    const website = pickChurchWebsite([...links, m.link || ''], { ignoreHosts: ['rcus.org'] });
     churches.push(
       buildChurch(
         'RCUS',
@@ -31,7 +32,7 @@ export function parseRcusMarkers(markers) {
           longitude: m.lng,
           phone,
           email,
-          website: descLink || m.link || '',
+          website,
         },
         usedIds
       )

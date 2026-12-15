@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import * as cheerio from 'cheerio';
 import { cleanText } from '../store.js';
-import { buildChurch, fetchText, mapConcurrent } from './helpers.js';
+import { buildChurch, fetchText, mapConcurrent, pickChurchWebsite } from './helpers.js';
 
 export const directoryUrl = 'https://www.opc.org/locator.html';
 
@@ -39,7 +39,8 @@ export function parseOpcPoints(html, presbytery = '', usedIds = new Set()) {
     const contactText = sections.contact ? cheerio.load(sections.contact.replace(/<br\s*\/?>/gi, '\n')).text() : '';
     const phone = (contactText.match(/Phone:\s*([^\n\r]+)/i) || [])[1] || '';
     const email = (contactText.match(/Email:\s*([^\s\n\r]+@[^\s\n\r]+)/i) || [])[1] || '';
-    const website = $('a[href^="http"]').not('[href*="maps.google.com"]').first().attr('href') || '';
+    const links = $('a[href^="http"]').map((_, el) => $(el).attr('href')).get();
+    const website = pickChurchWebsite(links, { ignoreHosts: ['opc.org'] });
 
     churches.push(
       buildChurch(
