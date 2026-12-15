@@ -22,7 +22,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: Autry Plaza, 1330 San Pedro Dr NE Ste 112, Albuquerque, NM 87110
-    mailing_address: 10828 Wasatch Rd. SE Albuquerque NM 87123
     latitude: 35.090265
     longitude: -106.577113
     phone: 864-320-5149
@@ -83,7 +82,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 95 Brook St, Manchester, NH 03104
-    mailing_address: 95 Brook St. Manchester NH 0 3104
     latitude: 43.000147
     longitude: -71.459304
     phone: 603-232-2783
@@ -99,7 +97,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 1750 Olde Buggy Dr, Neenah, WI 54956
-    mailing_address: 1750 Olde Buggy Dr. Neenah WI 54956
     latitude: 44.22382
     longitude: -88.49362
     phone: 920-225-9667
@@ -159,7 +156,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 4013 S Westshore Blvd, Tampa, FL 33611
-    mailing_address: 4616 W Sunset Blvd. Tampa FL 33629
     latitude: 27.905605
     longitude: -82.527504
     phone: 813-365-7922
@@ -190,7 +186,6 @@ churches:
     denomination: OPC
     presbytery: Dakotas
     worship_address: 780 24th St, Ogden, UT 84401
-    mailing_address: 925 E 1400 So. South Ogden UT 84403
     latitude: 41.222901
     longitude: -111.959582
     phone: 801-821-1180
@@ -219,7 +214,6 @@ churches:
     denomination: OPC
     presbytery: Dakotas
     worship_address: 211 2nd Ave NW, Mandan, ND 58554
-    mailing_address: 211 2nd Ave. NW Mandan ND 58554
     latitude: 46.827853
     longitude: -100.893617
     phone: 701-751-1107
@@ -235,7 +229,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 609 Center Ave, Oostburg, WI 53070
-    mailing_address: P.O. BOx 700155 Oostburg WI 53070
     latitude: 43.622809
     longitude: -87.790976
     phone: 920-564-2300
@@ -251,7 +244,6 @@ churches:
     denomination: OPC
     presbytery: Dakotas
     worship_address: 420 Courtney Way, Lafayette, CO 80026
-    mailing_address: P.O. Box 1536 Broomfield CO 80038
     latitude: 39.984804
     longitude: -105.093235
     phone: 303-469-6912
@@ -267,7 +259,6 @@ churches:
     denomination: OPC
     presbytery: Mid-Atlantic
     worship_address: 19856 Evergreen Mills Rd, Leesburg, VA 20175
-    mailing_address: 19856 Evergreen Mills Rd. Leesburg VA 20176
     latitude: 39.071604
     longitude: -77.572539
     phone: 703-777-4221
@@ -283,7 +274,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 1401 S Naperville Rd, Wheaton, IL 60189
-    mailing_address: 1401 S. Naperville Rd. Wheaton IL 60189
     latitude: 41.851275
     longitude: -88.100787
     phone: 630-665-5577
@@ -299,7 +289,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 203 E Main St, Fremont, MI 49412
-    mailing_address: 203 E Main St. Fremont MI 49412
     latitude: 43.467287
     longitude: -85.941417
     phone: 231-923-8873
@@ -359,7 +348,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 5111 Central Ave, Bonita, CA 91902
-    mailing_address: 5111 Central Ave Bonita CA 91902
     latitude: 32.669874
     longitude: -117.020429
     phone: 619-475-3752
@@ -390,7 +378,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: "2370 W Carson St #100, Torrance, CA 90501"
-    mailing_address: 2370 W. Carson St., Suite 100 Torrance CA 90501
     latitude: 33.830417
     longitude: -118.325681
     phone: 310-212-6999
@@ -421,7 +408,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 4 Old Church Rd, Phillipsburg, NJ 08865
-    mailing_address: 4 Old Church Rd. Phillipsburg NJ 0 8865
     latitude: 40.737568
     longitude: -75.139549
     phone: 908-859-1053
@@ -452,7 +438,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 136 W Union Ave, Cedar Grove, WI 53013
-    mailing_address: P.O. Box 279 Cedar Grove WI 53013
     latitude: 43.572658
     longitude: -87.824444
     phone: 920-668-6463
@@ -468,7 +453,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 443 N Main St, Harrisville, PA 16038
-    mailing_address: P.O. Box 595 Harrisville PA 16038
     latitude: 41.143448
     longitude: -80.008514
     phone: 724-735-4523
@@ -484,7 +468,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 12206 La Mirada Blvd, La Mirada, CA 90638
-    mailing_address: 12206 La Mirada Blvd La Mirada CA 90638
     latitude: 33.919488
     longitude: -118.011544
     phone: 562-943-2671
@@ -500,7 +483,6 @@ churches:
     denomination: OPC
     presbytery: Central Pennsylvania
     worship_address: 10 Spruce St, Middletown, PA 17057
-    mailing_address: 10 Spruce St. Middletown PA 17057
     latitude: 40.194491
     longitude: -76.72653
     phone: 717-944-5835
@@ -516,7 +498,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 24 US-202, Ringoes, NJ 08551
-    mailing_address: 24 US Highway 202 Ringoes NJ 0 8551
     latitude: 40.446938
     longitude: -74.857818
     phone: 908-788-3840
@@ -532,7 +513,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 1230 Rugby Rd, Schenectady, NY 12308
-    mailing_address: 1230 Rugby Rd. Schenectady NY 12308
     latitude: 42.813418
     longitude: -73.91836
     phone: 518-364-8847
@@ -548,7 +528,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 814 N Gadsden St, Tallahassee, FL 32303
-    mailing_address: 814 N. Gadsden St. Tallahassee FL 32303
     latitude: 30.451183
     longitude: -84.278496
     phone: 850-222-8553
@@ -564,7 +543,6 @@ churches:
     denomination: OPC
     presbytery: Dakotas
     worship_address: 309 Astrachan Ave, Volga, SD 57071
-    mailing_address: P.O. Box 276 Volga SD 57071
     latitude: 44.322175
     longitude: -96.925316
     phone: 740-339-2286 or 605-627-9140
@@ -594,7 +572,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 4150 E Acoma Dr, Phoenix, AZ 85032
-    mailing_address: 3218 E Bell Rd. Box 211 Phoenix AZ 85032
     latitude: 33.619487
     longitude: -111.992381
     phone: 602-992-4454
@@ -610,7 +587,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 2025 Baldwin St, Jenison, MI 49428
-    mailing_address: 2025 Baldwin St. Jenison MI 49428
     latitude: 42.907761
     longitude: -85.832457
     phone: 616-669-9151
@@ -641,7 +617,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 3711 Ellsworth Rd, Central Lake, MI 49622
-    mailing_address: 3711 Ellsworth Rd. Central Lake MI 49622
     latitude: 45.088924
     longitude: -85.270085
     phone: 231-588-6084
@@ -657,7 +632,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: "Prayer Room , 10141 Westminster Ave. #12 (Upstairs) , Garden Grove, CA 92843, Garden Grove (formerly Whittier) CA"
-    mailing_address: P.O. Box 80961 Rancho Santa Margarita CA 92688
     latitude: 33.759782
     longitude: -117.951694
     phone: 949-870-6362
@@ -672,7 +646,6 @@ churches:
     denomination: OPC
     presbytery: Philadelphia
     worship_address: 37 W Lancaster Ave, Downingtown, PA 19335
-    mailing_address: 1006 Wilson Rd. Wilmington DE 19083
     latitude: 40.005281
     longitude: -75.706438
     phone: 737-703-8319
@@ -688,7 +661,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 3410 Peters Colony Rd, Flower Mound, TX 75022
-    mailing_address: 3410 Peters Colony Rd Flower Mound TX 75022
     latitude: 33.034397
     longitude: -97.082214
     phone: 972-355-5892
@@ -704,7 +676,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 2821 Ashman St, Midland, MI 48640
-    mailing_address: 2821 Ashman St. Midland MI 48640
     latitude: 43.625379
     longitude: -84.229075
     phone: 989-839-6563
@@ -735,7 +706,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 7801 SW 34th Ave, Amarillo, TX 79121
-    mailing_address: 7801 SW 34th Ave. Amarillo TX 79121
     latitude: 35.175926
     longitude: -101.931028
     phone: 806-463-1255
@@ -751,7 +721,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 495 Terrell Mill Road SE, Marietta, GA 30067
-    mailing_address: 495 Terrell Mill Rd. Marietta GA 30067
     latitude: 33.93988
     longitude: -84.46171
     phone: 770-956-7572
@@ -767,7 +736,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 3625 Skyview Dr, Janesville, WI 53546
-    mailing_address: 3625 Skyview Dr. Janesville WI 53546
     latitude: 42.686623
     longitude: -88.972723
     phone: 608-755-1088; 231-245-6601
@@ -783,7 +751,6 @@ churches:
     denomination: OPC
     presbytery: Dakotas
     worship_address: 8630 West Magna Main Street, Magna, UT
-    mailing_address: 3824 Claudia St. Salt Lake City UT 84120
     latitude: 40.711256
     longitude: -112.098253
     phone: 801-969-7948
@@ -799,7 +766,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 2154 Bluestone Dr, St Charles, MO 63303
-    mailing_address: 2154 Bluestone Dr. St. Charles MO 63303
     latitude: 38.757968
     longitude: -90.534777
     phone: 636-493-6445
@@ -815,7 +781,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 5648 Gilmer Rd, Longview, TX 75604
-    mailing_address: 5648 State Hwy 300 Longview TX 75604
     latitude: 32.583348
     longitude: -94.812982
     phone: 903-251-9191
@@ -831,7 +796,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 5510 Santa Barbara Blvd, Naples, FL 34112
-    mailing_address: 5510 Santa Barbara Blvd. Naples FL 34112
     latitude: 26.125348
     longitude: -81.717594
     phone: 239-529-3115
@@ -862,7 +826,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 319 Blau Rd, Hackettstown, NJ 07840
-    mailing_address: 319 Blau Rd. Hackettstown NJ 0 7840
     latitude: 40.812884
     longitude: -74.880916
     phone: 908-850-8910
@@ -878,7 +841,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 811 Gorham Ln, Kalamazoo, MI 49006
-    mailing_address: 2131 Alamo Ave. Kalamazoo MI 49006
     latitude: 42.299437
     longitude: -85.636507
     phone: 269-548-7710
@@ -894,7 +856,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 79 Commercial Drive CR 5059, Concho, AZ 85924
-    mailing_address: P.O. Box 1010 Concho AZ 85924
     latitude: 34.443653
     longitude: -109.637672
     phone: 928-245-6553
@@ -910,7 +871,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 12515 Ann Ln, Houston, TX 77064
-    mailing_address: 12515 Ann Lane Houston TX 77064
     latitude: 29.954891
     longitude: -95.552829
     phone: 505-259-3457
@@ -926,7 +886,6 @@ churches:
     denomination: OPC
     presbytery: Philadelphia
     worship_address: 701 Pen-Ambler Rd, Ambler, PA 19002
-    mailing_address: 701 Pen-Ambler Rd. Ambler PA 19002
     latitude: 40.165258
     longitude: -75.235814
     phone: 215-939-6804
@@ -942,7 +901,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 1813 Long St, Chattanooga, TN 37408
-    mailing_address: 98 N. Victor Dr. Flintstone GA 30725
     latitude: 35.033597
     longitude: -85.310344
     phone: 423-762-3861
@@ -958,7 +916,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 3201 Dewey Ave, Rochester, NY 14616
-    mailing_address: 3201 Dewey Ave. Rochester NY 14616
     latitude: 43.227905
     longitude: -77.646653
     phone: 585-865-3917
@@ -974,7 +931,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: Beth Shalom Messianic Synagogue , 2790 California Ave., Corona CA
-    mailing_address: 9490 Nickellaus Ct. Corona CA 92883
     latitude: 33.838382
     longitude: -117.541955
     phone: 951-444-1309
@@ -989,7 +945,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 4895 S Calhoun Rd, New Berlin, WI 53151
-    mailing_address: 4895 S Calhoun Rd. New Berlin WI 53151
     latitude: 42.955996
     longitude: -88.129553
     phone: 414-541-3282
@@ -1005,7 +960,6 @@ churches:
     denomination: OPC
     presbytery: Philadelphia
     worship_address: 1201 Yerger Blvd, Reading, PA 19608
-    mailing_address: 1201 Yerger Blvd. Sinking Spring PA 19608
     latitude: 40.340191
     longitude: -76.008219
     phone: 610-374-7277
@@ -1021,7 +975,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 776 S Batesville Rd, Greer, SC 29650
-    mailing_address: P.O. Box 475 Taylors SC 29687
     latitude: 34.876388
     longitude: -82.261116
     phone: 864-416-7150
@@ -1037,7 +990,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 968 Meyer Rd, Wentzville, MO 63385
-    mailing_address: P.O. Box 568 Wentzville MO 63385
     latitude: 38.823005
     longitude: -90.856944
     phone: 303-656-5577; 636-445-1099
@@ -1053,7 +1005,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 3510 NE Douglas Ave, Roseburg, OR 97470
-    mailing_address: 489 SE Oakbriar Ave. Roseburg OR 97470
     latitude: 43.210878
     longitude: -123.306439
     phone: 541-733-8425
@@ -1114,7 +1065,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 249 Airport Rd, Barre, VT 05641
-    mailing_address: 249 Airport Rd. Barre VT 0 5641
     latitude: 44.190885
     longitude: -72.54472
     phone: 802-479-2010
@@ -1130,7 +1080,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 1623 University Ave, Berkeley, CA 94703
-    mailing_address: 1623 University Ave Berkeley CA 94703
     latitude: 37.870988
     longitude: -122.278796
     phone: 510-845-7315
@@ -1161,7 +1110,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 1250 W Lancaster Rd, Post Falls, ID 83854
-    mailing_address: 5781 N. Carlisle Rd. Coeur d'Alene ID 83815
     latitude: 47.7875
     longitude: -116.803518
     phone: 208-494-2522
@@ -1177,7 +1125,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 140 E Poplar St, Grove City, PA 16127
-    mailing_address: P.O. Box 1016 Grove City PA 16127
     latitude: 41.155204
     longitude: -80.086881
     phone: 724-458-6630
@@ -1193,7 +1140,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 10246 Glendon Dr, Komoka, ON N0L 1R0, Canada
-    mailing_address: 271 Quaker Lane RR#2 Ilderton ON N0M 2A0
     latitude: 42.955638
     longitude: -81.418046
     phone: 519-672-1674
@@ -1209,7 +1155,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 473 W Cook Rd, Mansfield, OH 44907
-    mailing_address: 473 W. Cook Rd. Mansfield OH 44907
     latitude: 40.732426
     longitude: -82.533975
     phone: 419-982-8898
@@ -1225,7 +1170,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 130 Market St, New Bern, NC 28560
-    mailing_address: 130 Market St. New Bern NC 28560
     latitude: 35.062867
     longitude: -77.018547
     phone: 252-635-1506
@@ -1241,7 +1185,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 2885 E Olive Rd, Pensacola, FL 32514
-    mailing_address: 2885 E. Olive Rd. Pensacola FL 32514
     latitude: 30.508654
     longitude: -87.204883
     phone: 850-206-8157
@@ -1257,7 +1200,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 2350 Leigh Ave, San Jose, CA 95124
-    mailing_address: 2350 Leigh Ave San Jose CA 95124
     latitude: 37.279284
     longitude: -121.922969
     phone: 408-377-2350
@@ -1273,7 +1215,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 1200 N Santa Rosa Ave, Tucson, AZ 85712
-    mailing_address: 1200 N Santa Rosa Ave Tucson AZ 85712
     latitude: 32.238546
     longitude: -110.88584
     phone: 520-425-2688
@@ -1289,7 +1230,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 2742 Buffalo Gap Rd, Abilene, TX 79605
-    mailing_address: 2742 Buffalo Gap Rd. Abilene TX 79605
     latitude: 32.416454
     longitude: -99.751554
     phone: 830-358-3335
@@ -1305,7 +1245,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 9 Trinity Pl, Amsterdam, NY 12010
-    mailing_address: 9 Trinity Place Amsterdam NY 12010
     latitude: 42.944464
     longitude: -74.188241
     phone: 518-842-5301
@@ -1321,7 +1260,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 228 S 4th St, Brighton, MI 48116
-    mailing_address: P.O. Box 566 Brighton MI 48116
     latitude: 42.527693
     longitude: -83.789027
     phone: 810-599-4232
@@ -1337,7 +1275,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 1420 Rock Springs Rd, Buford, GA 30519
-    mailing_address: 1420 Rock Springs Rd. Buford GA 30519
     latitude: 34.050249
     longitude: -83.98527
     phone: 770-614-0209
@@ -1353,7 +1290,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 2009 Crescent Dr, Cedar Falls, IA 50613
-    mailing_address: 2009 Crescent Dr. Cedar Falls IA 50613
     latitude: 42.538061
     longitude: -92.469618
     phone: 319-268-1300
@@ -1369,7 +1305,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 7105 W 10th Ave, Kennewick, WA 99336
-    mailing_address: P.O. Box 4423 Pasco WA 99302
     latitude: 46.198679
     longitude: -119.217726
     phone: 509-492-1282
@@ -1385,7 +1320,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 39 S Highland Blvd, LaGrange, GA 30241
-    mailing_address: P.O. Box 667 LaGrage GA 30241
     latitude: 32.999356
     longitude: -85.009986
     phone: 706-845-0546
@@ -1401,7 +1335,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 100 Jefferson St, Natchitoches, LA 71457
-    mailing_address: 100 Jefferson St. Natchitoches LA 71457
     latitude: 31.751357
     longitude: -93.089134
     phone: 318-356-0307
@@ -1417,7 +1350,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 1476 Fording Island Rd, Bluffton, SC 29910
-    mailing_address: P.O. Box 2961 Bluffton SC 29910
     latitude: 32.238949
     longitude: -80.813386
     phone: 803-673-4645
@@ -1433,7 +1365,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 1965 FL-16, St. Augustine, FL 32084
-    mailing_address: 1965 State Rd. 16 Saint Augustine FL 32084
     latitude: 29.913142
     longitude: -81.395147
     phone: 904-803-2287
@@ -1449,7 +1380,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 101 E National Rd, Vandalia, OH 45377
-    mailing_address: 101 E. National Rd. Vandalia OH 45377
     latitude: 39.891133
     longitude: -84.197084
     phone: 937-387-6699
@@ -1465,7 +1395,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 680 Broadway St, Hammond, WI 54015
-    mailing_address: 680 Broadway St. Hammond WI 54015
     latitude: 44.977585
     longitude: -92.431897
     phone: 715-796-2555
@@ -1481,7 +1410,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: Ozarks Christian Academy, 210 Allen St, West Plains, MO 65775
-    mailing_address: 10044 County Rd. 8490 West Plains MO 65775
     latitude: 36.728554
     longitude: -91.840215
     phone: 417-414-0895
@@ -1497,7 +1425,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 5150 Oleander Ave, Fort Pierce, FL 34982
-    mailing_address: 5150 Oleander Ave Fort Pierce FL 34982
     latitude: 27.371448
     longitude: -80.333122
     phone: 561-756-0604
@@ -1513,7 +1440,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 495 South Franklin Road, Mt Airy, NC 27030
-    mailing_address: 495 S. Franklin Rd. Mount Airy NC 27030
     latitude: 36.490242
     longitude: -80.632843
     phone: 336-673-3176
@@ -1541,7 +1467,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 1251 California Ave Ste 700, Pittsburg, CA 94565
-    mailing_address: 224 Escondido Dr. Martinez CA 94553
     latitude: 38.014393
     longitude: -121.867919
     phone: 925-267-8896
@@ -1557,7 +1482,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 7526 Calle Real, Goleta, CA 93117
-    mailing_address: 7526 Calle Real Goleta CA 93117
     latitude: 34.433471
     longitude: -119.890228
     phone: 805-968-0113
@@ -1573,7 +1497,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: Markdale Baptist Church, 144 Lorne St., Markdale (formerly Meaford) Ontario
-    mailing_address: 155538 7th Line Markdale ON N0C 1H0
     latitude: 44.317273
     longitude: -80.65423
     phone: 416-319-1593
@@ -1588,7 +1511,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 25213 116th Ave SE, Kent, WA 98030
-    mailing_address: 132 153rd Pl SE Bellevue WA 98007
     latitude: 47.375587
     longitude: -122.18762
     phone: 425-793-8473
@@ -1604,7 +1526,6 @@ churches:
     denomination: OPC
     presbytery: Philadelphia
     worship_address: 1006 Wilson Rd, Wilmington, DE 19803
-    mailing_address: 1006 Wilson Rd. Wilmington DE 19803
     latitude: 39.795216
     longitude: -75.512117
     phone: 302-478-7776
@@ -1620,7 +1541,6 @@ churches:
     denomination: OPC
     presbytery: Dakotas
     worship_address: 4600 Three Bell Pkwy, Fort Collins, CO 80528
-    mailing_address: 3808 Ziegler Rd. Fort Collins CO 80525
     latitude: 40.521692
     longitude: -104.963959
     phone: 970-308-5268
@@ -1666,7 +1586,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 307 Mantoloking Rd, Brick Township, NJ 08723
-    mailing_address: 58 Red Wing Ave. Brick NJ 0 8723
     latitude: 40.044579
     longitude: -74.082997
     phone: 832-560-4278
@@ -1682,7 +1601,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: "545 Daretown Rd # U, Pittsgrove, NJ 08318"
-    mailing_address: 545 Daretown Rd. Elmer NJ 0 8318
     latitude: 39.615942
     longitude: -75.232055
     phone: 856-358-3183; 856-906-1246
@@ -1698,7 +1616,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 1656 Old Rte 119 Hwy N, Indiana, PA 15701
-    mailing_address: 1654 Old Route 119 Hwy N Indiana PA 15701
     latitude: 40.656308
     longitude: -79.126971
     phone: 724-464-2210
@@ -1713,7 +1630,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 5640 Salt Valley View, Lincoln, NE 68512
-    mailing_address: 5640 Salt Valley View Lincoln NE 68512
     latitude: 40.755906
     longitude: -96.704594
     phone: 402-423-1433
@@ -1729,7 +1645,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 418 Cashmere Dr, Garland, TX 75041
-    mailing_address: 418 Cashmere Dr. Garland TX 75041
     latitude: 32.868873
     longitude: -96.636095
     phone: 469-443-6720
@@ -1745,7 +1660,6 @@ churches:
     denomination: OPC
     presbytery: Dakotas
     worship_address: 1726 S Washington St Ste 80, Grand Forks, ND 58201
-    mailing_address: 1726 S Washington St. Ste 80 Grand Forks ND 58201
     latitude: 47.902428
     longitude: -97.048058
     phone: 701-732-0511
@@ -1761,7 +1675,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 2033 Harbeck Rd, Grants Pass, OR 97527
-    mailing_address: 2033 Harbeck Rd. Grants Pass OR 97527
     latitude: 42.414752
     longitude: -123.331284
     phone: 541-479-7863; 541-205-8727
@@ -1777,7 +1690,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 500 E San Antonio Dr, Long Beach, CA 90807
-    mailing_address: 500 East San Antonio Dr. Long Beach CA 90807
     latitude: 33.835901
     longitude: -118.186205
     phone: 562-427-1653
@@ -1793,7 +1705,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 9177 Roberts Rd, Silver Point, TN 38582
-    mailing_address: 9177 Roberts Rd. Silver Point TN 38582
     latitude: 36.109636
     longitude: -85.675971
     phone: 931-239-6561
@@ -1809,7 +1720,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: W156N7356 Pilgrim Rd, Menomonee Falls, WI 53051
-    mailing_address: P.O. Box 582 Menomomee Falls WI 53052
     latitude: 43.151468
     longitude: -88.103742
     phone: 262-255-1111
@@ -1825,7 +1735,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 5536 Hypoluxo Rd, Lake Worth Beach, FL 33463
-    mailing_address: 5536 Hypoluxo Rd. Lake Worth FL 33463
     latitude: 26.571201
     longitude: -80.130296
     phone: 561-965-2731
@@ -1841,7 +1750,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 216 Pennsylvania Ave, Sandusky, OH 44870
-    mailing_address: P.O. Box 162 Huron OH 44839
     latitude: 41.405899
     longitude: -82.684421
     phone: 419-271-1112
@@ -1857,7 +1765,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 7 Baboosic Lake Rd, Merrimack, NH 03054
-    mailing_address: P.O. Box 507 Merrimack NH 0 3054
     latitude: 42.867587
     longitude: -71.494687
     phone: 603-424-3133; 603-424-3947
@@ -1873,7 +1780,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 16248 South Park Ave, South Holland, IL 60473
-    mailing_address: 16248 South Park Ave. South Holland IL 60473
     latitude: 41.599302
     longitude: -87.60806
     phone: 847-708-8245; 708-333-6722
@@ -1889,7 +1795,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 8245 NE Fremont St, Portland, OR 97220
-    mailing_address: 8245 NE Fremont St. Portland OR 97220
     latitude: 45.548279
     longitude: -122.577968
     phone: 503-253-0695
@@ -1905,7 +1810,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 1350 Lawton St, San Francisco, CA 94122
-    mailing_address: 1350 Lawton St. San Francisco CA 94122
     latitude: 37.758127
     longitude: -122.477572
     phone: 415-564-8180
@@ -1921,7 +1825,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 1210 Brookfield Ave, Sunnyvale, CA 94087
-    mailing_address: 1210 Brookfield Ave Sunnyvale CA 94087
     latitude: 37.369988
     longitude: -122.057528
     phone: 408-736-1723
@@ -1937,7 +1840,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 850 Clark St, Reedsburg, WI 53959
-    mailing_address: S4021 State Rd. 23 Reedsburg WI 53959
     latitude: 43.531758
     longitude: -90.028815
     phone: 608-495-9220
@@ -1968,7 +1870,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 3739 Willetta Dr, Roanoke, VA 24018
-    mailing_address: 3739 Willetta Dr. Cave Spring VA 24018
     latitude: 37.242294
     longitude: -80.006138
     phone: 540-774-8281
@@ -1999,7 +1900,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 11688 Mill Rd, Cincinnati, OH 45240
-    mailing_address: 11688 Mill Rd. Cincinnati OH 45240
     latitude: 39.29401
     longitude: -84.542661
     phone: 513-851-5100
@@ -2030,7 +1930,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 50 N Hook Rd, Pennsville, NJ 08070
-    mailing_address: 50 N Hook Rd. Pennsville NJ 0 8070
     latitude: 39.646447
     longitude: -75.493315
     phone: 856-678-9237, ?856-816-6891
@@ -2046,7 +1945,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 1260 Sheffield Rd, Sheffield, ON N1R 5S2, Canada
-    mailing_address: Box 12-4 1260 Sheffield Rd. Sheffield ON L0R 1Z0
     latitude: 43.32645
     longitude: -80.208671
     phone: 226-755-1475, 437-448-4484
@@ -2062,7 +1960,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: "435 W Main Ave #30, Zeeland, MI 49464"
-    mailing_address: 435 W Main Ave. Zeeland MI 49464
     latitude: 42.812801
     longitude: -86.030304
     phone: 616-741-9151
@@ -2078,7 +1975,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 5602 Utex Blvd, San Antonio, TX 78249
-    mailing_address: 5602 Utex Blvd San Antonio TX 78249
     latitude: 29.578718
     longitude: -98.596798
     phone: 210-690-6360
@@ -2139,7 +2035,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 22511 S Figueroa St, Carson, CA 90745
-    mailing_address: 22511 South Figueroa St. Carson CA 90745
     latitude: 33.822132
     longitude: -118.286498
     phone: 708-821-8817; 310-320-2232
@@ -2155,7 +2050,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 5099 Postlewaite Rd, Columbus, OH 43235
-    mailing_address: 5099 Postlewaite Rd. Columbus OH 43235
     latitude: 40.0677
     longitude: -83.045928
     phone: 614-451-7610
@@ -2171,7 +2065,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 200 N Main St, Elburn, IL 60119
-    mailing_address: 200 N. Main St. (Rt. 47) Elburn IL 60119
     latitude: 41.893635
     longitude: -88.472681
     phone: 630-934-5003
@@ -2187,7 +2080,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: Ryan and, E Amsterdam Ave, Fair Lawn, NJ 07410
-    mailing_address: 151 S. Broadway Fair Lawn NJ 0 7410
     latitude: 40.921424
     longitude: -74.098893
     phone: 201-796-1814
@@ -2203,7 +2095,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 1510 Greenbrook Blvd, Hanover Park, IL 60133
-    mailing_address: 1510 Greenbrook Blvd. Hanover Park IL
     latitude: 41.974571
     longitude: -88.141061
     phone: 630-837-1699
@@ -2219,7 +2110,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 3300 Carroll Ave, Lynchburg, VA 24501
-    mailing_address: 3300 Carroll Ave. Lynchburg VA 24501
     latitude: 37.380312
     longitude: -79.157982
     phone: 434-237-2034
@@ -2235,7 +2125,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 1448 Standiford Ave, Modesto, CA 95350
-    mailing_address: 1448 Standiford Ave. Modesto CA 95350
     latitude: 37.689062
     longitude: -121.016486
     phone: 209-845-7245
@@ -2251,7 +2140,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 4930 Green Valley Ln, Sheboygan, WI 53083
-    mailing_address: 4930 Green Valley Ln. Sheboygan WI 53083
     latitude: 43.800107
     longitude: -87.763331
     phone: 920-565-2160; 920-377-0242
@@ -2267,7 +2155,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 2851 E Bogard Rd, Wasilla, AK 99654
-    mailing_address: P.O. Box 873741 Wasilla AK 99687
     latitude: 61.594989
     longitude: -149.378673
     phone: 907-373-1536
@@ -2283,7 +2170,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 416 White Horse Ave, Trenton, NJ 08610
-    mailing_address: 416 White Horse Ave. Hamilton NJ 0 8610
     latitude: 40.196523
     longitude: -74.700916
     phone: 609-775-3206
@@ -2299,7 +2185,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 1419 Beaver St, Sewickley, PA 15143
-    mailing_address: 1419 Beaver St. Sewickley PA 15143
     latitude: 40.531256
     longitude: -80.167311
     phone: 412-741-3430
@@ -2315,7 +2200,6 @@ churches:
     denomination: OPC
     presbytery: Mid-Atlantic
     worship_address: 22646 Benswood Rd, California, MD 20619
-    mailing_address: 22646 Benswood Rd. California MD 20619
     latitude: 38.289829
     longitude: -76.563705
     phone: 301-475-2111
@@ -2331,7 +2215,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 174 Province St, Laconia, NH 03246
-    mailing_address: 174 Province St. Laconia NH 0 3246
     latitude: 43.518748
     longitude: -71.459254
     phone: 603-409-6023
@@ -2347,7 +2230,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 6671 County Rd 10, Lisbon, NY 13658
-    mailing_address: 6675 County Rd 10 Lisbon NY 13658
     latitude: 44.7108
     longitude: -75.330123
     phone: 315-393-0723
@@ -2363,7 +2245,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 1801 Joliet Pl, Oxnard, CA 93030
-    mailing_address: P.O. Box 1702 Oxnard CA 93932
     latitude: 34.218444
     longitude: -119.202826
     phone: 805-985-9684
@@ -2379,7 +2260,6 @@ churches:
     denomination: OPC
     presbytery: Mid-Atlantic
     worship_address: 2381 Cedar Ln, Vienna, VA 22180
-    mailing_address: 2381 Cedar Ln Vienna VA 22180
     latitude: 38.89485
     longitude: -77.236113
     phone: 703-560-6336
@@ -2395,7 +2275,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 1100 Boulevard, Westfield, NJ 07090
-    mailing_address: 1100 Boulevard Westfield NJ 0 7090
     latitude: 40.638455
     longitude: -74.330838
     phone: 908-232-4403
@@ -2411,7 +2290,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 700 Van Buren St, Walkerton, IN 46574
-    mailing_address: P.O. Box 105 Walkerton IN 46574
     latitude: 41.464987
     longitude: -86.483267
     phone: 574-586-7022
@@ -2427,7 +2305,6 @@ churches:
     denomination: OPC
     presbytery: Dakotas
     worship_address: 125 Market St, Lander, WY 82520
-    mailing_address: P.O. Box 1899 Lander WY 82520
     latitude: 42.838192
     longitude: -108.725498
     phone: 307-206-1002
@@ -2443,7 +2320,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 62162 Hamby Rd, Bend, OR 97701
-    mailing_address: 62162 Hamby Rd. Bend OR 97701
     latitude: 44.056687
     longitude: -121.242578
     phone: 541-382-1572
@@ -2459,7 +2335,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 4601 38th St, Des Moines, IA 50310
-    mailing_address: 4601 38th St. Des Moines IA 50310
     latitude: 41.639442
     longitude: -93.668141
     phone: 515-612-6765
@@ -2475,7 +2350,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 118 High St, Farmington, ME 04938
-    mailing_address: 10 Whipoorwill Ln. Phillips ME 0 4966
     latitude: 44.671864
     longitude: -70.149668
     phone: 207-314-2642
@@ -2506,7 +2380,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 930 52nd St SW, Wyoming, MI 49509
-    mailing_address: 930 52nd St. SW Wyoming MI 49509
     latitude: 42.868255
     longitude: -85.687557
     phone: 616-261-0327
@@ -2551,7 +2424,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: "380 Mulberry Dr # A, San Marcos, CA 92069"
-    mailing_address: 380 Mulberry Dr San Marcos CA 92069
     latitude: 33.147268
     longitude: -117.149619
     phone: 760-731-4949
@@ -2567,7 +2439,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: Crews Church, 4150 Reidsville Rd, Winston-Salem, NC 27101
-    mailing_address: 6600 Silas Creek Pkwy Winson-Salem NC 27106
     latitude: 36.120675
     longitude: -80.180602
     phone: 336-331-5126; 706-406-8485
@@ -2628,7 +2499,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 1495 N. Business 35 Ste 130, New Braunfels, TX 78130
-    mailing_address: 1495 N. Business 35, Ste. 130 New Braunfels TX 78130
     latitude: 29.710513
     longitude: -98.092397
     phone: 830-358-7020
@@ -2644,7 +2514,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 82 Franklin Springs St, Royston, GA 30662
-    mailing_address: 82 Franklin Springs St. Royston GA 30662
     latitude: 34.287276
     longitude: -83.111559
     phone: 706-567-0387
@@ -2675,7 +2544,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 44 Monroe St, Hillsdale, MI 49242
-    mailing_address: P.O. Box 236 Hillsdale MI 49242
     latitude: 41.925064
     longitude: -84.633528
     phone: 517-437-4462
@@ -2691,7 +2559,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: PBA Meeting Hall, 2901 SW 26th Terrace, Fort Lauderdale, FL 33312
-    mailing_address: 839 NW 45th St. Pompano Beach FL 33064
     latitude: 26.085045
     longitude: -80.17684
     phone: 786-584-6075
@@ -2707,7 +2574,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 18215 W IL-120, Grayslake, IL 60030
-    mailing_address: 18215 W. IL-120 Grayslake IL 60030
     latitude: 42.339784
     longitude: -87.987724
     phone: 847-752-8108; 224-875–1101
@@ -2723,7 +2589,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 4962 W Seneca Tpke, Syracuse, NY 13215
-    mailing_address: 4962 West Seneca Turnpike Syracuse NY 13215
     latitude: 43.00507
     longitude: -76.173501
     phone: 315-469-4673
@@ -2739,7 +2604,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 216 Liberty St, Pella, IA 50219
-    mailing_address: P.O. Box 217 Pella IA 50219
     latitude: 41.405415
     longitude: -92.909012
     phone: 641-780-8123
@@ -2770,7 +2634,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 38 Hopkinton Rd, Upton, MA 01568
-    mailing_address: P.O. Box 265 Upton MA 1568
     latitude: 42.186254
     longitude: -71.599173
     phone: 508-529-4468
@@ -2786,7 +2649,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 1022 Market St, Bellmawr, NJ 08031
-    mailing_address: 11 Park Dr. Bellmawr NJ 0 8031
     latitude: 39.874533
     longitude: -75.111732
     phone: 856-931-2436
@@ -2802,7 +2664,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 101 Medford - Mount Holly Rd, Medford, NJ 08055
-    mailing_address: 101 Medford Mt. Holly Rd. Medford NJ 0 8055
     latitude: 39.905361
     longitude: -74.826187
     phone: 609-678-4612
@@ -2818,7 +2679,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 1221 Elm Ave, Oaklyn, NJ 08107
-    mailing_address: 1300 Newton Ave. West Collingswood NJ 0 8107
     latitude: 39.905905
     longitude: -75.094402
     phone: 856-854-8323
@@ -2834,7 +2694,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 700 Dublin Rd, Peterborough, NH 03458
-    mailing_address: 33 Main St. Jaffrey NH 0 3452
     latitude: 42.875343
     longitude: -71.985498
     phone: 603-532-4381
@@ -2880,7 +2739,6 @@ churches:
     denomination: OPC
     presbytery: Mid-Atlantic
     worship_address: 37018 Glendale St, Purcellville, VA 20132
-    mailing_address: P.O. Box 1270 Purcellville VA 20132
     latitude: 39.129145
     longitude: -77.723434
     phone: 540-338-7170
@@ -2911,7 +2769,6 @@ churches:
     denomination: OPC
     presbytery: Philadelphia
     worship_address: 311 N Lansdowne Ave, Lansdowne, PA 19050
-    mailing_address: 311 N. Lansdowne Ave. Lansdowne PA 19050
     latitude: 39.948807
     longitude: -75.278878
     phone: (484) 466-5132
@@ -2927,7 +2784,6 @@ churches:
     denomination: OPC
     presbytery: Mid-Atlantic
     worship_address: 410 Granville Dr, Silver Spring, MD 20901
-    mailing_address: 410 Granville Dr. Silver Spring MD 20901
     latitude: 39.014053
     longitude: -77.018395
     phone: 301-587-6637
@@ -2943,7 +2799,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 4883 Southard Ln, Mechanicsville, VA 23116
-    mailing_address: 4883 Southard Lane Mechanicsville VA 23116
     latitude: 37.653148
     longitude: -77.255067
     phone: 804-779-7608
@@ -2959,7 +2814,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 188 Rockland St, Rockport, ME 04856
-    mailing_address: 188 Rockland St. Rockport ME 0 4856
     latitude: 44.15579
     longitude: -69.113835
     phone: 207-594-2264
@@ -3005,7 +2859,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 302 Sokokis Ave, Limington, ME 04049
-    mailing_address: P.O. Box 305 Limington ME 0 4049
     latitude: 43.731992
     longitude: -70.708567
     phone: 207-637-2061
@@ -3021,7 +2874,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 2518 Arthur St E, Coopersville, MI 49404
-    mailing_address: 2518 Arthur St. Coopersville MI 49404
     latitude: 43.059814
     longitude: -85.850057
     phone: 616-677-6170
@@ -3067,7 +2919,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: Meeting at Valley Christian High School, 17700 Dumont Ave, Cerritos, CA 90703
-    mailing_address: 18100 Dumont Ave. Cerritos CA 90703
     latitude: 33.871758
     longitude: -118.103111
     phone: 562-204-6018
@@ -3098,7 +2949,6 @@ churches:
     denomination: OPC
     presbytery: Philadelphia
     worship_address: 330 Schantz Rd, Allentown, PA 18104
-    mailing_address: P.O. Box 3522 Allentown PA 18106
     latitude: 40.574717
     longitude: -75.554554
     phone: 610-530-1925
@@ -3114,7 +2964,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 142 Pleasant St, Brunswick, ME 04011
-    mailing_address: 142 Pleasant St. Brunswick ME 0 4011
     latitude: 43.912682
     longitude: -69.984856
     phone: 858-472-7547
@@ -3130,7 +2979,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: Arc of Wichita County, 3115 Buchanan St., Wichita Falls TX
-    mailing_address: "1530 PB Ln. #L3456 Wichita Falls TX 76302"
     latitude: 33.880883
     longitude: -98.529733
     phone: 940-839-6860
@@ -3145,7 +2993,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 1910 St Paris Pike, Springfield, OH 45504
-    mailing_address: 1910 Saint Paris Pike Springfield OH 45504
     latitude: 39.95007
     longitude: -83.821928
     phone: 630-991-6086
@@ -3161,7 +3008,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 17711 Spruce Way, Lynnwood, WA 98037
-    mailing_address: 17711 Spruce Way Lynnwood WA 98037
     latitude: 47.838079
     longitude: -122.288075
     phone: 425-397-6165
@@ -3220,7 +3066,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 346 Broadway, Haverhill, MA 01832
-    mailing_address: P.O. Box 655 North Andover MA 1845
     latitude: 42.781709
     longitude: -71.111119
     phone: "Email: mvpc@mvpc-opc.org"
@@ -3236,7 +3081,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 1810 Brown Trail, Bedford, TX 76021
-    mailing_address: P.O. Box 311 Bedford TX 76095
     latitude: 32.849619
     longitude: -97.159505
     phone: 817-494-8433, 817-488-1133
@@ -3265,7 +3109,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 1040 Como Ave, St Paul, MN 55103
-    mailing_address: 1040 Como Ave. Saint Paul MN 55103
     latitude: 44.975327
     longitude: -93.144396
     phone: 651-771-0125
@@ -3296,7 +3139,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 4132 IL-1, Momence, IL 60954
-    mailing_address: 4148 Illinois 1 Memence IL 60954
     latitude: 41.180919
     longitude: -87.664439
     phone: 803-402-7307
@@ -3312,7 +3154,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 350 Franklin Blvd, Somerset, NJ 08873
-    mailing_address: 350 Franklin Blvd Somerset NJ 0 8873
     latitude: 40.495678
     longitude: -74.478415
     phone: 732-846-8777
@@ -3328,7 +3169,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 7125 W 4th St, Reno, NV 89523
-    mailing_address: P.O. Box 17890 Reno NV 89511
     latitude: 39.511532
     longitude: -119.873585
     phone: 775-686-3699
@@ -3371,7 +3211,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 986 KY-317, Fleming-Neon, KY 41840
-    mailing_address: P.O. Box 11 Neon KY 41840
     latitude: 37.191488
     longitude: -82.713192
     phone: 770-362-4780
@@ -3387,7 +3226,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 1995 Mills Rd, Joliet, IL 60433
-    mailing_address: 1995 Mills Rd. Joliet IL 60433
     latitude: 41.504662
     longitude: -88.032107
     phone: 815-630-2175
@@ -3418,7 +3256,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 186 Country Club Dr, South San Francisco, CA 94080
-    mailing_address: 186 Country Club Dr. South San Francisco CA 94080
     latitude: 37.645383
     longitude: -122.429197
     phone: 650-583-9020
@@ -3434,7 +3271,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 101 4th St, Idaho Falls, ID 83401
-    mailing_address: 101 4th St. Idaho Falls ID 83401
     latitude: 43.49448
     longitude: -112.033343
     phone: 208-523-0196
@@ -3465,7 +3301,6 @@ churches:
     denomination: OPC
     presbytery: Mid-Atlantic
     worship_address: "5305 Jefferson Pike #8, Frederick, MD 21703"
-    mailing_address: 5305-A Jefferson Pike Frederick MD 21703
     latitude: 39.381463
     longitude: -77.484134
     phone: 301-694-3595
@@ -3481,7 +3316,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 2401 Deckner Ave, Green Bay, WI 54302
-    mailing_address: 2401 Deckner Ave. Green Bay WI 54302
     latitude: 44.502781
     longitude: -87.962631
     phone: 213-676-7860
@@ -3512,7 +3346,6 @@ churches:
     denomination: OPC
     presbytery: Central Pennsylvania
     worship_address: 1500 Hidden Valley Dr, Montoursville, PA 17754
-    mailing_address: 1500 Hidden Balley Dr. Montoursville PA 17754
     latitude: 41.267977
     longitude: -76.964815
     phone: 570-326-0364
@@ -3542,7 +3375,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 14892 Peaceful Valley Rd, Sonora, CA 95370
-    mailing_address: 14892 Peaceful Valley Rd. Sonora CA 95370
     latitude: 37.978281
     longitude: -120.316934
     phone: 209-532-3879; 209-559-5289 (cell)
@@ -3558,7 +3390,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 37150 W 8 Mile Rd, Farmington Hills, MI 48335
-    mailing_address: 37150 W. Eight Mile Farmington Hills MI 48335
     latitude: 42.440185
     longitude: -83.410913
     phone: 248-478-5001
@@ -3574,7 +3405,6 @@ churches:
     denomination: OPC
     presbytery: Central Pennsylvania
     worship_address: 2570 Lycoming Creek Rd, Williamsport, PA 17701
-    mailing_address: 1512 Covin Rd. Williamsport PA 17701
     latitude: 41.273055
     longitude: -77.049885
     phone: 570-651-3449
@@ -3590,7 +3420,6 @@ churches:
     denomination: OPC
     presbytery: Connecticut and Southern New York
     worship_address: 906 Church St, Bohemia, NY 11716
-    mailing_address: 906 Church St. Bohemia NY 11716
     latitude: 40.769169
     longitude: -73.111798
     phone: 631-218-1583, 631-589-4275
@@ -3606,7 +3435,6 @@ churches:
     denomination: OPC
     presbytery: Connecticut and Southern New York
     worship_address: 971 Sobo Ave, Franklin Square, NY 11010
-    mailing_address: 971 Sobo Ave. Franklin Square NY 11010
     latitude: 40.706315
     longitude: -73.676282
     phone: 516-437-3210
@@ -3637,7 +3465,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 2113 E Villa St, Pasadena, CA 91107
-    mailing_address: 330 San Miguel Dr. Arcadia CA 91007
     latitude: 34.15471
     longitude: -118.106585
     phone: 630-967-8301
@@ -3653,7 +3480,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: The Academy Of Dance and Gymnastics, 5336-A George Washington Memorial Hwy, Yorktown, VA 23692
-    mailing_address: 5298 Barharbor Dr. Norfolk VA 23502
     latitude: 37.158692
     longitude: -76.461422
     phone: 805-296-2745
@@ -3684,7 +3510,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 375 Mt Hope Ave, Bangor, ME 04401
-    mailing_address: 375 Mount Hope Ave. Bangor ME 0 4401
     latitude: 44.817554
     longitude: -68.750481
     phone: 207-942-8054
@@ -3700,7 +3525,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 20 Seaborne Dr, Dover, NH 03820
-    mailing_address: 20 Seaborne Dr. Dover NH 0 3820
     latitude: 43.160113
     longitude: -70.858927
     phone: 603-644-0632
@@ -3716,7 +3540,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 58 W High St, Metamora, MI 48455
-    mailing_address: 58 W High St. Metamora MI 48455
     latitude: 42.941827
     longitude: -83.290907
     phone: 810-678-2171
@@ -3732,7 +3555,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 5420 Ebenezer Church Rd, Raleigh, NC 27612
-    mailing_address: 5420 Ebenezer Church Rd. Raleigh NC 27612
     latitude: 35.848964
     longitude: -78.723716
     phone: 919-782-0484
@@ -3748,7 +3570,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 2522 Military Hwy, Pineville, LA 71360
-    mailing_address: 2522 Military Hwy. Pineville LA 71360
     latitude: 31.349024
     longitude: -92.41534
     phone: 318-625-8216
@@ -3764,7 +3585,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 30 N High St, Bridgton, ME 04009
-    mailing_address: 30 N High St. Bridgton ME 0 4009
     latitude: 44.054845
     longitude: -70.716995
     phone: 207-647-9009
@@ -3780,7 +3600,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 2391 Iyannough Rd, West Barnstable, MA 02668
-    mailing_address: P.O. Box 836 West Barnstable MA 2668
     latitude: 41.693253
     longitude: -70.3445
     phone: 508-362-2011
@@ -3796,7 +3615,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 5680 Foxglove Pl, Prescott, AZ 86305
-    mailing_address: 137 North Marina St. Prescott AZ 86301
     latitude: 34.625115
     longitude: -112.442138
     phone: 928-778-2538
@@ -3857,7 +3675,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 501 Industrial Blvd, Bryan, TX 77803
-    mailing_address: 1683 Jim Mathis Rd. Bryan TX 77808
     latitude: 30.65365
     longitude: -96.404608
     phone: 979-777-4499
@@ -3873,7 +3690,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 1510 Madison St, Madison, WI 53711
-    mailing_address: 1510 Madison St. Madison WI 53711
     latitude: 43.067412
     longitude: -89.41202
     phone: 608-616-9273
@@ -3949,7 +3765,6 @@ churches:
     denomination: OPC
     presbytery: Mid-Atlantic
     worship_address: 974 Michie Tavern Ln, Charlottesville, VA 22902
-    mailing_address: P.O. Box 7026 Charlottesville VA 22906
     latitude: 38.009809
     longitude: -78.467845
     phone: 804-731-6008
@@ -3965,7 +3780,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 7095 Summit Rd SW, Pataskala, OH 43062
-    mailing_address: 7095 Summit Rd SW Pataskala OH 43062
     latitude: 39.987897
     longitude: -82.752078
     phone: 740-927-1331
@@ -3981,7 +3795,6 @@ churches:
     denomination: OPC
     presbytery: Dakotas
     worship_address: 2675 S Downing St, Denver, CO 80210
-    mailing_address: 15974 Burrowing Owl Ct. Morrison CO 80465
     latitude: 39.668364
     longitude: -104.974253
     phone: 720-400-8120
@@ -3997,7 +3810,6 @@ churches:
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
     worship_address: 230 Shadow Pl, Mantua Township, NJ 08051
-    mailing_address: 230 Shadow Place Mantua NJ 0 8051
     latitude: 39.789428
     longitude: -75.170198
     phone: 856-468-4600
@@ -4013,7 +3825,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: "7575 E Redfield Rd #101, Scottsdale, AZ 85260"
-    mailing_address: P.O. Box 72043, 2550 E. Rose Gdn. Lane Phoenix AZ 85050
     latitude: 33.613364
     longitude: -111.919101
     phone: 602-980-2913
@@ -4044,7 +3855,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 6607 W 42nd St, Tulsa, OK 74107
-    mailing_address: 6607 W 42nd St. Tulsa OK 74107
     latitude: 36.104127
     longitude: -96.066747
     phone: 918-704-0124
@@ -4060,7 +3870,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 17712 N Heatherwilde Blvd, Pflugerville, TX 78660
-    mailing_address: 17712 N Heatherwilde Blvd Pflugerville TX 78660
     latitude: 30.468172
     longitude: -97.630128
     phone: 512-989-3500
@@ -4076,7 +3885,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 204 N Church Ave, Chilhowie, VA 24319
-    mailing_address: P.O. Box 309 Chilhowie VA 24319
     latitude: 36.800884
     longitude: -81.680624
     phone: 276-243-8881
@@ -4092,7 +3900,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 3838 Woodland Hills Dr, Kingwood, TX 77339
-    mailing_address: P.O. Box 6826 Kingwood TX 77325
     latitude: 30.067496
     longitude: -95.210622
     phone: 832-900-9252
@@ -4108,7 +3915,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 7745 Hwy 72 W, Madison, AL 35758
-    mailing_address: 7745 Hwy. 72 West Madison AL 35758
     latitude: 34.75384
     longitude: -86.738906
     phone: 256-722-0227
@@ -4124,7 +3930,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 50 Filer St, Manistee, MI 49660
-    mailing_address: 1275 Cornell St. Manistee MI 49660
     latitude: 44.247904
     longitude: -86.319849
     phone: 231-299-1223
@@ -4140,7 +3945,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 31950 Pauba Rd, Temecula, CA 92592
-    mailing_address: P.O. Box 891165 Temecula CA 92589
     latitude: 33.50172
     longitude: -117.110033
     phone: 951-551-9177
@@ -4156,7 +3960,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 99 Maple St, West Lebanon, NH 03784
-    mailing_address: P.O. Box 5236 West Lebanon NH 0 3784
     latitude: 43.653028
     longitude: -72.307585
     phone: 603-667-1053
@@ -4200,7 +4003,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 3291 Rupert Rd, Anderson, CA 96007
-    mailing_address: P.O. Box 491855 Redding CA 96049
     latitude: 40.463433
     longitude: -122.283222
     phone: 530-275-6188
@@ -4231,7 +4033,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 8605 Fulton St E, Ada, MI 49301
-    mailing_address: P.O. Box 865 Ada MI 49301
     latitude: 42.944257
     longitude: -85.455236
     phone: 616-682-0800
@@ -4247,7 +4048,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 308 1 Ave SE, Airdrie, AB T4B 1H6, Canada
-    mailing_address: P.O. Box 10207 Airdrie AB T4B 0H5
     latitude: 51.290743
     longitude: -114.008527
     phone: 780-237-6110
@@ -4263,7 +4063,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 22 S Fairfield Rd, Beavercreek, OH 45440
-    mailing_address: 22 S. Fairfield Rd. Beavercreek OH 45440
     latitude: 39.692795
     longitude: -84.065877
     phone: 937-427-1562
@@ -4279,7 +4078,6 @@ churches:
     denomination: OPC
     presbytery: Central Pennsylvania
     worship_address: 101 Petersburg Rd, Carlisle, PA 17013
-    mailing_address: 101 Petersburg Rd. Carlisle PA 17013
     latitude: 40.19509
     longitude: -77.168479
     phone: 717-218-1009; 215-908-0829
@@ -4295,7 +4093,6 @@ churches:
     denomination: OPC
     presbytery: Central Pennsylvania
     worship_address: 1820 Montour Blvd, Danville, PA 17821
-    mailing_address: 1820 Montour Blvd. Danville PA 17821
     latitude: 40.961496
     longitude: -76.56922
     phone: "7174918314"
@@ -4311,7 +4108,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 751 E Foster Rd, Santa Maria, CA 93455
-    mailing_address: P.O. Box 2473 Santa Maria CA 93457
     latitude: 34.883331
     longitude: -120.426678
     phone: 805-348-3101
@@ -4327,7 +4123,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 3000 Tilley Morris Rd, Weddington, NC 28104
-    mailing_address: 3000 Tilley Morris Rd. Weddington NC 28104
     latitude: 35.057786
     longitude: -80.734218
     phone: 704-841-9411
@@ -4343,7 +4138,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 328 E 7th St, Port Angeles, WA 98362
-    mailing_address: P.O. Box 2759 Port Angeles WA 98362
     latitude: 48.111515
     longitude: -123.43351
     phone: 318-315-5889
@@ -4359,7 +4153,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 4820 NW 34th St, Gainesville, FL 32605
-    mailing_address: 4820 NW 34th St. Gainesville FL 32605
     latitude: 29.699309
     longitude: -82.371843
     phone: 352-327-8127
@@ -4390,7 +4183,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 914 Cirby Way, Roseville, CA 95661
-    mailing_address: P.O. Box 1182 Roseville CA 95678
     latitude: 38.72781
     longitude: -121.275504
     phone: 916-784-1801
@@ -4436,7 +4228,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 1231 Reformation Dr, Oviedo, FL 32765
-    mailing_address: 343 Lake Park Trail Oviedo Fl 32765
     latitude: 28.657556
     longitude: -81.187995
     phone: 407-227-9490
@@ -4452,7 +4243,6 @@ churches:
     denomination: OPC
     presbytery: Connecticut and Southern New York
     worship_address: 174-10 67th Ave, Fresh Meadows, NY 11365
-    mailing_address: P.O. Box 656806 Fresh Meadows NY 11365
     latitude: 40.734188
     longitude: -73.795249
     phone: "Email: andrew@queensreformation.org"
@@ -4468,7 +4258,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 1241 Hillside Ave, Norfolk, VA 23503
-    mailing_address: 5298 Barbarbor Dr. Norfolk VA 23502
     latitude: 36.943198
     longitude: -76.236832
     phone: 763-614-9785
@@ -4484,7 +4273,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 2306 26th Ave NW, Olympia, WA 98502
-    mailing_address: 2306 26th Ave NW Olympia WA 98502
     latitude: 47.069659
     longitude: -122.93086
     phone: 360-545-3038
@@ -4500,7 +4288,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 2701 Rice Rd, Matthews, NC 28105
-    mailing_address: 2701 Rice Rd. Matthews NC 28105
     latitude: 35.13995
     longitude: -80.703119
     phone: 704-847-2544
@@ -4516,7 +4303,6 @@ churches:
     denomination: OPC
     presbytery: Wisconsin and Minnesota
     worship_address: 1205 Congress Ave, Oshkosh, WI 54901
-    mailing_address: 1205 Congress Ave. Oshkosh WI 54901
     latitude: 44.035141
     longitude: -88.551805
     phone: 920-312-7472
@@ -4532,7 +4318,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 1851 Brookhaven Ave, Placentia, CA 92870
-    mailing_address: 617 N. Lincoln Fullerton CA 92831
     latitude: 33.895702
     longitude: -117.859902
     phone: 608-239-3485
@@ -4548,7 +4333,6 @@ churches:
     denomination: OPC
     presbytery: Central Pennsylvania
     worship_address: 1795 W College Ave, State College, PA 16801
-    mailing_address: P.O. Box 584 State College PA 16804
     latitude: 40.7771
     longitude: -77.884571
     phone: 814-206-0186
@@ -4579,7 +4363,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 1771 Rio Rancho Blvd SE, Rio Rancho, NM 87124
-    mailing_address: P.O. Box 44247 Rio Rancho NM 87174
     latitude: 35.226559
     longitude: -106.66077
     phone: 843-812-6701
@@ -4610,7 +4393,6 @@ churches:
     denomination: OPC
     presbytery: Michigan and Ontario
     worship_address: 5815 14 Mile Rd NE, Rockford, MI 49341
-    mailing_address: 5815 14 Mile Rd. NE Rockford MI 49341
     latitude: 43.177196
     longitude: -85.524533
     phone: 616-696-3656
@@ -4641,7 +4423,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 8750 Tesoro Dr, San Antonio, TX 78217
-    mailing_address: P.O. Box 17305 San Antonio TX 78217
     latitude: 29.519411
     longitude: -98.455652
     phone: 210-201-3579
@@ -4657,7 +4438,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 1201 Montvale Station Rd, Maryville, TN 37803
-    mailing_address: 1201 Montvale Station Rd. Maryville TN 37803
     latitude: 35.737893
     longitude: -83.975292
     phone: 865-681-3622
@@ -4673,7 +4453,6 @@ churches:
     denomination: OPC
     presbytery: New York and New England
     worship_address: 368 Gorham Rd, Scarborough, ME 04074
-    mailing_address: 368 Gorham Rd. Scarborough ME 0 4074
     latitude: 43.628916
     longitude: -70.379972
     phone: 207-222-0519
@@ -4689,7 +4468,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: "2510 W 67th Pl # 101-25, Hialeah, FL 33016"
-    mailing_address: 6270 W 6 Ave. Hialeah FL 33012
     latitude: 25.883161
     longitude: -80.335565
     phone: 305-439-9694
@@ -4705,7 +4483,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 524 E Whitaker Mill Rd, Raleigh, NC 27608
-    mailing_address: 524 W Whitaker Mill Rd. Taleigh NC 27608
     latitude: 35.805746
     longitude: -78.63273
     phone: 919-578-1331
@@ -4721,7 +4498,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 7103 Oak Meadow Dr, Austin, TX 78736
-    mailing_address: 2216 Desco Dr. Austin TX 79748
     latitude: 30.23347
     longitude: -97.877815
     phone: 512-758-9867
@@ -4737,7 +4513,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 7201 Hughson Ave, Hughson, CA 95326
-    mailing_address: P.O. Box 1301 Hughson CA 95326
     latitude: 37.596992
     longitude: -120.862864
     phone: 209-883-9300
@@ -4768,7 +4543,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 1811 NE 16th Ave, Oak Harbor, WA 98277
-    mailing_address: P.O. Box 1886 Oak Harbor WA 98277
     latitude: 48.310922
     longitude: -122.634368
     phone: 360-679-8893
@@ -4784,7 +4558,6 @@ churches:
     denomination: OPC
     presbytery: Southeast
     worship_address: 613 3rd Ave NE, Hickory, NC 28601
-    mailing_address: P.O. Box 2985 Hickory NC 28601
     latitude: 35.734833
     longitude: -81.330294
     phone: 828-381-8008
@@ -4815,7 +4588,6 @@ churches:
     denomination: OPC
     presbytery: Mid-Atlantic
     worship_address: 17 Berry Farm Rd, Staunton, VA 24401
-    mailing_address: 2408 Hickory St. Staunton VA 24401
     latitude: 38.190467
     longitude: -79.054698
     phone: 540-885-0004
@@ -4831,7 +4603,6 @@ churches:
     denomination: OPC
     presbytery: Mid-Atlantic
     worship_address: Cascades Overlook Event Center, 21453 Epicerie Plaza, Sterling VA
-    mailing_address: 20 Bentley Dr. Sterling VA 20165
     latitude: 39.023717
     longitude: -77.393455
     phone: 571-485-2750
@@ -4846,7 +4617,6 @@ churches:
     denomination: OPC
     presbytery: Connecticut and Southern New York
     worship_address: 16 Oaklawn Dr, Commack, NY 11725
-    mailing_address: 16 Oaklawn Dr. Commack NY 11725
     latitude: 40.834248
     longitude: -73.262255
     phone: 631-364-7241
@@ -4862,7 +4632,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 2660 W Woodland Dr Ste 140, Anaheim, CA 92801
-    mailing_address: 2660 W. Woodland Dr. Suite 140 Anaheim CA 92801
     latitude: 33.84809
     longitude: -117.977548
     phone: 714-308-6477
@@ -4878,7 +4647,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 1375 E Janss Rd, Thousand Oaks, CA 91362
-    mailing_address: 180 Whitworth St. Thousand Oaks CA 91360
     latitude: 34.200554
     longitude: -118.854704
     phone: 830-237-2103
@@ -4907,7 +4675,6 @@ churches:
     denomination: OPC
     presbytery: Philadelphia
     worship_address: 151 W County Line Rd, Hatboro, PA 19040
-    mailing_address: 151 W. Count Line Rd. Hatboro PA 19040
     latitude: 40.193252
     longitude: -75.108991
     phone: 215-675-1811
@@ -4938,7 +4705,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 23211 Meridian Ave S, Bothell, WA 98021
-    mailing_address: 23211 S. Meridian Ave. Bothell WA 98021
     latitude: 47.786964
     longitude: -122.232584
     phone: "Email: mize.1@opc.org"
@@ -4969,7 +4735,6 @@ churches:
     denomination: OPC
     presbytery: Philadelphia
     worship_address: 531 Milford St, Easton, PA 18045
-    mailing_address: 531 Milford St. Easton PA 18045
     latitude: 40.677261
     longitude: -75.258692
     phone: 610-253-2272
@@ -4985,7 +4750,6 @@ churches:
     denomination: OPC
     presbytery: Mid-Atlantic
     worship_address: 9630 Annapolis Rd, Lanham, MD 20706
-    mailing_address: 9630 Annapolis Rd. Lanham MD 20706
     latitude: 38.963836
     longitude: -76.833921
     phone: "Email: trinityopcpastor@gmail.com"
@@ -5016,7 +4780,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 100 Windsor Ave, Medford, OR 97504
-    mailing_address: 100 Windsor Ave. Medford OR 97504
     latitude: 42.325894
     longitude: -122.842721
     phone: 541-772-3655
@@ -5032,7 +4795,6 @@ churches:
     denomination: OPC
     presbytery: Northern California and Nevada
     worship_address: 1445 Technology Ln Ste A1, Petaluma, CA 94954
-    mailing_address: 1445 Technology Lane Unit A1 Petaluma CA 94954
     latitude: 38.230776
     longitude: -122.602526
     phone: 415-897-3410
@@ -5048,7 +4810,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 4600 Sanger Ave, Waco, TX 76710
-    mailing_address: 208 Hewitt Dr. Suite 103-169 Waco TX 76712
     latitude: 31.533078
     longitude: -97.176108
     phone: 254-374-0774
@@ -5064,7 +4825,6 @@ churches:
     denomination: OPC
     presbytery: Southwest
     worship_address: 4554 FM 2813, Flint, TX 75762
-    mailing_address: P.O. Box 131573 Tyler TX 75713
     latitude: 32.239962
     longitude: -95.320915
     phone: 903-839-3535
@@ -5081,7 +4841,6 @@ churches:
     presbytery: Southeast
     worship_address: Morning at Bennett Funeral Home, West Chapel, 11020 West Broad Street, Glen Allen, VA 23060 - Evening
       at Velocity Christian Church, 3300 Church Road, Richmond, VA 23233
-    mailing_address: 4883 Southard Ln. Mechanicsville VA 23116
     latitude: 37.648155
     longitude: -77.588436
     phone: 804-337-6468
@@ -5141,7 +4900,6 @@ churches:
     denomination: OPC
     presbytery: Connecticut and Southern New York
     worship_address: 565 Shepard Ave, Hamden, CT 06514
-    mailing_address: 565 Shepard Ave. Hamden CT 6514
     latitude: 41.390117
     longitude: -72.921707
     phone: 860-463-8458; 203-288-8161
@@ -5157,7 +4915,6 @@ churches:
     denomination: OPC
     presbytery: Central Pennsylvania
     worship_address: 1401 Frankstown Rd, Hollidaysburg, PA 16648
-    mailing_address: P.O. Box 104 Hollidaysburg PA 16648
     latitude: 40.461845
     longitude: -78.371975
     phone: 814-944-8642
@@ -5173,7 +4930,6 @@ churches:
     denomination: OPC
     presbytery: Southern California
     worship_address: 10101 Cunningham Ave, Westminster, CA 92683
-    mailing_address: 10101 Cunningham Ave Westminster CA 92683
     latitude: 33.739467
     longitude: -117.953422
     phone: 714-742-6396; 714-531-9950
@@ -5189,7 +4945,6 @@ churches:
     denomination: OPC
     presbytery: Northwest
     worship_address: 865 Harman Ln, Corvallis, OR 97330
-    mailing_address: P.O. Box 2188 Corvallis OR 97339
     latitude: 44.621787
     longitude: -123.260096
     phone: 541-753-4504
@@ -5205,7 +4960,6 @@ churches:
     denomination: OPC
     presbytery: Midwest
     worship_address: 6455 Joliet Rd, Countryside, IL 60525
-    mailing_address: P.O. Box 667 La Grange IL 60525
     latitude: 41.772664
     longitude: -87.88359
     phone: 708-784-9601
@@ -5221,7 +4975,6 @@ churches:
     denomination: OPC
     presbytery: Ohio
     worship_address: 550 Virginia Cir, Wilmington, OH 45177
-    mailing_address: 550 Virginia Cir. Wilmington OH 45177
     latitude: 39.453683
     longitude: -83.823975
     phone: 937-716-6095
@@ -5251,7 +5004,6 @@ churches:
     denomination: OPC
     presbytery: South
     worship_address: 261 S Collierville Arlington Rd, Collierville, TN 38017
-    mailing_address: 3910 Johnson Dr. Rossville TN 38066
     latitude: 35.046911
     longitude: -89.656256
     phone: 901-501-6433

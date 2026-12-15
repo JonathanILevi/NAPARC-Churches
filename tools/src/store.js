@@ -106,8 +106,7 @@ export function makeChurchId(denom, name, cityStateHint = '', usedIds = null) {
   return candidate;
 }
 
-export const bestAddress = (c) => cleanText(c.worship_address) || cleanText(c.mailing_address);
-export const usingMailingFallback = (c) => !cleanText(c.worship_address) && Boolean(cleanText(c.mailing_address));
+export const bestAddress = (c) => cleanText(c.worship_address);
 
 const denomFilename = (acronym) => `${acronym.trim().toLowerCase()}.yaml`;
 
@@ -115,7 +114,6 @@ function compactChurch(c) {
   const out = { id: c.id, name: c.name, denomination: c.denomination };
   if (c.presbytery) out.presbytery = c.presbytery;
   if (c.worship_address) out.worship_address = c.worship_address;
-  if (c.mailing_address) out.mailing_address = c.mailing_address;
   if (c.latitude != null && c.longitude != null) {
     out.latitude = Number(Number(c.latitude).toFixed(6));
     out.longitude = Number(Number(c.longitude).toFixed(6));

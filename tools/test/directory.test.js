@@ -96,12 +96,11 @@ test('exportAll respects Google My Maps limits, excludes unmappable churches, an
         id: `pca-${i}`,
         name: `${String.fromCharCode(65 + (i % 26))} Church ${i}`,
         denomination: 'PCA',
-        worship_address: i % 5 === 0 ? '' : `${i} Worship Ave, Boston, MA 0 2109`,
-        mailing_address: i % 5 === 0 ? `${i} Mail St, TX` : '',
+        worship_address: `${i} Worship Ave, Boston, MA 0 2109`,
         status: 'active',
       })),
       { id: 'pca-pobox', name: 'PO Box PCA', denomination: 'PCA', worship_address: 'P.O. Box 9101 Russellville AR 72811', status: 'active' },
-      { id: 'pca-empty', name: 'Empty PCA', denomination: 'PCA', worship_address: '', mailing_address: '', status: 'active' },
+      { id: 'pca-empty', name: 'Empty PCA', denomination: 'PCA', worship_address: '', status: 'active' },
     ];
     const opc = Array.from({ length: 200 }, (_, i) => ({
       id: `opc-${i}`,
@@ -173,8 +172,11 @@ test('exportAll respects Google My Maps limits, excludes unmappable churches, an
 
     assert.equal(res.skipped.length, 2);
     assert.equal(fs.existsSync(res.skippedCsv), true);
+    const fullCsv = fs.readFileSync(res.fullCsv, 'utf8');
+    assert.equal(fullCsv.split('\n')[0].includes('mailing_address'), false);
     const geo = JSON.parse(fs.readFileSync(res.geojson, 'utf8'));
     assert.equal(geo.features.length, 2304);
+    assert.equal('mailing_address' in geo.features[0].properties, false);
   }));
 
 test('custom per-denomination scrapers and mocked fetch website checker', async () =>

@@ -40,7 +40,6 @@ export function parseCanrcDetailHtml(html, base = {}) {
   const $ = cheerio.load(html);
   const text = $('main, .content, body').first().text().replace(/\s+/g, ' ');
   const worshipMatch = text.match(/Worship Address:\s*(.+?)\s*(?:Mailing Address:|Clerk:|Bulletin Editor:|Email:|Ministers|$)/i);
-  const mailingMatch = text.match(/Mailing Address:\s*(.+?)\s*(?:Clerk:|Bulletin Editor:|Email:|Ministers|$)/i);
   const emailMatch = text.match(/Email:\s*([^\s]+@[^\s]+)/i);
   const collectLinks = (selector) =>
     $(selector)
@@ -59,7 +58,6 @@ export function parseCanrcDetailHtml(html, base = {}) {
   return {
     ...base,
     worship_address: worshipMatch ? cleanText(worshipMatch[1]) : '',
-    mailing_address: mailingMatch ? cleanText(mailingMatch[1]) : '',
     email: emailMatch ? emailMatch[1] : '',
     website,
   };

@@ -15,7 +15,7 @@ Each congregation entry in `churches/<denom>.yaml` may include:
 
 - `id` — Stable unique identifier (e.g., `opc-calvary-orthodox-presbyterian-church-middletown-pa`)
 - `name`, `denomination`, `presbytery`
-- `worship_address`, `mailing_address`
+- `worship_address`
 - `latitude`, `longitude`
 - `phone`, `email`, `website`, `google_place_id`, `google_maps_url`
 - `status` (`active`, `closed`, or `unverified`)

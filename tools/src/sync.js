@@ -27,7 +27,7 @@ import {
 
 export { SCRAPERS, resolveDenomAcronym, scrapeDirectory };
 
-const DIFF_FIELDS = ['name', 'presbytery', 'worship_address', 'mailing_address', 'phone', 'email', 'website', 'latitude', 'longitude'];
+const DIFF_FIELDS = ['name', 'presbytery', 'worship_address', 'phone', 'email', 'website', 'latitude', 'longitude'];
 const matchKey = (c) => `${slugify(c.name)}|${slugify(extractCityStateHint('', bestAddress(c)))}`;
 
 export function computeStagedChanges(denom, existing, fetched, { source = 'directory_sync', includeRemovals = true } = {}) {
@@ -67,8 +67,7 @@ export function computeStagedChanges(denom, existing, fetched, { source = 'direc
     }
     const worshipDiff = diffs.find((d) => d.field === 'worship_address');
     const addrChanged = Boolean(
-      (worshipDiff && !compareAddresses(worshipDiff.old || '', worshipDiff.new || '').samePhysicalAddress) ||
-      diffs.some((d) => d.field === 'mailing_address' && !match.worship_address && !incoming.worship_address)
+      worshipDiff && !compareAddresses(worshipDiff.old || '', worshipDiff.new || '').samePhysicalAddress
     );
     const incomingHasCoords = incoming.latitude != null && incoming.longitude != null;
     if (addrChanged && !incomingHasCoords) {

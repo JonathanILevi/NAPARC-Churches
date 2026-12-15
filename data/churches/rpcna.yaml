@@ -7,7 +7,6 @@ churches:
     denomination: RPCNA
     presbytery: Pacific Coast
     worship_address: 1053 E 6th St, Ontario, CA 91764
-    mailing_address: 331 N. Berry St. Brea CA 92821
     latitude: 34.086134
     longitude: -117.632816
     phone: 714-404-9908
@@ -23,7 +22,6 @@ churches:
     denomination: RPCNA
     presbytery: Pacific Coast
     worship_address: 1842 Reynolds Ave, Irvine, CA 92614
-    mailing_address: 14 Breantwood Irvine CA 92620
     latitude: 33.691964
     longitude: -117.848838
     phone: 949-751-7816
@@ -39,7 +37,6 @@ churches:
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
     worship_address: 574 Western Ave NW, Atlanta, GA 30314
-    mailing_address: 574 Western Ave NW Atlanta GA 30314
     latitude: 33.764765
     longitude: -84.406156
     phone: 770-241-3946
@@ -69,7 +66,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: Hoover, AL
-    mailing_address: 659 Summertree Rd. Starksville MS 39759
     latitude: 33.350293
     longitude: -86.851123
     phone: 662-418-0591
@@ -83,7 +79,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 5550 Shoup Rd, Colorado Springs, CO 80908
-    mailing_address: 5550 Shoup Rd. Colorado Springs CO 80908
     latitude: 39.013773
     longitude: -104.72355
     phone: 719-487-9299
@@ -99,7 +94,6 @@ churches:
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
     worship_address: 302 E 1st St, Bloomington, IN 47401
-    mailing_address: 302 E. First St. Bloomington IN 47401
     latitude: 39.159087
     longitude: -86.531032
     phone: 812-339-1922
@@ -115,7 +109,6 @@ churches:
     denomination: RPCNA
     presbytery: Atlantic
     worship_address: 25 Lawrence Rd, Broomall, PA 19008
-    mailing_address: 25 Lawrence Rd. Broomall PA 19008
     latitude: 39.975218
     longitude: -75.337995
     phone: 610-353-1371
@@ -131,7 +124,6 @@ churches:
     denomination: RPCNA
     presbytery: St. Lawrence
     worship_address: 8470 New Floyd Rd, Rome, NY 13440
-    mailing_address: 3 Proctor Blvd Utica NY 13501
     latitude: 43.219547
     longitude: -75.327332
     phone: 315-734-0568
@@ -147,7 +139,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 2312 Harvard Rd, Lawrence, KS 66049
-    mailing_address: 2312 W. Harvard Rd. Lawrence KS 66049
     latitude: 38.965004
     longitude: -95.262857
     phone: 785-766-7796
@@ -163,7 +154,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 13604 Norby Rd, Grandview, MO 64030
-    mailing_address: 12708 US-71 Grandview MO 64030
     latitude: 38.878307
     longitude: -94.539226
     phone: (913) 206-3681
@@ -179,7 +169,6 @@ churches:
     denomination: RPCNA
     presbytery: Atlantic
     worship_address: 10 Turner Ave, Riverside, RI 02915
-    mailing_address: 10 Turner Ave. Riverside RI 0 2915
     latitude: 41.771069
     longitude: -71.360654
     phone: 401-709-4678
@@ -220,7 +209,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 223 E Washington St, Clarinda, IA 51632
-    mailing_address: P.O. Box 66 Clarinda IA 51632
     latitude: 40.739022
     longitude: -95.035375
     phone: 712-303-9660
@@ -236,7 +224,6 @@ churches:
     denomination: RPCNA
     presbytery: Atlantic
     worship_address: 469 Coldenham Rd, Walden, NY 12586
-    mailing_address: 469 Coldenham Rd. Walden NY 12586
     latitude: 41.528733
     longitude: -74.153698
     phone: 845-564-3924
@@ -252,7 +239,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 3217 College Ave, Beaver Falls, PA 15010
-    mailing_address: 3217 College Ave Beaver Falls PA 15010
     latitude: 40.773348
     longitude: -80.322921
     phone: 724-384-1028
@@ -268,7 +254,6 @@ churches:
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
     worship_address: 550 N National Rd, Columbus, IN 47201
-    mailing_address: 550 N. National Rd. Columbus IN 47201
     latitude: 39.202716
     longitude: -85.864934
     phone: 812-378-3003
@@ -284,7 +269,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 1300 E Swissvale Ave, Pittsburgh, PA 15221
-    mailing_address: 1300 Swissvale Ave. Wilkinsburg PA 15221
     latitude: 40.44399
     longitude: -79.875729
     phone: 412-371-6118
@@ -300,7 +284,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 8465 Bainbridge Rd, Chagrin Falls, OH 44023
-    mailing_address: 8465 Bainbridge Rd. Chagrin Falls OH 44023
     latitude: 41.385824
     longitude: -81.339877
     phone: 330-554-4260
@@ -316,7 +299,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: Denison, KS
-    mailing_address: P.O. Box 76 Denison KS 66419
     latitude: 39.391664
     longitude: -95.628036
     phone: 785-935-2372
@@ -330,7 +312,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 504 2nd Ave E, Beaver Falls, PA 15010
-    mailing_address: 504 Second Ave. East Beaver Falls PA 15010
     latitude: 40.768728
     longitude: -80.31504
     phone: 724-847-2080
@@ -346,7 +327,6 @@ churches:
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
     worship_address: 2323 17th St, Elkhart, IN 46517
-    mailing_address: 2323 17th St. Elkhart IN 46517
     latitude: 41.664865
     longitude: -85.994822
     phone: 574-293-1772
@@ -362,7 +342,6 @@ churches:
     denomination: RPCNA
     presbytery: Atlantic
     worship_address: 901 Cypress Ave, Elkins Park, PA 19027
-    mailing_address: 901 Cypress Ave. Elkins Park PA 19027
     latitude: 40.081967
     longitude: -75.116415
     phone: 215-460-2391
@@ -378,7 +357,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 209 Darlington Rd, Beaver Falls, PA 15010
-    mailing_address: 209 Darlington Rd. Beaver Falls PA 15010
     latitude: 40.742871
     longitude: -80.333733
     phone: 724-846-6877
@@ -394,7 +372,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 305 E Main St, Durham, NC 27701
-    mailing_address: 1316 Watts St. Durham NC 27701
     latitude: 35.993742
     longitude: -78.898092
     phone: 919-908-8327
@@ -410,7 +387,6 @@ churches:
     denomination: RPCNA
     presbytery: Atlantic
     worship_address: 53 Antrim St, Cambridge, MA 02139
-    mailing_address: 53 Antrim St. Cambridge MA 0 2139
     latitude: 42.371663
     longitude: -71.103111
     phone: 617-864-3185
@@ -437,7 +413,6 @@ churches:
     denomination: RPCNA
     presbytery: Pacific Coast
     worship_address: 6758 E Butler Ave, Fresno, CA 93727
-    mailing_address: 380 N. Maple Fresno CA 93702
     latitude: 36.730069
     longitude: -119.66755
     phone: 559-392-2139
@@ -494,7 +469,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 370 Airport Rd, State College, PA 16801
-    mailing_address: 370 Airport Rd State College PA 16801
     latitude: 40.777244
     longitude: -77.879782
     phone: 814-237-2637
@@ -525,7 +499,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 3916 Bakerstown Rd, Gibsonia, PA 15044
-    mailing_address: 3916 Bakerstown Rd. Gibsonia PA 15044
     latitude: 40.658429
     longitude: -79.962118
     phone: 724-473-3449
@@ -541,7 +514,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 1712 Smithland Rd, Harrisonburg, VA 22802
-    mailing_address: P.O. Box 2713 Harrisonburg VA 22801
     latitude: 38.451848
     longitude: -78.833996
     phone: 434-509-8698
@@ -557,7 +529,6 @@ churches:
     denomination: RPCNA
     presbytery: Pacific Coast
     worship_address: 9725 S Virginia St, Reno, NV 89511
-    mailing_address: 9725 S Virginia St. Reno NV 89511
     latitude: 39.44199
     longitude: -119.772574
     phone: (775) 636-2703
@@ -587,7 +558,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 1328 Goodin Dr, Clay Center, KS 67432
-    mailing_address: 1328 Goodin Drive Clay Center KS 67423
     latitude: 39.383434
     longitude: -97.111406
     phone: 785-630-8403
@@ -616,7 +586,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 3400 5th Ave, Beaver Falls, PA 15010
-    mailing_address: 3400 Fifth Ave. Beaver Falls PA 15010
     latitude: 40.775231
     longitude: -80.325146
     phone: 724-843-4840
@@ -646,7 +615,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 365 W Grand Ave, Laramie, WY 82070
-    mailing_address: 365 W Grand Ave. Laramie WY 82072
     latitude: 41.311976
     longitude: -105.600451
     phone: 307-460-4321
@@ -662,7 +630,6 @@ churches:
     denomination: RPCNA
     presbytery: Pacific Coast
     worship_address: 6360 S Pecos Rd Ste 6-7, Las Vegas, NV 89120
-    mailing_address: 8601 Del Webb Blvd Las Vegas NV 89134
     latitude: 36.072807
     longitude: -115.099697
     phone: (702) 907-5433
@@ -678,7 +645,6 @@ churches:
     denomination: RPCNA
     presbytery: St. Lawrence
     worship_address: 291 Cemetery Rd, Ogdensburg, NY 13669
-    mailing_address: P.O. Box 88 Lisbon NY 13658
     latitude: 44.683384
     longitude: -75.356066
     phone: 315-393-9041
@@ -706,7 +672,6 @@ churches:
     denomination: RPCNA
     presbytery: Pacific Coast
     worship_address: 3557 Fletcher Dr, Los Angeles, CA 90065
-    mailing_address: 3557 Flether Drive Los Angeles CA 90065
     latitude: 34.119108
     longitude: -118.236845
     phone: 323-255-8757
@@ -722,7 +687,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 204 Manchester Hill Rd, Lower Burrell, PA 15068
-    mailing_address: 204 Manchester Hill Rd. New Kensington PA 15068
     latitude: 40.553545
     longitude: -79.668179
     phone: 724-339-1551
@@ -738,7 +702,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 301 N 4th St, Manhattan, KS 66502
-    mailing_address: 3309 Anderson Ave. Manhattan KS 66503
     latitude: 39.181777
     longitude: -96.562121
     phone: 785-789-4310
@@ -754,7 +717,6 @@ churches:
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
     worship_address: 1100 W Jeffras Ave, Marion, IN 46952
-    mailing_address: 1100 W Jeffras Ave Marion IN 46952
     latitude: 40.565603
     longitude: -85.6717
     phone: 765-419-2700
@@ -770,7 +732,6 @@ churches:
     denomination: RPCNA
     presbytery: St. Lawrence
     worship_address: 8181 Stearns Rd, Clay, NY 13041
-    mailing_address: 8181 Stearns Rd. Clay NY 13041
     latitude: 43.166256
     longitude: -76.152038
     phone: (315) 706-5900
@@ -811,7 +772,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 1201 N Robinson Ave, Oklahoma City, OK 73103
-    mailing_address: 1201 N Robinson Ave. Oklahoma City OK 73103
     latitude: 35.480282
     longitude: -97.516687
     phone: (412) 721-1970
@@ -827,7 +787,6 @@ churches:
     denomination: RPCNA
     presbytery: Atlantic
     worship_address: 381 Main St, Oneonta, NY 13820
-    mailing_address: 2 Walling Ave. Oneonta NY 13820
     latitude: 42.458296
     longitude: -75.054686
     phone: 607-437-5068
@@ -843,7 +802,6 @@ churches:
     denomination: RPCNA
     presbytery: St. Lawrence
     worship_address: 154 City Line Rd, Oswego, NY 13126
-    mailing_address: 154 City Line Rd. Oswego NY 13126
     latitude: 43.459518
     longitude: -76.471932
     phone: 315-343-7112
@@ -859,7 +817,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 219 Ewing Rd, Carnegie, PA 15106
-    mailing_address: 219 Ewing Road Carnegie PA 15106
     latitude: 40.407251
     longitude: -80.114872
     phone: 412-401-2424
@@ -875,7 +832,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 719 Gove St, Quinter, KS 67752
-    mailing_address: 719 Gove St. Quinter KS 67752
     latitude: 39.064854
     longitude: -100.236399
     phone: 719-839-0305
@@ -891,7 +847,6 @@ churches:
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
     worship_address: 1723 S 9th St, Lafayette, IN 47905
-    mailing_address: 1723 South 9th St. Lafayette IN 47905
     latitude: 40.39947
     longitude: -86.884394
     phone: 765-474-3307
@@ -907,7 +862,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 606 Thompson Run Rd, Pittsburgh, PA 15237
-    mailing_address: 606 Thompson Run Rd. Pittsburgh PA 15237
     latitude: 40.539125
     longitude: -79.989637
     phone: 412-486-1167
@@ -923,7 +877,6 @@ churches:
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
     worship_address: 324 E Livingston St, Orlando, FL 32801
-    mailing_address: 324 E Livingston St. Orlando FL 32801
     latitude: 28.547351
     longitude: -81.372886
     phone: 407-843-4361
@@ -939,7 +892,6 @@ churches:
     denomination: RPCNA
     presbytery: Atlantic
     worship_address: 23-17 Francis Lewis Blvd, Whitestone, NY 11357
-    mailing_address: 310 Main St. Ridgefield Park NJ 0 7660
     latitude: 40.77621
     longitude: -73.798929
     phone: 201-440-5993
@@ -982,7 +934,6 @@ churches:
     denomination: RPCNA
     presbytery: St. Lawrence
     worship_address: 115 East Ave, East Rochester, NY 14445
-    mailing_address: 115 East Ave. East Rochester NY 14445
     latitude: 43.111379
     longitude: -77.484617
     phone: 724-747-8345
@@ -998,7 +949,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 1166 Church Alley, New Castle, PA 16101
-    mailing_address: 1166 Church Aly New Castle PA 16101
     latitude: 40.970307
     longitude: -80.184487
     phone: 724-924-9519
@@ -1014,7 +964,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 9498 Anhawa Ave, Longmont, CO 80503
-    mailing_address: 9498 Anhawa Ave. Longmont CO 80503
     latitude: 40.209397
     longitude: -105.131531
     phone: 720-606-3438
@@ -1030,7 +979,6 @@ churches:
     denomination: RPCNA
     presbytery: Pacific Coast
     worship_address: 3495 College Ave, San Diego, CA 92115
-    mailing_address: 3495 College Ave. San Diego CA 92115
     latitude: 32.744929
     longitude: -117.054088
     phone: 619-582-0940
@@ -1060,7 +1008,6 @@ churches:
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
     worship_address: 4800 N Michigan Rd, Indianapolis, IN 46228
-    mailing_address: 4800 N. Michigan Rd. Indianapolis IN 46228
     latitude: 39.843398
     longitude: -86.191026
     phone: 317-255-7557
@@ -1076,7 +1023,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 25204 160th Ave, Morning Sun, IA 52640
-    mailing_address: 25294 160th Ave. Morning Sun IA 52640
     latitude: 41.04782
     longitude: -91.235998
     phone: (319) 217-2388
@@ -1092,7 +1038,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 6835 Pflumm Rd, Shawnee, KS 66216
-    mailing_address: 6835 Pflumm Rd. Shawnee KS 66216
     latitude: 39.003959
     longitude: -94.740674
     phone: 913-631-1991
@@ -1136,7 +1081,6 @@ churches:
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
     worship_address: 6969 S Meridian St, Indianapolis, IN 46217
-    mailing_address: 6969 S. Meridian St. Indianapolis IN 46217
     latitude: 39.664909
     longitude: -86.157625
     phone: 317-787-1211
@@ -1152,7 +1096,6 @@ churches:
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
     worship_address: Mars Hill Academy, 4230 Aero Drive, Mason, OH 45040
-    mailing_address: 4230 Aero Drive Mason OH 45040
     latitude: 39.340523
     longitude: -84.29177
     phone: 937-750-9459
@@ -1168,7 +1111,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 2315 N Circle Dr, Colorado Springs, CO 80909
-    mailing_address: 2315 N. Circle Dr. Colorado Springs CO 80909
     latitude: 38.86585
     longitude: -104.775294
     phone: (719) 299-2708
@@ -1184,7 +1126,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 421N N 8th St, Sterling, KS 67579
-    mailing_address: 421 N. Eight St. Sterling KS 67579
     latitude: 38.215848
     longitude: -98.210381
     phone: 620-278-3507
@@ -1200,7 +1141,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 2915 S Husband St, Stillwater, OK 74074
-    mailing_address: P.O. Box 531 Stillwater OK 74076
     latitude: 36.089869
     longitude: -97.059424
     phone: 405-377-1689
@@ -1216,7 +1156,6 @@ churches:
     denomination: RPCNA
     presbytery: Great Lakes/Gulf
     worship_address: 300 E Mulberry St, Kokomo, IN 46901
-    mailing_address: 300 East Mulberry St. Kokomo IN 46901
     latitude: 40.488631
     longitude: -86.128544
     phone: 765-854-0850
@@ -1232,7 +1171,6 @@ churches:
     denomination: RPCNA
     presbytery: St. Lawrence
     worship_address: 2517 S Salina St, Syracuse, NY 13205
-    mailing_address: 2517 South Salina St. Syracuse NY 13205
     latitude: 43.022906
     longitude: -76.143576
     phone: 315-476-5618
@@ -1276,7 +1214,6 @@ churches:
     denomination: RPCNA
     presbytery: Pacific Coast
     worship_address: 50 W Spicewood Dr, Meridian, ID 83646
-    mailing_address: 237 E State Ave Meridian ID 83642
     latitude: 43.62528
     longitude: -116.394052
     phone: (206) 614-2207
@@ -1292,7 +1229,6 @@ churches:
     denomination: RPCNA
     presbytery: Allegheny
     worship_address: 4515 Sandy Spring Rd, Burtonsville, MD 20866
-    mailing_address: 4515 Sanyd Spring Rd. Burtonsville MD 20866
     latitude: 39.105379
     longitude: -76.917491
     phone: 240-554-5520
@@ -1322,7 +1258,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 500 S Ave D, Washington, IA 52353
-    mailing_address: 500 S. Ave D Washington IA 52353
     latitude: 41.295425
     longitude: -91.696616
     phone: 319-653-3101
@@ -1338,7 +1273,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 4455 W 112th Ave, Westminster, CO 80031
-    mailing_address: 4455 West 112th Ave. Westminster CO 80030
     latitude: 39.90022
     longitude: -105.044196
     phone: 303-469-0761
@@ -1368,7 +1302,6 @@ churches:
     denomination: RPCNA
     presbytery: Atlantic
     worship_address: Reformed Presbyterian Church, 6 Mattison Rd, White Lake, NY 12786
-    mailing_address: P.O. Box 208 White Lake NY 12786
     latitude: 41.673145
     longitude: -74.832108
     phone: (914) 799-5425
@@ -1384,7 +1317,6 @@ churches:
     denomination: RPCNA
     presbytery: Midwest
     worship_address: 308 Delaware St, Winchester, KS 66097
-    mailing_address: 306 Delaware St. Winchester KS 66097
     latitude: 39.325501
     longitude: -95.268251
     phone: (913) 774-4585

@@ -92,8 +92,7 @@ export function pickChurchWebsite(candidates, { ignoreHosts = [], ignoreExactHos
 export function buildChurch(denom, fields, usedIds) {
   const name = cleanText(fields.name);
   const worship_address = cleanText(fields.worship_address);
-  const mailing_address = cleanText(fields.mailing_address);
-  const hint = extractCityStateHint('', worship_address || mailing_address || fields.location_hint || '');
+  const hint = extractCityStateHint('', worship_address || fields.location_hint || '');
   const lat = Number(fields.latitude);
   const lon = Number(fields.longitude);
   return {
@@ -102,7 +101,6 @@ export function buildChurch(denom, fields, usedIds) {
     denomination: denom,
     presbytery: cleanText(fields.presbytery),
     worship_address,
-    mailing_address,
     latitude: fields.latitude != null && Number.isFinite(lat) ? lat : null,
     longitude: fields.longitude != null && Number.isFinite(lon) ? lon : null,
     phone: cleanText(fields.phone),

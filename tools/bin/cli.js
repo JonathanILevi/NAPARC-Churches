@@ -8,7 +8,6 @@ import { exportAll, filterMappableChurches, MY_MAPS_COLUMNS, MY_MAPS_LIMITS, par
 import { geocodeChurches, recheckVerifyAddressCoords } from '../src/geocode.js';
 import { PLACES_FIELDS, syncPlaces } from '../src/places.js';
 import {
-  bestAddress,
   compactChangelog,
   getDenominationMap,
   inferEventCommand,
@@ -120,7 +119,6 @@ switch (cmd) {
           Type: denomMap[d]?.member_type || 'other',
           Total: sub.length,
           NoWorshipAddr: sub.filter((c) => !c.worship_address).length,
-          NoAnyAddr: sub.filter((c) => !bestAddress(c)).length,
           NoCoords: sub.filter((c) => c.latitude == null || c.longitude == null).length,
           NoWebsite: sub.filter((c) => !c.website).length,
           Staged: staged.filter((s) => s.denomination === d).length,

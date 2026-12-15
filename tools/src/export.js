@@ -12,7 +12,6 @@ import {
   getPaths,
   isNoMapsListing,
   loadChurches,
-  usingMailingFallback,
 } from './store.js';
 
 export const MY_MAPS_LIMITS = {
@@ -25,7 +24,7 @@ export const MY_MAPS_LIMITS = {
 
 export const MY_MAPS_COLUMNS = ['Name', 'Denomination', 'Address', 'Website', 'Details', 'Maps'];
 const FULL_CSV_COLUMNS = [
-  'id', 'name', 'denomination', 'presbytery', 'worship_address', 'mailing_address',
+  'id', 'name', 'denomination', 'presbytery', 'worship_address',
   'latitude', 'longitude', 'phone', 'email', 'website', 'google_maps_url', 'status', 'source', 'last_verified', 'notes',
 ];
 const PIN_ICON_URL = 'https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png';
@@ -62,8 +61,7 @@ export function sanitizeMapAddress(raw) {
 export function resolveMapLocation(c) {
   const hasCoords = c.latitude != null && c.longitude != null;
   const cleanWorship = sanitizeMapAddress(c.worship_address);
-  const cleanMailing = sanitizeMapAddress(c.mailing_address);
-  const address = cleanWorship || cleanMailing || (hasCoords ? bestAddress(c) : '');
+  const address = cleanWorship || (hasCoords ? bestAddress(c) : '');
   if (hasCoords) return { mappable: true, hasCoords: true, address, reason: '' };
   if (address) return { mappable: true, hasCoords: false, address, reason: '' };
   const raw = bestAddress(c);
@@ -205,7 +203,6 @@ export function partitionLayers(
 function formatDetails(c) {
   const parts = [];
   if (c.presbytery) parts.push(`Presbytery/Classis: ${c.presbytery}`);
-  if (usingMailingFallback(c)) parts.push('Note: Mailing address shown (no worship address listed)');
   if (c.phone) parts.push(`Phone: ${c.phone}`);
   if (c.email) parts.push(`Email: ${c.email}`);
   return parts.join(' | ');
@@ -231,8 +228,6 @@ export function validateDirectory(repoRoot = undefined) {
       `${skipped.length} church(es) have unmappable addresses (${missingCount} missing, ${poBoxCount} PO-Box-only) and will be excluded from Google My Maps exports.`
     );
   }
-  const mailOnly = churches.filter(usingMailingFallback).length;
-  if (mailOnly) warnings.push(`${mailOnly} church(es) have blank worship_address (using mailing_address fallback when valid).`);
 
   const layers = partitionLayers(mappable);
   const totalLayers = layers.length;
@@ -280,13 +275,11 @@ export function exportAll({ includeAddressOnly = true, repoRoot = undefined } = 
 
   const buildPlacemarkXml = (c, indent = '    ') => {
     const addr = c._mapAddress ?? bestAddress(c);
-    const mailingDiffers = c.mailing_address && c.mailing_address !== addr ? c.mailing_address : '';
     const extFields = [
       ['Denomination', denomMap[c.denomination]?.name || c.denomination],
       ['Denom Acronym', displayDenomAcronym(c)],
       ['Classis/Presbytery', c.presbytery],
       ['Address', addr],
-      ['Mailing Address', mailingDiffers],
       ['Phone', c.phone],
       ['Email', c.email],
       ['Website', c.website],
@@ -401,7 +394,6 @@ export function exportAll({ includeAddressOnly = true, repoRoot = undefined } = 
         presbytery: c.presbytery || '',
         address: bestAddress(c),
         worship_address: c.worship_address || '',
-        mailing_address: c.mailing_address || '',
         phone: c.phone || '',
         email: c.email || '',
         website: c.website || '',

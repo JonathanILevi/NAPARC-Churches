@@ -7,7 +7,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific East
     worship_address: 33947 King Rd, Abbotsford, BC V2S 7M7, Canada
-    mailing_address: 33947 King Road Abbotsford, British Columbia Canada V2S 7M7
     latitude: 49.031849
     longitude: -122.282403
     phone: (604) 859-8460
@@ -23,7 +22,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific East
     worship_address: 26655 24 Ave, Aldergrove, BC V4W 2X9, Canada
-    mailing_address: Box 809 Aldergrove, BC Canada V4W 2V1
     latitude: 49.046533
     longitude: -122.485008
     phone: (604) 200-5927
@@ -53,7 +51,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Ontario West
     worship_address: 575 Shaver Rd, Hamilton, ON L9G 3K9, Canada
-    mailing_address: 575 Shaver Road, Box 2, Comp. 9 Ancaster, Ontario Canada L9G 3K9
     latitude: 43.195986
     longitude: -80.011279
     phone: (905) 304-1114
@@ -69,7 +66,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Northern Ontario
     worship_address: Arthur, ON N0G 1A0, Canada
-    mailing_address: PO Box 183 Arthur, Ontario Canada N0G 1A0
     latitude: 43.834399
     longitude: -80.536121
     email: arthurcanrefclerk@gmail.com
@@ -84,7 +80,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Niagara
     worship_address: 85948 Canboro Rd, Dunnville, ON N1A 2W1, Canada
-    mailing_address: 85948 Canborough Rd Dunnville, Ontario Canada N1A 2W1
     latitude: 42.992521
     longitude: -79.577459
     phone: (800) 282-1376
@@ -100,7 +95,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Alberta
     worship_address: 6105 43 St, Barrhead, AB T7N 1J8, Canada
-    mailing_address: PO Box 4746 Barrhead, Alberta Canada T7N 1A6
     latitude: 54.130855
     longitude: -114.389255
     phone: (780) 674-4660
@@ -116,7 +110,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Central Ontario
     worship_address: 11251 Bayview Ave, Richmond Hill, ON L4S 1L8, Canada
-    mailing_address: 11251 Bayview Ave Richmond Hill, Ontario Canada L4S 1L8
     latitude: 43.905435
     longitude: -79.421944
     phone: (905) 884-3298
@@ -132,7 +125,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Central Ontario
     worship_address: 115 Stanley Ave, Hamilton, ON L8P 2L5, Canada
-    mailing_address: 115 Stanley Ave Hamilton, Ontario Canada L8P 2L5
     latitude: 43.25161
     longitude: -79.887863
     phone: (905) 912-0458
@@ -148,7 +140,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Alberta
     worship_address: 18 Hart Estates Blvd, Calgary, AB T1X 0L3, Canada
-    mailing_address: 18 Hart Estates Boulevard NE Calgary, Alberta Canada T1X 0L3
     latitude: 51.058156
     longitude: -113.865815
     phone: (403) 477-1352
@@ -164,7 +155,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Northern Ontario
     worship_address: 177551 Concession 5, Owen Sound, ON N4K 5N3, Canada
-    mailing_address: PO Box 304 Owen Sound, Ontario Canada N4K 5P5
     latitude: 44.515942
     longitude: -80.979117
     phone: (519) 371-7341
@@ -180,7 +170,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Manitoba
     worship_address: 112 4 Ave SE, Carman, MB R1N 1J9, Canada
-    mailing_address: PO Box 164 Carman, Manitoba Canada R0G 0J0
     latitude: 49.502005
     longitude: -97.996108
     phone: (204) 745-6950
@@ -196,7 +185,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Manitoba
     worship_address: 210 4 Ave NW, Carman, MB R0G 0J0, Canada
-    mailing_address: Box 2009 Carman, Manitoba Canada R0G 0J0
     latitude: 49.513005
     longitude: -98.013797
     phone: (204) 745-6927
@@ -211,7 +199,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Alberta
     worship_address: 2705 21st Ave, Coaldale, AB T1M 0C1, Canada
-    mailing_address: "Box 1254 Coaldale, Alberta Canada T1M 1N7 Church Phone: 403-345-3055"
     latitude: 49.724163
     longitude: -112.639452
     phone: (403) 345-3055
@@ -226,7 +213,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Northern Ontario
     worship_address: 6674 County Road 7, Elora, ON N0B 1S0, Canada
-    mailing_address: 6674 Wellington Road 7 Elora, Ontario Canada N0B 1S0
     latitude: 43.694516
     longitude: -80.454457
     phone: (519) 846-2262
@@ -242,7 +228,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Northern Ontario
     worship_address: 6534 First Line, Fergus, ON N1M 2W4, Canada
-    mailing_address: 6534 First Line Fergus, Ontario Canada N1M 2W4
     latitude: 43.728713
     longitude: -80.373793
     phone: (519) 362-0115
@@ -258,24 +243,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific East
     worship_address: 49379 Chilliwack Central Rd, Chilliwack, BC V2P 6J1, Canada
-    mailing_address: PO Box 238 Chilliwack, British Columbia Canada V2P 6J1 Minister Rev. Ben Schoof Minister News Rev.
-      Schoof accepts call to Chilliwack December 20, 2021 Chilliwack calls Rev. Ben Schoof November 24, 2021 Rev.
-      Veurink declines calls to Houston and Chilliwack September 1, 2021 Chilliwack CanRC calls Rev. Gerard Veurink July
-      20, 2021 Rev. Hendrik Alkema declines call to Chilliwack March 4, 2021 Chilliwack calls Rev. Hendrik Alkema
-      February 3, 2021 Rev. Joe Poppe declines call to Chilliwack July 11, 2020 Chilliwack calls Rev. Joe Poppe June 13,
-      2020 Rev. Louwerse declines call to Chilliwack November 21, 2019 Chilliwack calls Rev. John Louwerse October 21,
-      2019 Candidate Dr. Jeff Temple accepts call to Hamilton (Providence) July 1, 2019 Candidate Dr. Jeff Temple called
-      by Chilliwack May 28, 2019 Rev. Rolf den Hollander declines the call to Chilliwack March 25, 2019 Rev. Rodney
-      Vermeulen declines the call to Chilliwack December 24, 2018 Chilliwack calls Rev. Rodney Vermeulen December 5,
-      2018 Lord's Supper date change September 27, 2018 Rev Pol accepts the call to Mundijong FRCA January 9, 2018 Rev
-      Pol declines the call to St Albert December 13, 2017 Lord's Supper date change December 2, 2017 Mundijong FRCA
-      calls Rev Pol December 2, 2017 St Albert calls Rev Pol November 21, 2017 Ordination Examination Sustained
-      September 15, 2012 Call Accepted July 5, 2012 Call Extended June 14, 2012 Call Declined March 8, 2012 Call
-      Extended February 8, 2012 Call Declined October 24, 2011 Call Extended October 3, 2011 var churches =
-      [{"name":"Chilliwack Canadian Reformed
-      Church","slug":"chilliwack","worship_latitude":"49.16170000","worship_longitude":"-121.85800000"}] Beliefs Worship
-      Study Publications Missions Organizations Government History Unity © 2026 Committee for the Canadian Reformed
-      Website. Website by Church Social and Compass Creative.
     latitude: 49.161944
     longitude: -121.858333
     phone: (604) 755-7108
@@ -290,7 +257,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific West
     worship_address: 17473 60 Ave, Surrey, BC V3S 1T8, Canada
-    mailing_address: PO Box 34051 RPO CLOVERSQUARE Surrey, British Columbia Canada V3S 8C4
     latitude: 49.111664
     longitude: -122.739147
     phone: (604) 574-5723
@@ -306,7 +272,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Ontario West
     worship_address: 353 Stone Church Rd E, Hamilton, ON L9B 1B1, Canada
-    mailing_address: PO Box 99025, RPO Heritage Green Stoney Creek, Ontario Canada L8J 2P7
     latitude: 43.207387
     longitude: -79.873121
     phone: (905) 383-6192
@@ -322,7 +287,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Niagara
     worship_address: 480 Woolverton Rd, Grimsby, ON L0R 1M0, Canada
-    mailing_address: P.O. Box 641 Smithville, Ontario Canada L0R 2A0
     latitude: 43.157551
     longitude: -79.61564
     phone: (905) 945-5210
@@ -338,7 +302,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Alberta
     worship_address: 21112 35 Ave NW, Edmonton, AB T6M 2P6, Canada
-    mailing_address: PO Box 9014 Devon RPO Southport, Alberta Canada T9G 0A7
     latitude: 53.469098
     longitude: -113.68356
     phone: (780) 444-5151
@@ -369,7 +332,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Niagara
     worship_address: 109 Inman Rd, Dunnville, ON N1A 2X1, Canada
-    mailing_address: Dunnville West Canadian Reformed Church 11 Thrush St Dunnville, Ontario Canada N1A 1X7
     latitude: 42.90837
     longitude: -79.58535
     phone: (289) 369-0589
@@ -385,7 +347,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Ontario West
     worship_address: 483 McNaughton Ave E, Chatham, ON N7L 5C4, Canada
-    mailing_address: 483 McNaughton Avenue East Chatham, Ontario Canada N7L 2H2
     latitude: 42.426894
     longitude: -82.183858
     phone: (519) 352-1914
@@ -401,7 +362,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Manitoba
     worship_address: 101 Church Ave, Elm Creek, MB R0G 0N0, Canada
-    mailing_address: Box 279 Elm Creek, MB Canada R0G 0N0
     latitude: 49.675821
     longitude: -97.998722
     phone: (905) 746-3006
@@ -417,7 +377,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Northern Ontario
     worship_address: 8037 ON-7, Guelph/Eramosa, ON N1H 6H8, Canada
-    mailing_address: 8037 Hwy 7 East Guelph-Eramosa, Guelph-Eramosa Canada N1H 6H8
     latitude: 43.584119
     longitude: -80.182269
     phone: (519) 836-2270
@@ -432,7 +391,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Central Ontario
     worship_address: 3422 New St, Burlington, ON L7N 1N3, Canada
-    mailing_address: 3416 New Street Burlington, Ontario Canada L7N 1N3
     latitude: 43.349331
     longitude: -79.772336
     email: info@fellowshipchurch.ca
@@ -447,7 +405,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Northern Ontario
     worship_address: 10301 Creditview Rd, Brampton, ON L7A 0W5, Canada
-    mailing_address: 10301 Creditview Road Brampton, Ontario Canada L7A 0X3
     latitude: 43.681984
     longitude: -79.827033
     phone: (905) 459-4511
@@ -462,7 +419,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Ontario West
     worship_address: 27968 Kerwood Rd, Adelaide Metcalfe, ON N0M 2B0, Canada
-    mailing_address: P.O Box 276 Strathroy, Ontario Canada N7G 3J2
     latitude: 42.95456
     longitude: -81.743106
     phone: (519) 247-1106
@@ -478,7 +434,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Manitoba
     worship_address: 730 Pandora Ave W, Winnipeg, MB R2C 2Y2, Canada
-    mailing_address: P.O. Box 43021 RPO Kildonan Place Winnipeg, Manitoba Canada R2C 5G5
     latitude: 49.893188
     longitude: -97.024885
     phone: (204) 661-6970
@@ -493,7 +448,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Ontario West
     worship_address: 3169 68th St SE, Caledonia, MI 49316
-    mailing_address: 3169-68th Street S.E. Caledonia, Michigan United States 49316
     latitude: 42.841423
     longitude: -85.58548
     phone: (616) 698-6360
@@ -507,7 +461,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Northern Ontario
     worship_address: Grand Valley, ON L9W 5R1, Canada
-    mailing_address: 173354 County Road 25 Grand Valley ON L0N 1G0
     latitude: 43.905209
     longitude: -80.317398
     phone: (289) 700-8700
@@ -522,7 +475,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Niagara
     worship_address: 330 Station St, Smithville, ON L0R 2A0, Canada
-    mailing_address: PO Box 867 Smithville, ON Canada L0R 2A0
     latitude: 43.104978
     longitude: -79.543415
     phone: (905) 957-3204
@@ -537,7 +489,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Alberta
     worship_address: County of Barrhead No. 11, AB T7N 0C1, Canada
-    mailing_address: Site 10 Box 9 RR1 Barrhead, Alberta Canada T7N 1N2
     latitude: 54.260532
     longitude: -114.378067
     phone: (780) 674-4660
@@ -553,17 +504,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific West
     worship_address: 3797 Omineca Crescent, Houston, BC V0J 1Z2, Canada
-    mailing_address: 'PO Box 162 Houston, British Columbia Canada V0J 1Z0 Church Phone: (250) 845-2145 Minister Rev. Han Gil
-      Lee Minister News Rev. Han Gil Lee accepts call to Houston May 11, 2022 Houston calls Rev. Han Gil Lee April 6,
-      2022 Rev. Veurink declines calls to Houston and Chilliwack September 1, 2021 Houston calls Rev. Veurink June 30,
-      2021 Candidate Daniel Shin declines call to Houston November 16, 2020 Houston CanRC calls Candidate Daniel Shin
-      September 24, 2020 Rev. Ben Schoof declines call to Houston August 10, 2020 Houston calls Rev. Ben Schoof June 30,
-      2020 Rev. Carl Van Dam accepts call to Carman East October 28, 2019 Carman East calls Rev Carl Van Dam October 7,
-      2019 Call Accepted May 14, 2012 Call Extended April 23, 2012 Call Accepted December 19, 2011 Call Declined
-      December 28, 2010 var churches = [{"name":"Houston Canadian Reformed
-      Church","slug":"houston","worship_latitude":"54.39920000","worship_longitude":"-126.63300000"}] Beliefs Worship
-      Study Publications Missions Organizations Government History Unity © 2026 Committee for the Canadian Reformed
-      Website. Website by Church Social and Compass Creative.'
     latitude: 54.398823
     longitude: -126.633764
     phone: (250) 845-2145
@@ -578,7 +518,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Alberta
     worship_address: 5280 Edgemont Blvd NW, Edmonton, AB T6M 2P6, Canada
-    mailing_address: 5280 Edgemont Blvd. NW Edmonton, Alberta Canada T6M 2P6
     latitude: 53.469063
     longitude: -113.683718
     phone: (780) 444-5151
@@ -594,7 +533,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Central Ontario
     worship_address: 1061 Pinecrest Rd, Ottawa, ON K2B 6B7, Canada
-    mailing_address: 22 Sandhead Terrace Ottawa, Ontario Canada K2J 1L4
     latitude: 45.351497
     longitude: -75.790044
     website: http://www.jubileechurch.ca/
@@ -608,7 +546,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific West
     worship_address: 21804 52 Ave, Langley, BC V2Y 1L3, Canada
-    mailing_address: 21804 52nd Avenue Langley, British Columbia Canada V2Y 1L3
     latitude: 49.096119
     longitude: -122.619041
     phone: (604) 530-7612
@@ -625,7 +562,6 @@ churches:
     presbytery: Classis Ontario West
     worship_address: Bellstone Christian School 6025 White Church Road Mount Hope, Ontario Canada L0R 1W0 Parking is off
       Nebo Road. The entrance used on Sundays is through the long parking lot at the back of the school near the gym.
-    mailing_address: PO Box 2052 Caledonia Stn Main Caledonia, Ontario Canada N3W 2G6
     latitude: 43.13203
     longitude: -79.865415
     website: https://www.livinghopecaledonia.ca
@@ -638,7 +574,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Niagara
     worship_address: 10 Mountain St, Grimsby, ON L3M 3J6, Canada
-    mailing_address: PO Box 30031 East Main PO Grimsby, Ontario Canada L3M 0A3
     latitude: 43.193251
     longitude: -79.56311
     phone: (289) 797-1035
@@ -653,7 +588,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Northern Ontario
     worship_address: 206 Victoria Rd N, Guelph, ON N1E 5H8, Canada
-    mailing_address: 206 Victoria Road North Guelph, Ontario Canada N1E 5H8
     latitude: 43.566253
     longitude: -80.244914
     website: http://livingwordguelph.ca/
@@ -667,7 +601,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific East
     worship_address: 8868 Northwood Rd, Lynden, WA 98264
-    mailing_address: PO Box 455 Lynden, Washington United States 98264
     latitude: 48.96283
     longitude: -122.406857
     phone: (360) 354-0507
@@ -696,7 +629,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Northern Ontario
     worship_address: 600 Belsyde Ave E, Fergus, ON N1M 3J4, Canada
-    mailing_address: 600 Belsyde Ave E Fergus ON N1M 3J4
     latitude: 43.708894
     longitude: -80.360476
     phone: (519) 843-1118
@@ -726,7 +658,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific West
     worship_address: 4110 15th Ave, Prince George, BC V2M 1V8, Canada
-    mailing_address: PO Box 3868 Smithers, British Columbia Canada V0J 2N0
     latitude: 53.910739
     longitude: -122.798004
     phone: (250) 613-1496
@@ -742,7 +673,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Alberta
     worship_address: 4705 50 Ave, Neerlandia, AB T7N 1G5, Canada
-    mailing_address: 4705-50 Avenue Neerlandia, Alberta Canada T0G 1R0
     latitude: 54.318832
     longitude: -114.373135
     phone: (780) 674-4660
@@ -757,7 +687,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Niagara
     worship_address: 335 Fitch St, Welland, ON L3C 4W7, Canada
-    mailing_address: 335 Fitch Street Welland, Ontario Canada L3C 4W7
     latitude: 42.994086
     longitude: -79.27215
     email: info@niagarasouth.ca
@@ -772,7 +701,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific East
     worship_address: 602 E 2nd St, Nooksack, WA 98276
-    mailing_address: PO Box 24 Everson, Washington United States 98247
     latitude: 48.927948
     longitude: -122.318012
     phone: (360) 966-7903
@@ -788,7 +716,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Northern Ontario
     worship_address: 55 C Line, Orangeville, ON L9W 2Y9, Canada
-    mailing_address: 55 C-Line Orangeville ON L9W 6C1
     latitude: 43.910989
     longitude: -80.123734
     phone: (519) 941-0557
@@ -803,7 +730,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific East
     worship_address: 3215 Trethewey St, Abbotsford, BC V2T 4C1, Canada
-    mailing_address: 34875 Mcleod Ave Abbotsford, British Columbia Canada V3G 1G9
     latitude: 49.060415
     longitude: -122.328217
     phone: (604) 614-6182
@@ -819,7 +745,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Ontario West
     worship_address: 266 High St, London, ON N6C 4L4, Canada
-    mailing_address: "P.O. Box # 9072 White Oaks Postal Outlet 1795 Ernest Avenue London, Ontario Canada N6E 2V5"
     latitude: 42.963226
     longitude: -81.235971
     phone: (519) 601-8400
@@ -834,7 +759,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Ontario West
     worship_address: 582 Southcote Rd, Ancaster, ON L9G 3L1, Canada
-    mailing_address: P.O. Box 90006, Golf Links RPO Ancaster, Ontario Canada L9K 0B4
     latitude: 43.204073
     longitude: -79.957767
     phone: (905) 304-0621
@@ -850,7 +774,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Alberta
     worship_address: 12905 122 Ave NW, Edmonton, AB T5L 2T8, Canada
-    mailing_address: 12905-122 Avenue NW Edmonton, Alberta Canada T5L 2T8
     latitude: 53.576364
     longitude: -113.544949
     phone: (780) 455-9511
@@ -866,7 +789,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Manitoba
     worship_address: 15 Bates Ave, Winnipeg, MB R2C 3G8, Canada
-    mailing_address: 15 Bates Avenue Winnipeg, Manitoba Canada R2C 3G8
     latitude: 49.885534
     longitude: -97.014989
     phone: (204) 222-1217
@@ -882,7 +804,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Central Ontario
     worship_address: 823 Safari Rd, Millgrove, ON L8B 1S4, Canada
-    mailing_address: 823 Safari Rd. Millgrove ON L8B 1S4
     latitude: 43.3626
     longitude: -80.02584
     email: info@redemption-church.ca
@@ -897,7 +818,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific West
     worship_address: 5521 Brydon Crescent, Langley, BC V3A 3X3, Canada
-    mailing_address: 22244 46A Ave Langley, British Columbia Canada V2Z1M3
     latitude: 49.10305
     longitude: -122.672735
     email: pastor@therefugechurch.ca
@@ -912,7 +832,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific East
     worship_address: Community Church, 45625 S Sumas Rd, Chilliwack, BC V2R 4M7, Canada
-    mailing_address: P.O. Box 1083 Vedder Crossing Chilliwack, British Columbia Canada V2R 3N7
     latitude: 49.118847
     longitude: -121.961475
     email: clerk@sardisreformed.ca
@@ -927,7 +846,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific West
     worship_address: 2788 Upper, Viewmount Rd S, Smithers, BC V0J 2N6, Canada
-    mailing_address: PO BOX 2229 Smithers, British Columbia Canada V0J 2N0
     latitude: 54.765984
     longitude: -127.108989
     phone: (780) 444-5151
@@ -942,7 +860,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Niagara
     worship_address: 330 Station St, Smithville, ON L0R 2A0, Canada
-    mailing_address: 330 Station St. Smithville ON L0R 2A0
     latitude: 43.104978
     longitude: -79.543415
     phone: (905) 957-3204
@@ -958,7 +875,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Niagara
     worship_address: 3981 Spring Creek Rd, Vineland, ON L0R 2C0, Canada
-    mailing_address: 3981 Spring Creek Road, P.O. BOX 927 Vineland, Ontario Canada L0R 2C0
     latitude: 43.104543
     longitude: -79.42004
     phone: (905) 563-9933
@@ -973,7 +889,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Alberta
     worship_address: 54203 Range Rd 261, St. Albert, AB T8T 1J1, Canada
-    mailing_address: 54203 Range Road 261 St. Albert, Alberta Canada T8T 0X2
     latitude: 53.659245
     longitude: -113.713231
     email: info@stalbercanrd.com
@@ -988,7 +903,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Central Ontario
     worship_address: 82 Ferguson Ave N, Hamilton, ON L8R 1L4, Canada
-    mailing_address: 82 Ferguson Ave. N. Hamilton, Ontario Canada L8R 1L4
     latitude: 43.256684
     longitude: -79.860228
     phone: (289) 309-1818
@@ -1004,7 +918,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Alberta
     worship_address: 5402 38 Ave, Taber, AB T1G 1B8, Canada
-    mailing_address: 4502-38 Ave Taber AB T1G 1B8
     latitude: 49.775625
     longitude: -112.13855
     phone: (403) 223-4584
@@ -1019,7 +932,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Ontario West
     worship_address: 3081 Tisdale Rd, Mount Hope, ON L0R 1W0, Canada
-    mailing_address: P.O. Box 160 Binbrook, Ontario Canada L0R 1C0
     latitude: 43.126037
     longitude: -79.851488
     phone: (289) 425-0126
@@ -1034,7 +946,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Central Ontario
     worship_address: 607 Dynes Rd, Burlington, ON L7N 2V4, Canada
-    mailing_address: 607 Dynes Road Burlington, Ontario Canada L7N 2V4
     latitude: 43.347033
     longitude: -79.785622
     phone: (905) 333-3555
@@ -1049,7 +960,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific East
     worship_address: 5600 MacDonald Rd, Vernon, BC V1B 3L2, Canada
-    mailing_address: 5600 MacDonald Road Vernon, British Columbia Canada V1B 3L2
     latitude: 50.286916
     longitude: -119.246378
     phone: (250) 877-1077
@@ -1065,7 +975,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Niagara
     worship_address: 4628 John St, Beamsville, ON L3J 1C3, Canada
-    mailing_address: PO Box 831 Beamsville, Ontario Canada L0R 1B0
     latitude: 43.171178
     longitude: -79.457425
     phone: (905) 348-6884
@@ -1081,7 +990,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific West
     worship_address: 7949 202a St, Langley Twp, BC V2Y 1W8, Canada
-    mailing_address: 7949 - 202A Street Langley, British Columbia Canada V2Y 1W8
     latitude: 49.147566
     longitude: -122.661903
     phone: (604) 882-2997
@@ -1097,7 +1005,6 @@ churches:
     denomination: CanRC
     presbytery: Classis Pacific East
     worship_address: 42285 Yarrow Central Rd, Chilliwack, BC V2R 5E4, Canada
-    mailing_address: 42285 Yarrow Central Road Chilliwack, British Columbia Canada V2R 5E3
     latitude: 49.082494
     longitude: -122.054134
     phone: (604) 823-7340

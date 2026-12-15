@@ -7,7 +7,6 @@ churches:
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 4402 Victoria Ave, Vineland Station, ON L0R 2E0, Canada
-    mailing_address: B-3327 Menno St. Vineland ON L0R 2C0
     latitude: 43.17384
     longitude: -79.394609
     phone: (905) 380-0914
@@ -23,7 +22,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 10625 Ridgetop Blvd NW, Silverdale, WA 98383
-    mailing_address: 10625 Ridgetop Blvd. Silverdale WA 98383
     latitude: 47.658403
     longitude: -122.670899
     phone: (360) 698-9487
@@ -53,7 +51,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 17333 Frontage Rd, Belgrade, MT 59714
-    mailing_address: P.O. Box 324 Belgrade MT 59714
     latitude: 45.801256
     longitude: -111.225326
     phone: (406) 220-2343
@@ -69,7 +66,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 4454 Pacific Hwy, Bellingham, WA 98226
-    mailing_address: P.O. Box 31265 Bellingham WA 98227
     latitude: 48.80259
     longitude: -122.532236
     phone: (604) 614-2070
@@ -99,7 +95,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 3115 Gould Pl, Smithers, BC V0J 2N0, Canada
-    mailing_address: P.O. Box 3847 Smithers BC V0J 2N0
     latitude: 54.772624
     longitude: -127.154893
     phone: (250) 847-5100
@@ -115,7 +110,6 @@ churches:
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 3938 County Road 26 (Concession 3), Brockville, ON K6V 5T2
-    mailing_address: 3938 County Rd. 26 Brockville ON K6V 5T2
     latitude: 44.604662
     longitude: -75.666457
     phone: (613) 989-2743
@@ -131,7 +125,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 8360 Cottonwood Dr, Jenison, MI 49428
-    mailing_address: 8360 Cotton Dr. Jenison MI 49428
     latitude: 42.920457
     longitude: -85.80907
     phone: (616) 457-4001
@@ -147,7 +140,6 @@ churches:
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 49823 Talbot Line, Aylmer, ON N5H 2R1, Canada
-    mailing_address: P.O. Box 244 Springfield ON N0L 2J0
     latitude: 42.764704
     longitude: -80.96053
     phone: (519) 765-1500
@@ -177,7 +169,6 @@ churches:
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 862 Alice St, Woodstock, ON N4S 2J6, Canada
-    mailing_address: 862 Alice St. Woodstock ON N4S 2J6
     latitude: 43.124148
     longitude: -80.735517
     phone: (519) 533-1536
@@ -193,7 +184,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 7220 County Hwy A12, Montague, CA 96064
-    mailing_address: 7220 County Hwy. A12 Montague CA 96064
     latitude: 41.623369
     longitude: -122.405315
     phone: (925) 435-8125
@@ -209,7 +199,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 778 N Burlington Blvd, Burlington, WA 98233
-    mailing_address: 778 N. Burlington Blvd. Burlington WA 98233
     latitude: 48.481664
     longitude: -122.334759
     phone: (562) 276-0318
@@ -225,7 +214,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 3901 14th St SW, Loveland, CO 80537
-    mailing_address: 3901 14th St. SW Loveland CO 80537
     latitude: 40.379164
     longitude: -105.131131
     phone: (970) 667-0603
@@ -255,7 +243,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 900 Sunkist St, Anaheim, CA 92806
-    mailing_address: PO Box 6287 Anaheim CA 92816
     latitude: 33.827928
     longitude: -117.880116
     phone: (714) 538-1057
@@ -271,7 +258,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 12693 W Orchard Ave, Nampa, ID 83651
-    mailing_address: 12693 Orchard Ave. Nampa ID 83651
     latitude: 43.589655
     longitude: -116.646843
     phone: (208) 466-4444
@@ -301,7 +287,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: "400 E 41st St #5838, Sioux Falls, SD 57105"
-    mailing_address: 400 E. 42st St. Sioux Falls SD 57105
     latitude: 43.515196
     longitude: -96.721662
     phone: (605) 330-0271
@@ -317,7 +302,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: Capitol Hill Seventh Day Adventist Church, 914 Massachusetts Ave NE, Washington, DC 20002
-    mailing_address: P.O. Box 6135 Washington DC 20044
     latitude: 38.891273
     longitude: -76.992972
     phone: (202) 656-1611
@@ -333,7 +317,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 10333 Mast Blvd, Santee, CA 92071
-    mailing_address: 10333 Mast Blvd. Santee CA 92071
     latitude: 32.85459
     longitude: -116.972178
     phone: (619) 258-8500
@@ -349,7 +332,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 3580 N Cloverdale Rd, Boise, ID 83713
-    mailing_address: 3580 N. Cloverdale Rd. Boise ID 83713
     latitude: 43.63772
     longitude: -116.333826
     phone: (208) 375-4219
@@ -365,7 +347,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 8405 Alexander St, Schererville, IN 46375
-    mailing_address: 8405 Alexander St. Schererville IN 46373
     latitude: 41.466272
     longitude: -87.464615
     phone: (219) 365-9260
@@ -381,7 +362,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 7076 S Alton Way Bldg B, Centennial, CO 80112
-    mailing_address: 15726 E Indian Brook Cir. Parker CO 80134
     latitude: 39.588994
     longitude: -104.883103
     phone: (303) 221-0610
@@ -397,7 +377,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 608 N Bartlett St, Medford, OR 97501
-    mailing_address: 608 North Bartlett St. Medford OR 97501
     latitude: 42.333287
     longitude: -122.875253
     phone: (541) 773-8163
@@ -413,7 +392,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 11610 95a St NW, Edmonton, AB T5G 1P8, Canada
-    mailing_address: 11610 - 95A St. NW Edmonton AB 5G 1P8
     latitude: 53.5675
     longitude: -113.489161
     phone: (780) 474-5091
@@ -429,7 +407,6 @@ churches:
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 180 Waterloo St, London, ON N6B 2M9, Canada
-    mailing_address: 180 Waterloo St. London ON N6B 2M9
     latitude: 42.978998
     longitude: -81.238604
     phone: (519) 432-0808
@@ -445,7 +422,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 805 Sunrise Ave, Sanborn, IA 51248
-    mailing_address: P.O. Box 544 Sanborn IA 51248
     latitude: 43.184244
     longitude: -95.643484
     phone: (712) 729-3266
@@ -461,7 +437,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 6442 36th Ave, Hudsonville, MI 49426
-    mailing_address: 6442 36th Ave. Hudsonville MI 49426
     latitude: 42.886259
     longitude: -85.869607
     phone: (616) 669-2190
@@ -491,7 +466,6 @@ churches:
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 5783 Camlachie Rd, Wyoming, ON N0N 1T0, Canada
-    mailing_address: P.O. Box 774 Wymoning ON N0N 1T0
     latitude: 42.979685
     longitude: -82.16307
     phone: (519) 845-0758
@@ -507,7 +481,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 1227 Loomis Trail Rd, Lynden, WA 98264
-    mailing_address: 1227 Loomis Trail Rd. Lynden WA 98264
     latitude: 48.949676
     longitude: -122.547403
     phone: (360) 354-2781
@@ -523,7 +496,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 47 S Church St, Carbondale, PA 18407
-    mailing_address: 47 S. Church St. Cardonedale PA 18407
     latitude: 41.570051
     longitude: -75.501465
     phone: (570) 282-6400
@@ -539,7 +511,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 10803 94 St, Grande Prairie, AB T8V 1Y8, Canada
-    mailing_address: 10803 94th St. Grand Prairie AB T8V 1Y8
     latitude: 55.17821
     longitude: -118.777789
     phone: (587) 771-0374
@@ -555,7 +526,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 9511 Lane Ave, Kansas City, MO 64134
-    mailing_address: 9511 Lane Ave. Kansas City MO 64134
     latitude: 38.950641
     longitude: -94.479713
     phone: (816) 765-0882
@@ -571,7 +541,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 2512 Sunset Ln, Missoula, MT 59804
-    mailing_address: 2512 Sunset Lane Missoula MT 59804
     latitude: 46.858222
     longitude: -114.040178
     phone: (406) 203-2515
@@ -587,7 +556,6 @@ churches:
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 265 Albion Rd, Etobicoke, ON M9W 3P1, Canada
-    mailing_address: 265 Albion Rd. Toronto ON M9W 3P1
     latitude: 43.721187
     longitude: -79.54618
     phone: (416) 747-1179
@@ -603,7 +571,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 2805 Fifield Rd, Pella, IA 50219
-    mailing_address: 2805 Fifield Rd. Pella IA 50219
     latitude: 41.406839
     longitude: -92.957235
     phone: (641) 620-1777
@@ -619,7 +586,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 58 100th St SW, Byron Center, MI 49315
-    mailing_address: 58 100th St. Byron Center MI 49315
     latitude: 42.782405
     longitude: -85.665134
     phone: (616) 890-5950
@@ -635,7 +601,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 4825 Mallow Rd, Colorado Springs, CO 80907
-    mailing_address: 8808 Wolf Lake Dr. Colorado Springs CO 80924
     latitude: 38.897312
     longitude: -104.811232
     phone: (719) 314 - 9559
@@ -651,7 +616,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 2775 E Shaw Ave, Fresno, CA 93710
-    mailing_address: 2775 E. Shaw Ave. Fresno CA 93710
     latitude: 36.807545
     longitude: -119.736593
     phone: (559) 276-7382
@@ -667,7 +631,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 3724 Lovers Ln, Kalamazoo, MI 49001
-    mailing_address: 3724 Lovers Lane Kalamazoo MI 49001
     latitude: 42.254497
     longitude: -85.570939
     phone: (616) 259-0172
@@ -697,7 +660,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 24599 US-264, Pantego, NC 27860
-    mailing_address: P.O. Box 9 Pantego NC 27860
     latitude: 35.579762
     longitude: -76.676649
     phone: (252) 935-2002
@@ -713,7 +675,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 2323 S Vista Ave, Boise, ID 83705
-    mailing_address: 3102 Palouse St. Boise ID 83707
     latitude: 43.581282
     longitude: -116.214372
     phone: (208) 484-3700
@@ -729,7 +690,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 608 Rice Ave, Doon, IA 51235
-    mailing_address: 608 Rice Ave. Doon IA 51235
     latitude: 43.272996
     longitude: -96.233903
     phone: (712) 470-6210
@@ -745,7 +705,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 6950 Hanna Lake Ave SE, Caledonia, MI 49316
-    mailing_address: 6950 Hanna Lake Ave. SE Caledonia MI 49316
     latitude: 42.838245
     longitude: -85.584082
     phone: (616) 698-6850
@@ -761,7 +720,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 6845 Leonard St, Coopersville, MI 49404
-    mailing_address: 6845 Leonard St. Coopersville MI 49404
     latitude: 43.01691
     longitude: -85.956947
     phone: (616) 997-9554
@@ -777,7 +735,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 5102 60 St, Barrhead, AB T7N 0A1, Canada
-    mailing_address: Box 4641, STN Main Barrhead AB T7N 1A5
     latitude: 54.121858
     longitude: -114.420824
     phone: (250) 877-8302
@@ -793,7 +750,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 1864 N Broadway, Escondido, CA 92026
-    mailing_address: 1864 N Broadway Escondido CA 92926
     latitude: 33.152517
     longitude: -117.09089
     phone: (760) 745-1679
@@ -809,7 +765,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 1170 BC-16, Telkwa, BC V0J 2N6, Canada
-    mailing_address: P.O. Box 504 Telkwa BC V0J 2X0
     latitude: 54.708896
     longitude: -127.059301
     phone: (250) 846-9710
@@ -825,7 +780,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 8270 120th Ave, West Olive, MI 49460
-    mailing_address: 8270 120th Ave. West Olive MI 49460
     latitude: 42.91941
     longitude: -86.080436
     phone: (616) 875-7533
@@ -841,7 +795,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 130 W Corning Rd, Beecher, IL 60401
-    mailing_address: P.O. Box 729 Beecher IL 60401
     latitude: 41.326928
     longitude: -87.615224
     phone: (708) 946-3210
@@ -857,7 +810,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 6159 Riverside Dr, Chino, CA 91710
-    mailing_address: 6159 Riverside Dr. Chino CA 91710
     latitude: 34.018683
     longitude: -117.670017
     phone: (909) 591-9111
@@ -873,7 +825,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 9350 S 54th Ave, Oak Lawn, IL 60453
-    mailing_address: 9401 S 54th Ave.Oak Lawn IL 60453
     latitude: 41.721841
     longitude: -87.756045
     phone: (708) 636-0758
@@ -889,7 +840,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 3008 36th St, Gig Harbor, WA 98335
-    mailing_address: P.O. Box 1535 Gig Harbor WA 98335
     latitude: 47.29035
     longitude: -122.578322
     phone: (616) 239-6190
@@ -905,7 +855,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 23 Thompson St, Newton, NJ 07860
-    mailing_address: P.O. Box 279 Newton NJ 7860
     latitude: 41.056029
     longitude: -74.759295
     phone: (973) 383-9635
@@ -921,7 +870,6 @@ churches:
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 514 George St, Dunnville, ON N1A 2T9, Canada
-    mailing_address: P.O. Box 85 Dunnville ON N1A 2X1
     latitude: 42.911084
     longitude: -79.626818
     phone: (905) 774-6877
@@ -937,7 +885,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 95 Broadway, Jersey City, NJ 07306
-    mailing_address: 924 Bergen Ave. 272 Jersey City NJ 7306
     latitude: 40.735833
     longitude: -74.072467
     phone: (917) 204-1775
@@ -953,7 +900,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 1710 Garner Rd, Kelowna, BC V1P 1E5, Canada
-    mailing_address: 101-2293 Leckie Rd. Kelowna BC V1X 6Y5
     latitude: 49.867542
     longitude: -119.364454
     phone: (250) 762-3998
@@ -983,7 +929,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 9255 84th St SE, Alto, MI 49302
-    mailing_address: 9255 84th St. SE Alto MI 49302
     latitude: 42.813396
     longitude: -85.437156
     phone: (616) 891-8440
@@ -999,7 +944,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 2500 W 4th Ave, Kennewick, WA 99336
-    mailing_address: 2500 W 4th Ave. Kennewick WA 99336
     latitude: 46.206102
     longitude: -119.153212
     phone: (509) 586-6657
@@ -1015,7 +959,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 2800 SE Concord Rd, Milwaukie, OR 97267
-    mailing_address: 2800 Concord Rd. Milwaukie OR 97267
     latitude: 45.406561
     longitude: -122.633684
     phone: (503) 984-1475
@@ -1059,7 +1002,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 601 Buwalda Dr, Waupun, WI 53963
-    mailing_address: 601 Buwalda Dr. Waupun WI 53963
     latitude: 43.614426
     longitude: -88.724336
     phone: (920) 324-2924
@@ -1075,7 +1017,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 12975 Rolling Ridge Dr, Victorville, CA 92395
-    mailing_address: P.O. Box 3418 Victorville CA 92395
     latitude: 34.487472
     longitude: -117.260292
     phone: (760) 951-0809
@@ -1091,7 +1032,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 412 S Central Ave, Hills, MN 56138
-    mailing_address: P.O. Box 485 Hills MN 56138
     latitude: 43.524897
     longitude: -96.35798
     phone: (507) 962-3254
@@ -1107,7 +1047,6 @@ churches:
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 375 Clark Blvd, Brampton, ON L6T 2E2, Canada
-    mailing_address: P.O. Box 36029 Bramption ON L6S 6A3
     latitude: 43.719144
     longitude: -79.710957
     phone: (905) 872-6072
@@ -1137,7 +1076,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 1043 Lower Road, New Hampton, NY 10958
-    mailing_address: 1043 County Route 12 New Hampton NY 10958
     latitude: 41.371357
     longitude: -74.442728
     phone: (845) 355-2556
@@ -1153,7 +1091,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 35063 Page Rd, Abbotsford, BC V3G 1N8, Canada
-    mailing_address: P.O. Box 344 Abbotsford BC V2S 6Z6
     latitude: 49.120556
     longitude: -122.253611
     phone: (604) 826-8854
@@ -1169,7 +1106,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 6015 W H Ave, Kalamazoo, MI 49009
-    mailing_address: 6015 West H Ave. Kalamazoo MI 49009
     latitude: 42.316903
     longitude: -85.668599
     phone: (269) 375-4012
@@ -1185,7 +1121,6 @@ churches:
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 110 King St W, Bolton, ON L7E 1A2, Canada
-    mailing_address: 110 King St. W Bolton ON L7E 1A2
     latitude: 43.876969
     longitude: -79.740645
     phone: (416) 435-9961
@@ -1201,7 +1136,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 4653 Sunnyview Rd NE, Salem, OR 97305
-    mailing_address: 4653 Sunnyview Rd. NE Salem OR 97305
     latitude: 44.955624
     longitude: -122.969439
     phone: (503) 581-6764
@@ -1217,7 +1151,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 9991 1200 N, De Motte, IN 46310
-    mailing_address: 9991 W. 1200 N. DeMotte IN 46310
     latitude: 41.187818
     longitude: -87.236681
     phone: (219) 987-6247
@@ -1233,7 +1166,6 @@ churches:
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 2900 Fourth Ave, Jordan Station, ON L0R 1S0, Canada
-    mailing_address: P.O. Box 279 Jordan Station ON L0R 1S0
     latitude: 43.15187
     longitude: -79.368496
     phone: (905) 562-8223
@@ -1249,7 +1181,6 @@ churches:
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 750 Davidson Ave N, Listowel, ON N4W 3B4, Canada
-    mailing_address: P.O. Box 55 Listowel ON N2W 3H2
     latitude: 43.736903
     longitude: -80.944541
     phone: (519) 291-6286
@@ -1265,7 +1196,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: Meeting at Carey Ridge Elementary School, 16231 Carey Rd, Westfield, IN 46074
-    mailing_address: 46060 Sandpiper Ct. Noblesville IN 46060
     latitude: 40.024768
     longitude: -86.106229
     phone: (661) 599-2556
@@ -1294,7 +1224,6 @@ churches:
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 22 Holiday Dr, Brantford, ON N3R 7J4, Canada
-    mailing_address: 22 Holiday Dr. Brantford ON N3R 7J4
     latitude: 43.163964
     longitude: -80.239558
     phone: (289) 667-3667
@@ -1310,7 +1239,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 8650 Benson Rd, Lynden, WA 98264
-    mailing_address: P.O. Box 593 Lynden WA 98264
     latitude: 48.955433
     longitude: -122.461502
     phone: (360) 656-6140
@@ -1326,7 +1254,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 1990 Glenwood Dyer Rd, Lynwood, IL 60411
-    mailing_address: P.O. Box 685 Lansing IL 60438
     latitude: 41.530096
     longitude: -87.569014
     phone: (708) 474-4100
@@ -1342,7 +1269,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 309 E 5th St, Madison, IN 47250
-    mailing_address: 509 West St. Madison IN 47250
     latitude: 38.739724
     longitude: -85.376734
     phone: (812) 493-9133
@@ -1358,7 +1284,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 61 Gramercy Park N, New York, NY 10010
-    mailing_address: 6823 Ft. Hamilton Pkwy. 136 Brooklyn NY 11219
     latitude: 40.738743
     longitude: -73.98658
     phone: (646) 450-8849
@@ -1374,7 +1299,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 1306 Filer Ave E, Twin Falls, ID 83301
-    mailing_address: 1306 Filer Ave. E. Twin Falls ID 83301
     latitude: 42.570096
     longitude: -114.457606
     phone: (208) 735-8285
@@ -1390,7 +1314,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 1660 Ethan Allen Hwy, New Haven, VT 05472
-    mailing_address: P.O. Box 9 New Haven VT 5472
     latitude: 44.07199
     longitude: -73.172635
     phone: (802) 388-1345
@@ -1406,7 +1329,6 @@ churches:
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 2300 Biridletown Cir, Toronto Ontario
-    mailing_address: 4 Littleborough Court Scarborough ON M1C 4S6
     latitude: 43.79947
     longitude: -79.314682
     phone: (416) 335-0958
@@ -1436,7 +1358,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 2244 Indiana Ave, Lansing, IL 60438
-    mailing_address: 2244 Indiana Ave. Lansing IL 60438
     latitude: 41.566995
     longitude: -87.562152
     phone: (708) 474-0172
@@ -1452,7 +1373,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 2549 Ocean St, Carlsbad, CA 92008
-    mailing_address: 4318 Forest Ranch Way Oceanside CA 91761
     latitude: 33.161769
     longitude: -117.3563
     phone: (760) 803-0981
@@ -1468,7 +1388,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 205 E Philadelphia St, Ontario, CA 91761
-    mailing_address: 205 East Philadelphia St. Ontario CA 90257
     latitude: 34.034178
     longitude: -117.649208
     phone: (909) 986-9889
@@ -1484,7 +1403,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: PO Box 4066, Ponoka, AB T4J 1R5, Canada
-    mailing_address: P.O. Box 4066 Ponoka AB T4J 1R5
     latitude: 52.609318
     longitude: -113.633809
     phone: (403) 783-1888
@@ -1500,7 +1418,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 1515 Garfield Ave, South Pasadena, CA 91030
-    mailing_address: P.O. Box 1737 Monrovia CA 91017
     latitude: 34.108161
     longitude: -118.137549
     phone: (626) 437-4944
@@ -1516,7 +1433,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 5602 E Mill Plain Blvd, Vancouver, WA 98661
-    mailing_address: 1450 NE 138th Ave. Vancouver WA 98684
     latitude: 45.62928
     longitude: -122.613261
     phone: (360) 506-8318
@@ -1542,7 +1458,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 2002 E Missouri Ave, Phoenix, AZ 85016
-    mailing_address: P.O. Box 44996 Phoenix AZ 85064
     latitude: 33.516937
     longitude: -112.038382
     phone: (480) 258-1358
@@ -1558,7 +1473,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 7164 United States Route 209, Stroudsburg, PA 18360
-    mailing_address: 11 Schoolhouse Rd. East Stroudsburgh PA 18302
     latitude: 40.973238
     longitude: -75.249975
     phone: (570) 994-9494
@@ -1574,7 +1488,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 415 Boulevard, Pompton Plains, NJ 07444
-    mailing_address: 415 Blvd. Pompton Plains NJ 0 7444
     latitude: 40.979389
     longitude: -74.303474
     phone: (973) 835-4784
@@ -1590,7 +1503,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 480 Valley Rd, Wayne, NJ 07470
-    mailing_address: 480 Valley Rd. Wayne NJ 0 7470
     latitude: 40.928385
     longitude: -74.22872
     phone: (973) 628-1313
@@ -1620,7 +1532,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 3400 E Euclid Ave Ste C, Des Moines, IA 50317
-    mailing_address: 3615 University Ave. Des Moines IA 50311
     latitude: 41.628503
     longitude: -93.550082
     phone: (515) 707-8022
@@ -1664,7 +1575,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 2615 Henderson Hwy, East Saint Paul, MB R2E 0C4, Canada
-    mailing_address: P.O. Box 28014 RPO North Kildonan Winnipeg MB R2G 4E9
     latitude: 49.972126
     longitude: -97.059171
     phone: (204) 654-1729
@@ -1694,7 +1604,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 3717 Hill Ave, Regina, SK S4S 0X4, Canada
-    mailing_address: 3717 Hill Ave. Regina SK S4S 0X4
     latitude: 50.426113
     longitude: -104.634794
     phone: (306) 585-1841
@@ -1724,7 +1633,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 1612 Oceanview Dr, Anchorage, AK 99515
-    mailing_address: 1612 Ocean View Dr. Anchorage AK 99515
     latitude: 61.099378
     longitude: -149.852341
     phone: (907) 317-9635
@@ -1740,7 +1648,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 4519 46 Ave, Lacombe, AB T4L 0G9, Canada
-    mailing_address: 4519 - 46th Ave. Lacombe AB T4L 9G9
     latitude: 52.455562
     longitude: -113.727334
     phone: (403) 789-9035
@@ -1756,7 +1663,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 302 St Paul Ave SE, Orange City, IA 51041
-    mailing_address: 302 St. Paul Ave. SE Orange City IA 51041
     latitude: 43.003618
     longitude: -96.038038
     phone: (712) 737-8749
@@ -1772,7 +1678,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 10681 Park Place, St John, IN 46373
-    mailing_address: P.O. Box 37 Saint John IN 46373
     latitude: 41.425142
     longitude: -87.44051
     phone: (708) 935-6283
@@ -1788,7 +1693,6 @@ churches:
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 66 Port Street Brantford Ontario
-    mailing_address: 66 Port St. Brantford ON N3S 1Y4
     latitude: 43.131345
     longitude: -80.258531
     phone: (905) 818-3018
@@ -1804,7 +1708,6 @@ churches:
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 77 Glancaster Rd, Ancaster, ON L9B 2Y3, Canada
-    mailing_address: 77 Glancaster Rd. Ancaster ON L9G 3K9
     latitude: 43.208567
     longitude: -79.926742
     phone: (905) 574-5527
@@ -1820,7 +1723,6 @@ churches:
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 4189 Stanley Ave, Niagara Falls, ON L2E 4Z2, Canada
-    mailing_address: 4189 Stanley Ave. Niagara Falls ON L2E 4Z2
     latitude: 43.112821
     longitude: -79.086458
     phone: (905) 348-7424
@@ -1836,7 +1738,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 2485 300th St, Rock Valley, IA 51247
-    mailing_address: 2485 300th St. Rock Valley IA 51247
     latitude: 43.216871
     longitude: -96.296402
     phone: (712) 476-6050
@@ -1852,7 +1753,6 @@ churches:
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 2607 Concession Rd 4, Bowmanville, ON L1C 3K6, Canada
-    mailing_address: P.O. Box 321 Bowmanville ON L1C 3L1
     latitude: 43.953659
     longitude: -78.704373
     phone: (905) 263-8333
@@ -1868,7 +1768,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 26860 Seco Canyon Rd, Santa Clarita, CA 91350
-    mailing_address: 25876 The Old Road, 126 Santa Clarita CA 91381
     latitude: 34.435204
     longitude: -118.531425
     phone: (661) 434-1842
@@ -1884,7 +1783,6 @@ churches:
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 744 N Main Ave, Sioux Center, IA 51250
-    mailing_address: 744 N. Main Ave. Sioux Center IA 51250
     latitude: 43.085426
     longitude: -96.175282
     phone: (712) 722-1965
@@ -1900,7 +1798,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 62 Lamoreaux Dr NE, Comstock Park, MI 49321
-    mailing_address: P.O. Box 132 Comstock Park MI 49321
     latitude: 43.035767
     longitude: -85.668256
     phone: (616) 929-9170
@@ -1916,7 +1813,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 17400 60 Ave, Surrey, BC V3S 1T8, Canada
-    mailing_address: 17400 60th Ave. Surrey BC V3S 1T8
     latitude: 49.111266
     longitude: -122.740457
     phone: (604) 574-1929
@@ -1932,7 +1828,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 4619 56 Ave, Taber, AB T1G 1G8, Canada
-    mailing_address: P.O. Box 4902, STN MAIN Taber AB T1G 2E1
     latitude: 49.792518
     longitude: -112.157381
     phone: (825) 967-7057
@@ -1962,7 +1857,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 2220 Hancock Bridge Pkwy, Cape Coral, FL 33990
-    mailing_address: 2220 Hancock Bridge Pkwy. Cape Coral FL 33990
     latitude: 26.652336
     longitude: -81.926664
     phone: (239) 574-1424
@@ -1978,7 +1872,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 7350 Kalamazoo Ave SE, Caledonia, MI 49316
-    mailing_address: 7350 Kalamazoo Ave. SE Caledonia MI 49316
     latitude: 42.831749
     longitude: -85.622146
     phone: (616) 554-5763
@@ -1994,7 +1887,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 1092 Alberta Way, Concord, CA 94521
-    mailing_address: P.O. Box 3120 Walnut Creek CA 94598
     latitude: 37.946888
     longitude: -121.968463
     phone: (925) 639-5313
@@ -2010,7 +1902,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 1100 40 Ave N, Lethbridge, AB T1H 6B7, Canada
-    mailing_address: 1100 - 40th Ave. North Lethbridge AB T1H 6B7
     latitude: 49.737348
     longitude: -112.827897
     phone: (403) 327-6434
@@ -2054,7 +1945,6 @@ churches:
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 1191 New Glasgow Rd, Ebenezer, PE C1E 0T2, Canada
-    mailing_address: 29 Donald Dr. Charlottetown PE C1E 1Z5
     latitude: 46.358924
     longitude: -63.272652
     phone: (902) 629-1755
@@ -2070,7 +1960,6 @@ churches:
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 1750 Sheller Rd, Sunnyside, WA 98944
-    mailing_address: "PMB #216, 633 Yakima Valley Hwy Sunnyside WA 98944"
     latitude: 46.331444
     longitude: -119.99794
     phone: (509) 728-5008
@@ -2086,7 +1975,6 @@ churches:
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 23 King's Highway 130, Thunder Bay, ON P7K 0B2, Canada
-    mailing_address: P.O. Box 32012 Thunder Bay ON P7E 0A1
     latitude: 48.379225
     longitude: -89.417035
     phone: (807) 939-1916 (unattended, at church building)
@@ -2115,7 +2003,6 @@ churches:
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 78 Chrisman Ave, Ventura, CA 93001
-    mailing_address: P.O. Box 7725 Ventura CA 93006
     latitude: 34.278729
     longitude: -119.277522
     phone: (805) 535-5502
@@ -2131,7 +2018,6 @@ churches:
     denomination: URCNA
     presbytery: Michigan
     worship_address: 1941 Randall Ave NW, Grand Rapids, MI 49534
-    mailing_address: 1941 Randall NW Grand Rapids MI 49534
     latitude: 43.000418
     longitude: -85.769241
     phone: (616) 453-2960
@@ -2147,7 +2033,6 @@ churches:
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 74082 Wellandport Rd, Wellandport, ON L0R 2J0, Canada
-    mailing_address: 74082 Wellandport Rd. Wellandport ON L0R 2J0
     latitude: 42.995952
     longitude: -79.481148
     phone: (905) 386-0737
@@ -2163,7 +2048,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 31 Rollstone Ave, West Sayville, NY 11796
-    mailing_address: 31 Rollstone Ave. West Sayville NY 11796
     latitude: 40.729268
     longitude: -73.09733
     phone: (631) 589-9281
@@ -2179,7 +2063,6 @@ churches:
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 752 Hollander Rd, New Holland, PA 17557
-    mailing_address: 752 Hollander Rd. New Holland PA 17557
     latitude: 40.073891
     longitude: -76.106543
     phone: (717) 354-9642
@@ -2195,7 +2078,6 @@ churches:
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 1238 Old Hwy 8, Sheffield, ON L0R 1Z0, Canada
-    mailing_address: 1238 Old Hwy 8 Sheffield ON L0R 1Z0
     latitude: 43.324475
     longitude: -80.203135
     phone: (519) 624-9416

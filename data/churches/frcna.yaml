@@ -6,7 +6,6 @@ churches:
     name: Monarch Free Reformed Church
     denomination: FRCNA
     worship_address: AB-3A, Monarch, AB T0L 1M0, Canada
-    mailing_address: P.O. Box 10 Monarch AB T0L 1M0
     latitude: 49.801218
     longitude: -113.109915
     phone: (403) 381-7770
@@ -21,7 +20,6 @@ churches:
     name: Mitchell Free Reformed Church
     denomination: FRCNA
     worship_address: 6011 26 Line, West Perth, ON N0K 1N0, Canada
-    mailing_address: 26 Line Mitchell ON N0K 1N0
     latitude: 43.42092
     longitude: -81.238407
     phone: (519) 348-8322
@@ -36,7 +34,6 @@ churches:
     name: Chilliwack Free Reformed Church
     denomination: FRCNA
     worship_address: 45471 Yale Rd, Chilliwack, BC V2R 3Z8, Canada
-    mailing_address: 45471 Yake Rd. Chiliwack BC V2R 4H3
     latitude: 49.148485
     longitude: -121.965881
     phone: (604) 795-2855
@@ -50,7 +47,6 @@ churches:
     name: Blackfalds Free Reformed Church
     denomination: FRCNA
     worship_address: 4707 Broadway Ave, Blackfalds, AB T0M 0J0, Canada
-    mailing_address: 4707 Broadway Ave. Blackfalds AB T0M 0J0
     latitude: 52.376919
     longitude: -113.795159
     phone: (403) 885-4780
@@ -77,7 +73,6 @@ churches:
     name: Picture Butte Free Reformed Church
     denomination: FRCNA
     worship_address: 112 4 St S, Picture Butte, AB T0K 1V0, Canada
-    mailing_address: 253 Weirs Lane Dundas ON L9H 5E1
     latitude: 49.874566
     longitude: -112.780265
     phone: (905) 628-8933
@@ -91,7 +86,6 @@ churches:
     name: Abbotsford Free Reformed Church
     denomination: FRCNA
     worship_address: 3366 Mount Lehman Rd, Abbotsford, BC V2T 5S1, Canada
-    mailing_address: 3366 Mt. Lehman Rd. Abbotsford BC V4X 2M9
     latitude: 49.06346
     longitude: -122.38038
     phone: (778) 982-9102
@@ -106,7 +100,6 @@ churches:
     name: Bornholm Free Reformed Church
     denomination: FRCNA
     worship_address: 6082 Perth County Line 44, Mitchell, ON N0K 1N0, Canada
-    mailing_address: 6082 Perth County Line 44 Mitchell ON N0K 1N0
     latitude: 43.534306
     longitude: -81.14858
     phone: (519) 619-1970
@@ -121,7 +114,6 @@ churches:
     name: Calgary Free Reformed Church
     denomination: FRCNA
     worship_address: 2419 54 Ave SW, Calgary, AB T3E 1M3, Canada
-    mailing_address: 2419 54th Ave. SE Calgary AB T3E 1M2
     latitude: 51.004759
     longitude: -114.116042
     phone: (403) 259-6591
@@ -136,7 +128,6 @@ churches:
     name: Grand Rapids Free Reformed Church
     denomination: FRCNA
     worship_address: 950 Ball Ave NE, Grand Rapids, MI 49503
-    mailing_address: 950 Ball Ave. NE Grand Rapids MI 40503
     latitude: 42.980491
     longitude: -85.629293
     phone: (616) 456-8473
@@ -151,7 +142,6 @@ churches:
     name: Langley Free Reformed Church
     denomination: FRCNA
     worship_address: 20757 80 Ave, Langley Twp, BC V2Y 2A6, Canada
-    mailing_address: 20757 - 80th Ave. Langley BC V2Y 1X6
     latitude: 49.148472
     longitude: -122.646942
     phone: (604) 888-0316
@@ -166,7 +156,6 @@ churches:
     name: Oxford Free Reformed Church
     denomination: FRCNA
     worship_address: 284799 Pleasant Valley Rd, Norwich, ON N0J 1P0, Canada
-    mailing_address: P.O. Box 837 Norwich ON N0J 1P0
     latitude: 42.956542
     longitude: -80.706735
     phone: (519) 290-1968
@@ -180,7 +169,6 @@ churches:
     name: Pompton Plains Free Reformed Church
     denomination: FRCNA
     worship_address: 160 West Pkwy, Pompton Plains, NJ 07444
-    mailing_address: 160 West Pkwy Pompton Plains NJ 0 7444
     latitude: 40.969924
     longitude: -74.309616
     phone: (973) 248-8500
@@ -195,7 +183,6 @@ churches:
     name: Brantford Free Reformed Church
     denomination: FRCNA
     worship_address: 17 Patterson Ave, Brantford, ON N3S 6W8, Canada
-    mailing_address: 17 Patterson Ave. Brantford ON N3S 6W8
     latitude: 43.144735
     longitude: -80.230748
     phone: (519) 752-9019
@@ -224,7 +211,6 @@ churches:
     name: Chatham Free Reformed Church
     denomination: FRCNA
     worship_address: 159 Gregory Dr E, Chatham, ON N7L 5J1, Canada
-    mailing_address: P.O. Box 844 Chatham ON N7M 5L1
     latitude: 42.429962
     longitude: -82.204751
     phone: (519) 354-3100
@@ -239,7 +225,6 @@ churches:
     name: London Free Reformed Church
     denomination: FRCNA
     worship_address: 1274 Tote Rd, London, ON N6K 2K0, Canada
-    mailing_address: 1274 Tote Rd. London ON N6K 2K0
     latitude: 42.958393
     longitude: -81.370936
     phone: (226) 927-8627
@@ -254,7 +239,6 @@ churches:
     name: Hamilton Free Reformed Church
     denomination: FRCNA
     worship_address: 1114 Old Mohawk Rd, West Mountain, ON L9G 3K9, Canada
-    mailing_address: 1114 Old Mohawk Rd. Ancaster ON L9G 3K9
     latitude: 43.231733
     longitude: -79.939482
     phone: (289) 426-1630
@@ -269,7 +253,6 @@ churches:
     name: St. George Free Reformed Church
     denomination: FRCNA
     worship_address: 9 Beverly St E, St George, ON N0E 1N0, Canada
-    mailing_address: P.O. Box 534 St. George ON N0E 1N0
     latitude: 43.245876
     longitude: -80.252356
     phone: (519) 448-4747
@@ -284,7 +267,6 @@ churches:
     name: St. Thomas Free Reformed Church
     denomination: FRCNA
     worship_address: 145 St George St, St Thomas, ON N5P 2M3, Canada
-    mailing_address: 145 St. George St. St. Thomas ON N5P 2M3
     latitude: 42.791118
     longitude: -81.203704
     phone: (519) 631-6800
@@ -299,7 +281,6 @@ churches:
     name: Vineland Free Reformed Church
     denomination: FRCNA
     worship_address: 3685 King St, Vineland, ON L0R 2C0, Canada
-    mailing_address: 3685 King St. Vineland ON L0R 2C0
     latitude: 43.156529
     longitude: -79.408177
     phone: (905) 562-4521
@@ -326,7 +307,6 @@ churches:
     name: Fenwick Free Reformed Church
     denomination: FRCNA
     worship_address: 1075 Boyle Rd, Fenwick, ON L0S 1C0, Canada
-    mailing_address: P.O. Box 383 Fenwick ON L0S 1C0
     latitude: 43.022033
     longitude: -79.410635
     phone: (905) 386-1134

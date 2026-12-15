@@ -401,7 +401,7 @@ export async function geocodeChurches({
   for (const c of allChurches) {
     if (targetDenoms && !targetDenoms.has(c.denomination.toUpperCase())) continue;
     if (!all && c.latitude != null && c.longitude != null) continue;
-    const addr = sanitizeMapAddress(c.worship_address) || sanitizeMapAddress(c.mailing_address);
+    const addr = sanitizeMapAddress(c.worship_address);
     if (!addr) continue;
     candidates.push({ church: c, address: addr, parts: splitUsAddress(addr) });
   }
@@ -491,7 +491,7 @@ export async function recheckVerifyAddressCoords({
         ? { latitude: Number(church.latitude), longitude: Number(church.longitude) }
         : null
     );
-    const addr = sanitizeMapAddress(church.worship_address) || sanitizeMapAddress(church.mailing_address);
+    const addr = sanitizeMapAddress(church.worship_address);
     targets.push({ church, oldCoord, address: addr, parts: addr ? splitUsAddress(addr) : null });
   }
   if (limit != null && limit > 0) targets = targets.slice(0, limit);

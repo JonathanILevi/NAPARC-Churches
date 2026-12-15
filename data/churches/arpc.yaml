@@ -203,9 +203,11 @@ churches:
   - id: arpc-bethel-arp-church-al-36766
     name: Bethel ARP Church
     denomination: ARPC
-    worship_address: PO Box 170, Oak Hill, AL, 36766
-    latitude: 31.921853
-    longitude: -87.083014
+    worship_address: 10755 AL-10, Pine Apple, AL 36768
+    latitude: 31.920173
+    longitude: -87.078863
+    google_place_id: ChIJ51QRCwDHj4gR5PMIkqs2zl4
+    google_maps_url: https://maps.google.com/?cid=6831457795284988900&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
