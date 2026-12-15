@@ -1,6 +1,6 @@
 # NAPARC Churches
 
-[NAPARC Churches Map on Google Maps](https://www.google.com/maps/d/u/2/edit?mid=1C3Jj36XUxttsqe3AH8PoIhRmwxSStj0&usp=sharing)
+[NAPARC Churches Map on Google Maps](https://www.google.com/maps/d/u/2/edit?mid=1EWy3yt1aqqZnbSdG5c6CELuIS4V_irY&usp=sharing)
 
 A directory and map dataset for congregations belonging to [NAPARC](https://www.naparc.org/) (North American Presbyterian and Reformed Council) member denominations.
 
