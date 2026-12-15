@@ -97,11 +97,18 @@ export function hexToKmlColor(colorHex = '#1976D2', alpha = 'ff') {
 }
 
 const AFFINITY_PAIRS = [
-  ['CanRC', 'AmerRC'],
   ['FRCNA', 'HRC'],
   ['KAPC', 'KPCA'],
   ['PresRC', 'ERQ'],
 ];
+
+const LAYER_DISPLAY_NAMES = {
+  CanRC: 'CanRC / AmerRC',
+};
+
+function displayDenomAcronym(c) {
+  return c.denomination === 'CanRC' && /american reformed/i.test(c.name || '') ? 'AmerRC' : c.denomination;
+}
 
 function mergeTwoLayers(a, b) {
   return {
@@ -133,20 +140,21 @@ export function partitionLayers(
 
   const layers = [];
   for (const denom of [...byDenom.keys()].sort()) {
+    const displayName = LAYER_DISPLAY_NAMES[denom] || denom;
     const group = byDenom.get(denom).sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
     if (group.length > maxPerLayer) {
       chunk(group).forEach((part, idx) => {
         const first = (part[0].name[0] || 'A').toUpperCase();
         const last = (part.at(-1).name[0] || 'Z').toUpperCase();
         layers.push({
-          name: `${denom} (${first}-${last})`,
+          name: `${displayName} (${first}-${last})`,
           slug: `${denom.toLowerCase()}_part${idx + 1}`,
           denoms: [denom],
           churches: part,
         });
       });
     } else {
-      layers.push({ name: denom, slug: denom.toLowerCase(), denoms: [denom], churches: group });
+      layers.push({ name: displayName, slug: denom.toLowerCase(), denoms: [denom], churches: group });
     }
   }
 
@@ -271,7 +279,7 @@ export function exportAll({ includeAddressOnly = true, repoRoot = undefined } = 
     const mailingDiffers = c.mailing_address && c.mailing_address !== addr ? c.mailing_address : '';
     const extFields = [
       ['Denomination', denomMap[c.denomination]?.name || c.denomination],
-      ['Denom Acronym', c.denomination],
+      ['Denom Acronym', displayDenomAcronym(c)],
       ['Classis/Presbytery', c.presbytery],
       ['Address', addr],
       ['Mailing Address', mailingDiffers],
@@ -341,7 +349,7 @@ export function exportAll({ includeAddressOnly = true, repoRoot = undefined } = 
     const rows = [
       MY_MAPS_COLUMNS.map(csvCell).join(','),
       ...layer.churches.map((c) =>
-        [c.name, c.denomination, c._mapAddress ?? bestAddress(c), c.website || '', formatDetails(c)].map(csvCell).join(',')
+        [c.name, displayDenomAcronym(c), c._mapAddress ?? bestAddress(c), c.website || '', formatDetails(c)].map(csvCell).join(',')
       ),
     ];
     const outPath = path.join(paths.myMapsCsvDir, `${layer.slug}.csv`);

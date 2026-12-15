@@ -40,18 +40,11 @@ denominations:
     directory_url: https://www.reformedpresbyterian.org/congregations/list
     website: https://www.reformedpresbyterian.org/
   - acronym: CanRC
-    name: Canadian Reformed Churches
+    name: Canadian and American Reformed Churches
     member_type: naparc
     color_hex: "#BDBDBD"
     directory_url: https://canrc.org/churches
     website: https://canrc.org/
-  - acronym: AmerRC
-    name: American Reformed Churches
-    member_type: affiliated
-    color_hex: "#757575"
-    directory_url: https://www.americanreformedchurches.org/
-    website: https://www.americanreformedchurches.org/
-    notes: Affiliated sister federation.
   - acronym: RCUS
     name: Reformed Church in the United States
     member_type: naparc

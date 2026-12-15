@@ -1,10 +1,10 @@
 # Church Directory Data
 
-Human-readable canonical records and machine-readable history for [NAPARC](https://www.naparc.org/) and affiliated congregations.
+Human-readable and machine-compiled records of [NAPARC](https://www.naparc.org/) congregations.
 
 ## Files
 
-- `denominations.yaml` — Registry of all 13 official NAPARC denominations (`ARPC`, `CanRC`, `ERQ`, `FRCNA`, `HRC`, `KAPC`, `KPCA`, `OPC`, `PCA`, `PresRC`, `RCUS`, `RPCNA`, `URCNA`) plus `AmerRC`, including map pin colors (`#RRGGBB`) and official directory URLs.
+- `denominations.yaml` — Registry of all 13 official NAPARC denominations (`ARPC`, `CanRC`, `ERQ`, `FRCNA`, `HRC`, `KAPC`, `KPCA`, `OPC`, `PCA`, `PresRC`, `RCUS`, `RPCNA`, `URCNA`), including map pin colors and official directory URLs.
 - `churches/<denom>.yaml` — One YAML file per denomination, sorted stably by `id`.
 - `changelog.jsonl` — Append-only JSON Lines log of every approved change, used to generate [../CHANGELOG.md](../CHANGELOG.md).
 - `staged/` — Temporary pending updates waiting for review (gitignored).

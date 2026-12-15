@@ -50,7 +50,7 @@ test('computeStagedChanges, reject, apply, and changelog logging', () =>
   }));
 
 test('partitionLayers preserves separate denomination layers up to 10, sorts largest first, and merges smartly', () => {
-  const denoms = ['PCA', 'OPC', 'ARPC', 'URCNA', 'RPCNA', 'CanRC', 'AmerRC', 'RCUS', 'FRCNA', 'HRC', 'PresRC'];
+  const denoms = ['PCA', 'OPC', 'ARPC', 'URCNA', 'RPCNA', 'CanRC', 'RCUS', 'FRCNA', 'HRC', 'PresRC', 'ERQ'];
   const sample = [
     ...denoms.map((d, i) => ({ id: `${d}-${i}`, name: `${d} Church`, denomination: d, status: 'active' })),
     { id: 'pca-extra-1', name: 'PCA Extra 1', denomination: 'PCA', status: 'active' },
@@ -60,7 +60,8 @@ test('partitionLayers preserves separate denomination layers up to 10, sorts lar
   assert.equal(layers.length, 10);
   assert.equal(layers[0].name, 'PCA');
   assert.equal(layers[0].churches.length, 3);
-  assert.ok(layers.some((l) => l.name === 'CanRC / AmerRC' && l.churches.length === 2));
+  assert.ok(layers.some((l) => l.name === 'CanRC / AmerRC' && l.churches.length === 1));
+  assert.ok(layers.some((l) => l.name === 'FRCNA / HRC' && l.churches.length === 2));
   assert.ok(layers.some((l) => l.name === 'OPC'));
 });
 
@@ -99,9 +100,13 @@ test('exportAll respects Google My Maps limits, excludes unmappable churches, an
     }));
     saveChurches('PCA', pca, tmp);
     saveChurches('OPC', opc, tmp);
+    saveChurches('CanRC', [
+      { id: 'canrc-1', name: 'Lynden American Reformed Church', denomination: 'CanRC', worship_address: '8868 Northwood Rd, Lynden, WA', latitude: 48.96, longitude: -122.4, status: 'active' },
+      { id: 'canrc-2', name: 'Abbotsford Canadian Reformed Church', denomination: 'CanRC', worship_address: '33947 King Rd, Abbotsford, BC', latitude: 49.03, longitude: -122.28, status: 'active' },
+    ], tmp);
 
     const res = exportAll({ repoRoot: tmp });
-    assert.equal(res.layers.length, 3);
+    assert.equal(res.layers.length, 4);
     assert.ok(res.layers.length <= MY_MAPS_LIMITS.layers);
 
     let totalCsvRows = 0;
@@ -111,7 +116,7 @@ test('exportAll respects Google My Maps limits, excludes unmappable churches, an
       assert.ok(lines.length - 1 <= MY_MAPS_LIMITS.rowsPerLayer);
       totalCsvRows += lines.length - 1;
     }
-    assert.equal(totalCsvRows, 2300);
+    assert.equal(totalCsvRows, 2302);
     assert.ok(totalCsvRows * MY_MAPS_COLUMNS.length <= MY_MAPS_LIMITS.cells);
 
     const $tpl = cheerio.load(fs.readFileSync(res.templateKml, 'utf8'), { xmlMode: true });
@@ -129,7 +134,7 @@ test('exportAll respects Google My Maps limits, excludes unmappable churches, an
       batchPlacemarks += count;
     }
     assert.equal(batchFolders, res.layers.length);
-    assert.equal(batchPlacemarks, 2300);
+    assert.equal(batchPlacemarks, 2302);
 
     assert.equal(res.myMapsKmls.length, res.layers.length);
     let totalKmlPlacemarks = 0;
@@ -141,14 +146,21 @@ test('exportAll respects Google My Maps limits, excludes unmappable churches, an
       assert.ok($kml('Placemark ExtendedData Data[name="Denomination"]').length === count);
       assert.ok($kml('Placemark ExtendedData Data[name="Denom Acronym"]').length === count);
       assert.ok($kml('Placemark ExtendedData Data[name="Address"]').length === count);
+      if (kmlPath.endsWith('canrc.kml')) {
+        assert.equal($kml('Document > name').text(), 'CanRC / AmerRC');
+        const acronyms = $kml('Placemark ExtendedData Data[name="Denom Acronym"] value').map((_, el) => $kml(el).text()).get();
+        assert.deepEqual(acronyms.sort(), ['AmerRC', 'CanRC']);
+        const colors = new Set($kml('Placemark Style IconStyle color').map((_, el) => $kml(el).text()).get());
+        assert.deepEqual([...colors], ['ffbdbdbd']);
+      }
       totalKmlPlacemarks += count;
     }
-    assert.equal(totalKmlPlacemarks, 2300);
+    assert.equal(totalKmlPlacemarks, 2302);
 
     assert.equal(res.skipped.length, 2);
     assert.equal(fs.existsSync(res.skippedCsv), true);
     const geo = JSON.parse(fs.readFileSync(res.geojson, 'utf8'));
-    assert.equal(geo.features.length, 2302);
+    assert.equal(geo.features.length, 2304);
   }));
 
 test('custom per-denomination scrapers and mocked fetch website checker', async () =>
