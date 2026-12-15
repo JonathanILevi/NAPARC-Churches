@@ -1,5 +1,5 @@
 # KAPC congregations (0 total)
-# Missing from legacy KML export. Run `npm --prefix tools run sync -- KAPC` to populate from official directory.
+# Run `npm run sync -- KAPC` (or pass `--html-file`) from tools/ to populate.
 
 denomination: KAPC
 churches: []

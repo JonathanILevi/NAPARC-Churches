@@ -1,111 +1,148 @@
-# HRC congregations (11 total)
+# HRC congregations (12 total)
 
 denomination: HRC
 churches:
-  - id: hrc-florida-reformed-fellowship-bradenton-fl
-    name: Florida Reformed Fellowship
+  - id: hrc-bradenton-florida-heritage-reformed-congregation-palmetto-fl-34221
+    name: Bradenton, Florida Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 1306 Manatee Ave. W Bradenton FL 34205
-    mailing_address: 1306 Manatee Ave. W Bradenton FL 34205
-    phone: (616) 608-5466
+    worship_address: 415 49th St E, Palmetto, FL 34221
+    latitude: 27.557952
+    longitude: -82.559826
+    phone: 616-608-5464
     email: makelderman@gmail.com
+    website: https://www.mukhanyo.ac.za/
     status: active
-    source: kml_import
-  - id: hrc-grace-reformed-christian-church-harrison-ar
-    name: Grace Reformed Christian Church
+    source: directory_sync:hrc
+    last_verified: 2026-12-15
+  - id: hrc-bradford-ontario-heritage-reformed-congregation-bradford-ontario
+    name: Bradford, Ontario Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 6911 US-62 Harrison AR 72601
-    mailing_address: 6911 US-62 Harrison AR 72601
-    phone: (870) 280-9218
-    email: terreth.klaver@gmail.com
-    website: https://www.thereformedchurch.net/
+    worship_address: Bradford, Ontario
+    latitude: 44.117126
+    longitude: -79.556013
+    phone: 905-539-4510
+    email: overbeek610@gmail.com
+    website: https://www.mukhanyo.ac.za/
     status: active
-    source: kml_import
-  - id: hrc-heritage-reformed-church-of-chilliwack-chilliwack-bc
-    name: Heritage Reformed Church of Chilliwack
+    source: directory_sync:hrc
+    last_verified: 2026-12-15
+  - id: hrc-burgessville-ontario-heritage-reformed-congregation-burgessville-ontario
+    name: Burgessville, Ontario Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 46336 First Ave. Chilliwack BC V2P 1W7
-    mailing_address: 46336 First Ave. Chilliwack BC V2P 1W7
-    phone: (604) 794-7109
-    email: jimbeeke@shaw.ca
-    website: https://www.chilliwackhrc.com/
+    worship_address: Burgessville, Ontario
+    latitude: 43.023787
+    longitude: -80.653369
+    phone: 519-424-3066
+    email: clerk@hnrc.ca
+    website: https://www.mukhanyo.ac.za/
     status: active
-    source: kml_import
-  - id: hrc-heritage-reformed-church-of-newmarket-newmarket-on
-    name: Heritage Reformed Church of Newmarket
+    source: directory_sync:hrc
+    last_verified: 2026-12-15
+  - id: hrc-chilliwack-british-columbia-heritage-reformed-congregation-chilliwack-britis
+    name: Chilliwack, British Columbia Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 55 Forhan Ave. Newmarket ON L3Y 8X6
-    phone: (905) 539-4510
-    email: pastor@heritagereformedgta.org
-    website: https://www.heritagereformedgta.org/
+    worship_address: Chilliwack, British Columbia
+    latitude: 49.170979
+    longitude: -121.95255
+    phone: 604-798-7114
+    email: clerkhrcchwk@gmail.com
+    website: https://www.mukhanyo.ac.za/
     status: active
-    source: kml_import
-  - id: hrc-heritage-reformed-church-of-plymouth-plymouth-wi
-    name: Heritage Reformed Church of Plymouth
+    source: directory_sync:hrc
+    last_verified: 2026-12-15
+  - id: hrc-conway-arkansas-heritage-reformed-congregation-conway-ar-72032
+    name: Conway, Arkansas Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 1419 Roberts Place Plymouth WI 53073
-    mailing_address: 1419 Roberts Place Plymouth WI 53073
-    phone: (920) 894-2394
-    email: mngplants@tcei.com
-    website: https://plymouthhrc.com/
+    worship_address: 701 Garland St, Conway, AR 72032
+    latitude: 35.093535
+    longitude: -92.434583
+    phone: 501-314-2591
+    email: pastor.lipsy@gmail.com
+    website: https://www.mukhanyo.ac.za/
     status: active
-    source: kml_import
-  - id: hrc-heritage-reformed-congregation-of-burgessville-burgessville-on
-    name: Heritage Reformed Congregation of Burgessville
+    source: directory_sync:hrc
+    last_verified: 2026-12-15
+  - id: hrc-grand-rapids-michigan-heritage-reformed-congregation-grand-rapids-mi-49503
+    name: Grand Rapids, Michigan Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 685 Main Street South Burgessville ON N0J 1Ck0
-    mailing_address: P.O. Box 105 Burgessville ON N0J 1C0
-    phone: (519) 424-1331
-    email: pastors@heritagereformed.church
-    website: https://hnrc.ca/index.php
-    status: active
-    source: kml_import
-  - id: hrc-heritage-reformed-congregation-of-grand-rapids-grand-rapids-mi
-    name: Heritage Reformed Congregation of Grand Rapids
-    denomination: HRC
-    worship_address: 540 Crescent St. NE Grand Rapids MI 49503
-    mailing_address: 540 Crescent St. NE Grand Rapids MI 49503
+    worship_address: 540 Crescent St NE, Grand Rapids, MI 49503
+    latitude: 42.968823
+    longitude: -85.655946
     phone: (616) 427-1996
     email: admin@hrcgr.org
-    website: https://heritagereformedgr.org/#
+    website: https://www.mukhanyo.ac.za/
     status: active
-    source: kml_import
-  - id: hrc-heritage-reformed-congregation-of-hull-hull-ia
-    name: Heritage Reformed Congregation of Hull
+    source: directory_sync:hrc
+    last_verified: 2026-12-15
+  - id: hrc-harrison-arkansas-heritage-reformed-congregation-harrison-arkansas-72601
+    name: Harrison, Arkansas Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 1204 3rd St. Hull IA 51239
-    mailing_address: 1204 3rd St. Hull IA 51239
-    phone: (712) 451-9302
-    email: belshout@gmail.com
-    website: https://heritagereformed.com/locations/heritage-reformed-congregation-of-hull/
+    worship_address: 6911 Highway 62 East, Harrison, Arkansas 72601
+    latitude: 36.207517
+    longitude: -93.007195
+    phone: 870-280-9218
+    email: terreth.klaver@gmail.com
+    website: https://www.mukhanyo.ac.za/
     status: active
-    source: kml_import
-  - id: hrc-heritage-reformed-congregation-of-jordan-jordan-on
-    name: Heritage Reformed Congregation of Jordan
+    source: directory_sync:hrc
+    last_verified: 2026-12-15
+  - id: hrc-hull-iowa-heritage-reformed-congregation-hull-iowa-51239
+    name: Hull, Iowa Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 4171 Fifteenth St. Jordan ON L0R 1S0
-    mailing_address: 4171 Fifteenth St. Jordan ON L0R 1S0
-    phone: (905) 892-6391
-    email: arie.dehaan@dehaanhomes.ca
-    website: http://www.hrcj.org/?content=links&title=links
+    worship_address: 1204 3rd St, Hull, Iowa 51239
+    latitude: 43.190616
+    longitude: -96.130759
+    phone: 712-439-1630
+    email: Johnz@zomertrucks.com
+    website: https://www.mukhanyo.ac.za/
     status: active
-    source: kml_import
-  - id: hrc-heritage-reformed-congregation-of-new-jersey-kinnelon-nj
-    name: Heritage Reformed Congregation of New Jersey
+    source: directory_sync:hrc
+    last_verified: 2026-12-15
+  - id: hrc-jordan-ontario-heritage-reformed-congregation-jordan-ontario-l0r-1s0
+    name: Jordan, Ontario Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 129 Boonton Ave. Kinnelon NJ 0 7405
-    mailing_address: 129 Boonton Ave. Kinnelon NJ 0 7405
-    phone: (973) 907-7485
+    worship_address: 4171 Fifteenth St., Jordan, Ontario L0R 1S0
+    latitude: 43.136777
+    longitude: -79.348374
+    phone: 905-892-6391
+    email: hrcjordanclerk@gmail.com
+    website: https://www.mukhanyo.ac.za/
+    status: active
+    source: directory_sync:hrc
+    last_verified: 2026-12-15
+  - id: hrc-kinnelon-new-jersey-heritage-reformed-congregation-kinnelon-new-jersey
+    name: Kinnelon, New Jersey Heritage Reformed Congregation
+    denomination: HRC
+    worship_address: Kinnelon, New Jersey
+    latitude: 41.001764
+    longitude: -74.367096
+    phone: (616) 264-2193
     email: welcome@hrcnj.org
-    website: https://www.hrcnj.org/
+    website: https://www.mukhanyo.ac.za/
     status: active
-    source: kml_import
-  - id: hrc-hope-reformed-church-of-tillsonburg-mt-elgin-on
-    name: Hope Reformed Church of Tillsonburg
+    source: directory_sync:hrc
+    last_verified: 2026-12-15
+  - id: hrc-plymouth-wisconsin-heritage-reformed-congregation-plymouth-wisconsin-53073
+    name: Plymouth, Wisconsin Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 333182 Plank Line Mt. Elgin ON N0J 1N0
-    phone: (226) 884-7405
-    email: hopereformed.tillsonburg@gmail.com
-    website: https://www.hopereformedtillsonburg.com/
+    worship_address: 1419 Roberts Place, Plymouth, Wisconsin 53073
+    latitude: 43.745842
+    longitude: -87.963261
+    phone: 920-894-2394
+    email: mngplants@tcei.com
+    website: https://www.mukhanyo.ac.za/
     status: active
-    source: kml_import
+    source: directory_sync:hrc
+    last_verified: 2026-12-15
+  - id: hrc-tillsonburg-ontario-heritage-reformed-congregation-tillsonburg-ontario
+    name: Tillsonburg, Ontario Heritage Reformed Congregation
+    denomination: HRC
+    worship_address: Tillsonburg, Ontario
+    latitude: 42.859494
+    longitude: -80.726501
+    phone: (226) 231-8619
+    email: clerk@hopereformedtillsonburg.com
+    website: https://www.mukhanyo.ac.za/
+    status: active
+    source: directory_sync:hrc
+    last_verified: 2026-12-15

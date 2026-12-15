@@ -1,5 +1,1110 @@
-# KPCA congregations (0 total)
-# Missing from legacy KML export. Run `npm --prefix tools run sync -- KPCA` to populate from official directory.
+# KPCA congregations (158 total)
 
 denomination: KPCA
-churches: []
+churches:
+  - id: kpca-21
+    name: 21세기 세계선교센타
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-a
+    name: A 국 선교
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-all-nations-church-of-maryland
+    name: 메릴랜드 열방교회 (All Nations Church of Maryland)
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-atlanta-grace-of-god-church
+    name: 애틀랜타 하은교회 Atlanta Grace of God Church
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-austin-love-church
+    name: 어스틴 사랑의 교회 Austin Love Church
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-beautiful-korean-presbyterian
+    name: 아름다운 장로교회 Beautiful (Korean) Presbyterian
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-c
+    name: C 국가
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-central-korean-presbyterian
+    name: 골스보로 중앙장로교회 Central Korean Presbyterian
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-central-philadelphia-church
+    name: 필라델피아 중앙 교회 Central Philadelphia Church
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-charlotte-harmony-church
+    name: 샬롯 하모니교회 Charlotte Harmony Church
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church
+    name: 수도 노회 노회원
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-10
+    name: 오하이오 월브리지 열방교회(박흥배목사)
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-11
+    name: 동부노회 노회원
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-12
+    name: 북서 노회원 목회자
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-13
+    name: 타일렌드
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-14
+    name: 일본
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-15
+    name: 파라과이
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-16
+    name: 연변과기대
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-17
+    name: 아마존 삼국경신학교
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-18
+    name: 아리젠티나
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-19
+    name: 평신도선교사
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-2
+    name: 남미 노회원
+    denomination: KPCA
+    presbytery: 남미
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-20
+    name: 인도네시아 선교사
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-21
+    name: 선교사
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-22
+    name: 미육군 군목
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-23
+    name: 에반겔리아 복음대학교
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-24
+    name: 재미고려신학/동부
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-25
+    name: 중남부 노회원목사
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-26
+    name: 케리 사랑의 교회
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-27
+    name: 임마누엘 장로교회
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-28
+    name: 스코키 한인 교회
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-29
+    name: 샬롯 드림 교회
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-3
+    name: 새생명 비전교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-30
+    name: 로녹 한인장로교회
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-31
+    name: 로고스 장로교회
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-32
+    name: 에버그린 장로 교회(구 늘푸른교회)
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-33
+    name: 알칸사 제일 장로교회
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-34
+    name: 염광장로교회
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-35
+    name: 중부노회 노회원 목사
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-36
+    name: 거룩한 빛 교회
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-37
+    name: 케티 한인장로교회
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-38
+    name: 맨하탄 한인교회
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-39
+    name: 나사 한인 장로교회
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-4
+    name: 브라질 빌라델비아 교회
+    denomination: KPCA
+    presbytery: 남미
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-40
+    name: 덴버 소망교회
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-41
+    name: 과테말라 하비스트 교회
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-42
+    name: 휴스턴 한빛교회
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-43
+    name: 맥알렌 참사랑교회
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-44
+    name: 십자가의 교회
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-45
+    name: 서중노회 소속목사
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-46
+    name: 주손길 장로 교회
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-47
+    name: 새크라멘토 벧엘 장로교회
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-48
+    name: 이웃사랑 교회
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-49
+    name: 산호세 한인장로교회
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-5
+    name: 주사랑교회
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-50
+    name: 산호세새생명교회
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-51
+    name: 노스베이장로교회
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-52
+    name: 서부노회 소속 목사
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-53
+    name: 오렌지 카운티 샬롬 교회
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-54
+    name: 사모하는 교회
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-55
+    name: 대은 교회
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-56
+    name: 하늘 꿈 교회
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-57
+    name: 노엘장로교회
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-58
+    name: 씨애틀 행복한 교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-59
+    name: 롱뷰한인교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-6
+    name: 국 선교사
+    denomination: KPCA
+    presbytery: 선교사/기관
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-60
+    name: 벤쿠버 말씀 교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-61
+    name: 삼일 한인장로교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-62
+    name: 셀렘 한인교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-63
+    name: 야키마 사랑의 교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-64
+    name: 에드몬톤 갈보리장로교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-65
+    name: 유진 장로교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-66
+    name: 웨스트민스터 장로교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-67
+    name: 북서 노회 소속 노회원 목사
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-68
+    name: 훼드럴웨이 중앙장로교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-69
+    name: 트라이시티 제일한인교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-7
+    name: 달라스 인카운터 교회
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-70
+    name: 타코마 벧엘교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-71
+    name: 올림피아 은광교회
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-72
+    name: 미주 제일 장로교회
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-73
+    name: 능력교회
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-74
+    name: 그리니치 한인교회
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-75
+    name: 뉴저지 제일 한인교회
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-76
+    name: 멕시코 주님의 교회(원주민 교회)
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-77
+    name: 새비전교회
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-78
+    name: 워싱톤 복음장로교회
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-79
+    name: 델라웨어 사랑의교회
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-8
+    name: 솔트레이크 장로교회
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-80
+    name: 필라델피아 제일 장로교회
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-81
+    name: 델라웨어 영원한 교회
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-82
+    name: 빛과 소금 교회
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-83
+    name: 겨자씨 교회
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-84
+    name: 초대 교회
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-9
+    name: 손창호 목사 주소볌경
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-church-of-service-delaware
+    name: 섬김의 교회 Church of Service Delaware
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-corona-calvary-korean-presby
+    name: 코로나 갈보리장로교회 Corona Calvary Korean Presby
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-danville-korean
+    name: 덴빌 큰마음바른교회 Danville Korean
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-dream-presbyterian-ch
+    name: 베이커스필드 드림장로교회 Dream Presbyterian Ch
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-elim-presbyterian-church
+    name: 엘림 교회 Elim Presbyterian Church
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-evergreen-community-chu
+    name: 몽고메리 늘푸른 장로교회 Evergreen Community Chu
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-evergreen-presbyteria
+    name: 늘푸른 교회 Evergreen Presbyteria
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-everlasting-praise-church
+    name: 늘찬양교회 Everlasting Praise Church
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-federal-way-first-presb
+    name: 훼드럴웨이 제일장로교회 Federal Way First Presb
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-fresno
+    name: 프레즈노 참빛교회 Fresno
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-fundacion-amazonia-casa-hogar-promesa-corea-peru
+    name: FUNDACION AMAZONIA CASA HOGAR PROMESA COREA PERU
+    denomination: KPCA
+    presbytery: 남미
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-garden-presbyterian-church
+    name: 가든 교회 Garden Presbyterian Church
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-glory-california-south-church
+    name: 글로리 가주남교회 Glory California South Church
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-grace-of-cross-church-in-birmingham
+    name: 십자가 은혜교회 Grace of Cross Church in Birmingham
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-hanmaum-presbyterian-church
+    name: 한마음 교회 Hanmaum Presbyterian Church
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-hong-kong-presbyterian-elim-church
+    name: 홍콩 엘림교회 Hong Kong Presbyterian Elim Church
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-hosanna-peace-church
+    name: 호산나 평화교회 Hosanna Peace Church
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-iglesia-evangelica-presbiteriana-de-un
+    name: 한빛 교회 Iglesia Evangelica Presbiteriana de Un
+    denomination: KPCA
+    presbytery: 남미
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-iglesia-evangelica-presbiteriana-reform
+    name: 임마누엘 교회 Iglesia Evangelica Presbiteriana Reform
+    denomination: KPCA
+    presbytery: 남미
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-igreja-presbiteriana-amor-ete
+    name: 영원한 예수사랑 교회 Igreja Presbiteriana Amor Ete
+    denomination: KPCA
+    presbytery: 남미
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-jesurun-presbyterian-church
+    name: 여수룬 장로교회 Jesurun Presbyterian Church
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-joyful-church
+    name: 조이플 교회 Joyful Church
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-korean-american-presbyt
+    name: 클리블랜드 한미장로교회 Korean-American Presbyt
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-korean-communit
+    name: 오클랜드 우리 교회 Korean Communit
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-korean-kirkland-central-church
+    name: 커크랜드 중앙교회 Korean Kirkland Central Church
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-kwang-sung-presbyterian-chur
+    name: 하와이 광성장로교회 Kwang Sung Presbyterian Chur
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-monterrey-chambit-chur
+    name: 몬테레이 참빛주안에교회 Monterrey Chambit Chur
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-morning-dew-presbyterian-church
+    name: 새벽이슬 교회 Morning Dew Presbyterian Church
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-nazazim-church
+    name: 낮아짐 교회 Nazazim Church
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-new-covenant-reformed-presbyterian-church
+    name: 새언약 교회 New Covenant Reformed Presbyterian Church
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-orange-county-calva
+    name: 오렌지 카운티 갈보리교회 Orange County Calva
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-our-beautiful-church
+    name: 아름다운 우리교회 Our Beautiful Church
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-pistos-korean-presbyterian-chur
+    name: 피스토스 장로 교회 Pistos Korean Presbyterian Chur
+    denomination: KPCA
+    presbytery: 서중
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-river-of-life-church
+    name: 생명의 강 교회 River of Life Church
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-rohthem-presbyterian-church
+    name: 로뎀장로교회 Rohthem Presbyterian Church
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-saeroun-korean-presbyter
+    name: 아리조나 새로운 교회 Saeroun Korean Presbyter
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-san-diego-sammu
+    name: 샌디에고 샘물교회 San Diego Sammu
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-sarasota-korean-presbyte
+    name: 사라소타 한인장로 교회 Sarasota Korean Presbyte
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-scranton-korean-church
+    name: 스크랜턴 한인교회 Scranton Korean church
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-se-me-hahn-presbyterian-chu
+    name: 세미한 교회 Se Me Hahn Presbyterian Chu
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-seminario-tres-fronteiras
+    name: 아마존 삼국경 신학교 Seminario Tres Fronteiras
+    denomination: KPCA
+    presbytery: 남미
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-sheepfold-church
+    name: 양우리 교회 Sheepfold Church
+    denomination: KPCA
+    presbytery: 서부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-sung-eun-presbyterian-church
+    name: 성은 장로 교회 Sung Eun Presbyterian Church
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-the-antioch-presbyterian-c
+    name: 뉴져지 안디옥 장로교회 The Antioch Presbyterian C
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-the-beautiful-church-of-maryland
+    name: 아름다운 교회 The Beautiful Church of Maryland
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-the-disciples-church-of-arkansas
+    name: 알칸사 제자들 교회 The Disciples Church of Arkansas
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-the-first-korean-presbyteria
+    name: 워터루 제일장로교회 The First Korean Presbyteria
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-the-first-peniel-presbyterian
+    name: 브니엘 제일장로교회 The First Peniel Presbyterian
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-the-korean-presbyterian-chu
+    name: 라그랜지 한인교회 The Korean Presbyterian Chu
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-the-korean-presbyterian-churc
+    name: 유타 제일장로교회 The Korean Presbyterian churc
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-the-korean-trinity-presbyterian
+    name: 토론토 삼일교회 The Korean Trinity Presbyterian
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-the-lord-s-church-of-mi
+    name: 미네소타 주님의 교회 The Lord's Church of Mi
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-the-lord-s-presbyterian-church
+    name: 주님의 교회 The Lord's Presbyterian Church
+    denomination: KPCA
+    presbytery: 중남부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-the-richmond-sarang-presbyt
+    name: 리치몬드 사랑의 교회 The Richmond Sarang Presbyt
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-tree-of-life-korean-presbyterian-churc
+    name: 생명나무 교회 Tree of Life Korean Presbyterian Churc
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-trinity-presbyterian-church
+    name: 트리니티장로교회 Trinity Presbyterian Church
+    denomination: KPCA
+    presbytery: 북서
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-tulsa-church-of-the-lord
+    name: 털사 주님의 교회 Tulsa Church of the Lord
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-valley-korean-prebyterian-church
+    name: 벨리 장로교회 Valley Korean Prebyterian Church
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-warminster-bible-presbyterian-church
+    name: 워민스터 교회 Warminster Bible Presbyterian Church
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-washingt
+    name: 워싱톤 몽골리안교회 Washingt
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-winchester-korean-pr
+    name: 윈체스터장로교회 Winchester Korean Pr
+    denomination: KPCA
+    presbytery: 수도
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-worldwide-disciple-presby
+    name: 세계로제자교회 Worldwide Disciple Presby
+    denomination: KPCA
+    presbytery: 중부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-yae-rim-presbyterian-church
+    name: 예림 장로 교회 Yae Rim Presbyterian Church
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15
+  - id: kpca-yeyang-presbyterian-church
+    name: 예양장로교회 Yeyang Presbyterian Church( 구 스태
+    denomination: KPCA
+    presbytery: 동부
+    status: active
+    source: directory_sync:kpca
+    last_verified: 2026-12-15

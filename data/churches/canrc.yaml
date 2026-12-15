@@ -1,658 +1,959 @@
-# CanRC congregations (64 total)
+# CanRC congregations (70 total)
 
 denomination: CanRC
 churches:
   - id: canrc-abbotsford-canadian-reformed-church-abbotsford-bc
     name: Abbotsford Canadian Reformed Church
     denomination: CanRC
-    presbytery: Pacific East
-    worship_address: 33947 King Rd. Abbotsford BC V2S 7M7
-    mailing_address: 33947 King Rd. Abbotsford BC V2S 7M7
+    presbytery: Classis Pacific East
+    worship_address: 33947 King Road Abbotsford, British Columbia Canada V2S 7M7
+    mailing_address: 33947 King Road Abbotsford, British Columbia Canada V2S 7M7
+    latitude: 49.0314
+    longitude: -122.284
     email: clerk@abbotsfordchurch.com
-    website: https://abbotsfordchurch.com/
+    website: http://www.abbotsfordchurch.com
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-aldergrove-canadian-reformed-church-aldergrove-bc
     name: Aldergrove Canadian Reformed Church
     denomination: CanRC
-    presbytery: Pacific East
-    worship_address: 26655-24th Ave. Aldergrove BC V4W 2Y2
-    mailing_address: 26655-24th Ave. Aldergrove BC V4W 2Y2
-    website: https://aldergrovechurch.com/
+    presbytery: Classis Pacific East
+    worship_address: 26655 - 24th Ave Aldergrove, British Columbia Canada V4W2Y2
+    mailing_address: Box 809 Aldergrove, BC Canada V4W 2V1
+    latitude: 49.0463
+    longitude: -122.485
+    website: http://www.aldergrovechurch.com/
     status: active
-    source: kml_import
-  - id: canrc-ambassador-canadian-reformed-church-niverville-mb
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-ambassador-canadian-reformed-church-116-3-ave-s-niverville-manitoba-canada
     name: Ambassador Canadian Reformed Church
     denomination: CanRC
-    presbytery: Manitoba
-    worship_address: 116 3rd Ave S Niverville MB R0A 0A1
-    mailing_address: 116 3rd Ave S Niverville MB R0A 0A1
-    email: james.victor.zekveld@gmail.com
-    website: https://www.ambassador-canrc.org/
+    presbytery: Classis Manitoba
+    worship_address: "116 3 Ave S Niverville, Manitoba Canada R0A 0A1 Church Phone: 204-408-3466"
+    latitude: 49.602825
+    longitude: -97.042103
+    email: pastor.ambassador@gmail.com
+    website: https://www.youtube.com/@ambassadorchurch2273
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-ancaster-canadian-reformed-church-ancaster-on
     name: Ancaster Canadian Reformed Church
     denomination: CanRC
-    presbytery: Ontario West
-    worship_address: 575 Shaver Rd. Ancaster ON L9G 3K9
-    mailing_address: 575 Shaver Rd. Box 2, Comp. 9 Ancaster ON L9G 3K9
+    presbytery: Classis Ontario West
+    worship_address: 575 Shaver Road Ancaster, Ontario Canada L9G 3K9
+    mailing_address: 575 Shaver Road, Box 2, Comp. 9 Ancaster, Ontario Canada L9G 3K9
+    latitude: 43.1953
+    longitude: -80.0116
     phone: (905) 304-1114
     email: clerk@ancasterchurch.on.ca
-    website: https://ancasterchurch.on.ca/
+    website: https://ancasterchurch.on.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-arthur-canadian-reformed-church-arthur-on
     name: Arthur Canadian Reformed Church
     denomination: CanRC
-    presbytery: Northern Ontario
-    worship_address: 149 Frederick St. E Arthur ON N0G 1A0
-    mailing_address: P.O. Box 183 Arthur ON N0G 1A0
+    presbytery: Classis Northern Ontario
+    worship_address: St. Andrew's Presbyterian Church 149 Frederick St E Arthur, Ontario Canada N0G 1A0 We meet within the
+      St. Andrew's Presbyterian Church.
+    mailing_address: PO Box 183 Arthur, Ontario Canada N0G 1A0
+    latitude: 43.834044
+    longitude: -80.536001
     email: arthurcanrefclerk@gmail.com
-    website: https://arthurchurch.ca/
+    website: https://arthurchurch.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-attercliffe-canadian-reformed-church-dunnville-on
     name: Attercliffe Canadian Reformed Church
     denomination: CanRC
-    presbytery: Niagara
-    worship_address: 85950 Canborough Rd. Attercliffe ON N1A 2W1
-    mailing_address: 85950 Canborough Rd. Attercliffe ON N1A 2W1
+    presbytery: Classis Niagara
+    worship_address: 85950 Canborough Road Attercliffe, Ontario Canada
+    mailing_address: 85948 Canborough Rd Dunnville, Ontario Canada N1A 2W1
+    latitude: 42.9925
+    longitude: -79.5697
     email: attercliffecanrchomemission@gmail.com
-    website: https://www.attercliffechurch.com/
+    website: http://www.attercliffechurch.com
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-barrhead-canadian-reformed-church-barrhead-ab
     name: Barrhead Canadian Reformed Church
     denomination: CanRC
-    presbytery: Alberta
-    worship_address: 6105 43 St. Barrhead AB T7N 1J8
-    mailing_address: P.O. Box 4746 Barrhead AB T7N 1A6
+    presbytery: Classis Alberta
+    worship_address: 6105 43 Street Barrhead, Alberta Canada
+    mailing_address: PO Box 4746 Barrhead, Alberta Canada T7N 1A6
+    latitude: 54.1309
+    longitude: -114.389
     email: clerkbarrheadcanrc@gmail.com
-    website: https://barrheadcanrc.ca/
+    website: https://barrheadcanrc.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-bethel-canadian-reformed-church-richmond-hill-on
     name: Bethel Canadian Reformed Church
     denomination: CanRC
-    presbytery: Central Ontario
-    worship_address: 11251 Bayview Ave. Richmond ON L4S 1L8
-    mailing_address: 11251 Bayview Ave. Richmond ON L4S 1L8
+    presbytery: Classis Central Ontario
+    worship_address: Bethel Canadian Reformed Church 11251 Bayview Ave Richmond Hill, Ontario Canada L4S 1L8
+    mailing_address: 11251 Bayview Ave Richmond Hill, Ontario Canada L4S 1L8
+    latitude: 43.9053
+    longitude: -79.4227
     phone: (905) 884-3298
     email: clerk@toronto.canrc.org
-    website: http://bethelchurch.ca/
+    website: http://bethelchurch.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-blessings-christian-church-hamilton-on
     name: Blessings Christian Church
     denomination: CanRC
-    presbytery: Central Ontario
-    worship_address: 115 Stanley Ave. Hamilton ON L8P 2L5
-    mailing_address: P.O. Box 79539,1119 Fennell Ave. Hamilton ON L8T 1S2
+    presbytery: Classis Central Ontario
+    worship_address: Stanley Avenue Baptist Church 115 Stanley Avenue Hamilton, Ontario Canada L8P 2L5
+    mailing_address: 115 Stanley Ave Hamilton, Ontario Canada L8P 2L5
+    latitude: 43.2511
+    longitude: -79.8889
     phone: (905) 912-0458
     email: info@blessingshamilton.ca
-    website: https://blessingshamilton.ca/
+    website: http://blessingshamilton.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-calgary-canadian-reformed-church-calgary-ab
     name: Calgary Canadian Reformed Church
     denomination: CanRC
-    presbytery: Alberta
-    worship_address: 18 Hart Estates Blvd. Calgary AB T1X 0L3
-    mailing_address: 18 Hart Estates Blvd. Calgary AB T1X 0L3
+    presbytery: Classis Alberta
+    worship_address: 18 Hart Estates Boulevard NE Calgary, Alberta Canada T1X 0L3
+    mailing_address: 18 Hart Estates Boulevard NE Calgary, Alberta Canada T1X 0L3
+    latitude: 51.058
+    longitude: -113.867
     phone: (403) 477-1352
     email: clerk@calgarycanrc.com
-    website: https://calgarycanrc.com/
+    website: http://www.calgarycanrc.com/
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-canadian-reformed-church-for-owen-sound-owen-sound-on
-    name: Canadian Reformed Church for Owen Sound
+    name: Owen Sound Canadian Reformed Church
     denomination: CanRC
-    presbytery: Northern Ontario
-    worship_address: 177551 Concession 5 Owen Sound ON N4K 5N3
-    mailing_address: P.O. Box 304 Owen Sound ON N4K 5P5
-    website: https://oschurch.ca/
+    presbytery: Classis Northern Ontario
+    worship_address: 177551 Concession 5 Owen Sound, Ontario Canada N4K 5N5 County Road 18, 5km west of Rockford
+    mailing_address: PO Box 304 Owen Sound, Ontario Canada N4K 5P5
+    latitude: 44.5158
+    longitude: -80.9794
+    email: owensound.canadianreformed@gmail.com
+    website: https://oschurch.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-canadian-reformed-church-of-carman-east-carman-mb
     name: Canadian Reformed Church of Carman East
     denomination: CanRC
-    presbytery: Manitoba
-    worship_address: 112-4th Ave SE and 3rd SE Carman MB R0G 0J0
-    mailing_address: P.O. Box 164 Carman MB R0G 0J0
+    presbytery: Classis Manitoba
+    worship_address: 112-4th Ave SE and 3rd St SE Carman, Manitoba Canada
+    mailing_address: PO Box 164 Carman, Manitoba Canada R0G 0J0
+    latitude: 49.5025
+    longitude: -97.9962
     email: carmaneastclerk@gmail.com
     website: http://www.carmaneastreformed.com/
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-canadian-reformed-church-of-carman-west-carman-mb
     name: Canadian Reformed Church of Carman West
     denomination: CanRC
-    presbytery: Manitoba
-    worship_address: 210-4th Ave NW Carman MB R0G 0J0
-    mailing_address: P.O. Box 2009 Carman MB R0G 0J0
+    presbytery: Classis Manitoba
+    worship_address: 210-4th Avenue N.W Carman, Manitoba Canada
+    mailing_address: Box 2009 Carman, Manitoba Canada R0G 0J0
+    latitude: 49.5138
+    longitude: -98.0128
     phone: (204) 745-6927
     website: http://www.carmanwestreformed.com/
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-canadian-reformed-church-of-coaldale-coaldale-ab
-    name: Canadian Reformed Church of Coaldale
+    name: Coaldale Canadian Reformed Church
     denomination: CanRC
-    presbytery: Alberta
-    worship_address: 2705-21st Ave. Coaldale AB T1M 0C1
-    mailing_address: P.O. Box 1254 Coaldale AB T1M 1N7
+    presbytery: Classis Alberta
+    worship_address: 2705 - 21st Avenue Coaldale, Alberta Canada T1M 0C1
+    mailing_address: "Box 1254 Coaldale, Alberta Canada T1M 1N7 Church Phone: 403-345-3055"
+    latitude: 49.7243
+    longitude: -112.639
     phone: (403) 345-3055
-    website: https://coaldalecanrc.com/
+    website: http://coaldalecanrc.com
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-canadian-reformed-church-of-elora-elora-on
     name: Canadian Reformed Church of Elora
     denomination: CanRC
-    presbytery: Northern Ontario
-    worship_address: 6674 Wellington Rd. 7 Elora ON N0B 1S0
-    mailing_address: 6674 Wellington Rd. 7 Elora ON N0B 1S0
+    presbytery: Classis Northern Ontario
+    worship_address: 6674 Wellington Road 7 Elora, Ontario Canada N0B 1S0 Located just north of Salem.
+    mailing_address: 6674 Wellington Road 7 Elora, Ontario Canada N0B 1S0
+    latitude: 43.694
+    longitude: -80.4525
     phone: (519) 846-2262
     email: clerk@elorachurch.com
-    website: https://elorachurch.com/
+    website: https://elorachurch.com
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-canadian-reformed-church-of-fergus-north-fergus-on
-    name: Canadian Reformed Church of Fergus North
+    name: Fergus North Canadian Reformed Church
     denomination: CanRC
-    presbytery: Northern Ontario
-    worship_address: 6534 First Line Fergus ON N1M 2W4
-    mailing_address: 6534 First Line Fergus ON N1M 2W4
+    presbytery: Classis Northern Ontario
+    worship_address: 6534 First Line Fergus, Ontario Canada N1M 2W4
+    mailing_address: 6534 First Line Fergus, Ontario Canada N1M 2W4
+    latitude: 43.7328
+    longitude: -80.3824
     email: clerkoffergusnorth@gmail.com
-    website: https://fergusnorth.ca/
+    website: https://fergusnorth.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-chilliwack-canadian-reformed-church-chilliwack-bc
     name: Chilliwack Canadian Reformed Church
     denomination: CanRC
-    presbytery: Pacific East
-    worship_address: 49370 Chilliwack Central Rd. Chilliwack BC V2P 6H4
-    mailing_address: P.O. Box 238 Chilliwack BC V2P 6J1
-    website: https://canadianreformedchurchchilliwack.org/
+    presbytery: Classis Pacific East
+    worship_address: 49379 Chilliwack Central Road Chilliwack, British Columbia Canada V2P 6H4
+    mailing_address: PO Box 238 Chilliwack, British Columbia Canada V2P 6J1 Minister Rev. Ben Schoof Minister News Rev.
+      Schoof accepts call to Chilliwack December 20, 2021 Chilliwack calls Rev. Ben Schoof November 24, 2021 Rev.
+      Veurink declines calls to Houston and Chilliwack September 1, 2021 Chilliwack CanRC calls Rev. Gerard Veurink July
+      20, 2021 Rev. Hendrik Alkema declines call to Chilliwack March 4, 2021 Chilliwack calls Rev. Hendrik Alkema
+      February 3, 2021 Rev. Joe Poppe declines call to Chilliwack July 11, 2020 Chilliwack calls Rev. Joe Poppe June 13,
+      2020 Rev. Louwerse declines call to Chilliwack November 21, 2019 Chilliwack calls Rev. John Louwerse October 21,
+      2019 Candidate Dr. Jeff Temple accepts call to Hamilton (Providence) July 1, 2019 Candidate Dr. Jeff Temple called
+      by Chilliwack May 28, 2019 Rev. Rolf den Hollander declines the call to Chilliwack March 25, 2019 Rev. Rodney
+      Vermeulen declines the call to Chilliwack December 24, 2018 Chilliwack calls Rev. Rodney Vermeulen December 5,
+      2018 Lord's Supper date change September 27, 2018 Rev Pol accepts the call to Mundijong FRCA January 9, 2018 Rev
+      Pol declines the call to St Albert December 13, 2017 Lord's Supper date change December 2, 2017 Mundijong FRCA
+      calls Rev Pol December 2, 2017 St Albert calls Rev Pol November 21, 2017 Ordination Examination Sustained
+      September 15, 2012 Call Accepted July 5, 2012 Call Extended June 14, 2012 Call Declined March 8, 2012 Call
+      Extended February 8, 2012 Call Declined October 24, 2011 Call Extended October 3, 2011 var churches =
+      [{"name":"Chilliwack Canadian Reformed
+      Church","slug":"chilliwack","worship_latitude":"49.16170000","worship_longitude":"-121.85800000"}] Beliefs Worship
+      Study Publications Missions Organizations Government History Unity © 2026 Committee for the Canadian Reformed
+      Website. Website by Church Social and Compass Creative.
+    latitude: 49.1617
+    longitude: -121.858
+    website: https://canadianreformedchurchchilliwack.org
     status: active
-    source: kml_import
-  - id: canrc-cloverdale-canadian-reformed-church-cloverdale-bc
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-cloverdale-canadian-reformed-church-17473-60-ave-surrey-british-columbia-c
     name: Cloverdale Canadian Reformed Church
     denomination: CanRC
-    presbytery: Pacific West
-    worship_address: 17473-60 Ave. Cloversale BC V3S 1T8
-    mailing_address: "P.O. Box 34051, Clover Square Village, 17790 #10 Hwy Surrrey BC V3S 4P5"
-    phone: (604) 574-5723
-    email: pastor@cloverdalecanrc.org
-    website: https://cloverdalecanrc.org/
+    presbytery: Classis Pacific West
+    worship_address: 17473 60 Ave. Surrey, British Columbia Canada V3S 1T9
+    mailing_address: PO Box 34051 RPO CLOVERSQUARE Surrey, British Columbia Canada V3S 8C4
+    latitude: 49.1115
+    longitude: -122.739
+    email: clerk@cloverdalecanrc.org
+    website: https://www.youtube.com/channel/UCsMmvWnilLvLH_zOy4PtJww/
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-cornerstone-canadian-reformed-church-hamilton-on
     name: Cornerstone Canadian Reformed Church
     denomination: CanRC
-    presbytery: Ontario West
-    worship_address: 353 Stone Church Rd. E Hamilton ON L9B 1B1
-    mailing_address: P.O. Box 99025 RPO Heritage Green Stoney Creek ON L8J 2P7
+    presbytery: Classis Ontario West
+    worship_address: 353 Stone Church Road E. Hamilton, Ontario Canada L9B 1B1
+    mailing_address: PO Box 99025, RPO Heritage Green Stoney Creek, Ontario Canada L8J 2P7
+    latitude: 43.2073
+    longitude: -79.8743
     phone: (905) 383-6192
     email: clerk@cornerstonehamilton.ca
     website: https://cornerstonehamilton.ca/
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-covenant-canadian-reformed-church-grimsby-on
     name: Covenant Canadian Reformed Church
     denomination: CanRC
-    presbytery: Niagara
-    worship_address: 480 Woolverton Rd. Grimsby ON L3M 4E7
-    mailing_address: P.O. Box 641 Smithville ON L0R 2A0
+    presbytery: Classis Niagara
+    worship_address: 480 Woolverton Rd Grassie, Ontario Canada L3M 4E7
+    mailing_address: P.O. Box 641 Smithville, Ontario Canada L0R 2A0
+    latitude: 43.157
+    longitude: -79.615
     email: clerk@grassiechurch.ca
-    website: https://grassiechurch.ca/
+    website: https://grassiechurch.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-devon-canadian-reformed-church-edmonton-ab
     name: Devon Canadian Reformed Church
     denomination: CanRC
-    presbytery: Alberta
-    worship_address: 5280 Edgemont Blvd. NW Edmonton AB T6M 2P6
-    mailing_address: P.O. Box 9014 Devon RPO Southport AB T9G 0A7
+    presbytery: Classis Alberta
+    worship_address: Immanuel Canadian Reformed Church 5280 Edgemont Blvd. NW Edmonton, Alberta Canada T6M 2P6
+    mailing_address: PO Box 9014 Devon RPO Southport, Alberta Canada T9G 0A7
+    latitude: 53.46814
+    longitude: -113.67926
     phone: (780) 444-5151
-    email: contact@devoncanrc.ca
-    website: https://devoncanrc.ca/#
+    email: clerk@devoncanrc.ca
+    website: http://devoncanrc.ca
     status: active
-    source: kml_import
-  - id: canrc-dunnville-canadia-reformed-church-dunnville-on
-    name: Dunnville Canadia Reformed Church
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-dunnville-east-canadian-reformed-church-dunnville-canadian-reformed-church
+    name: Dunnville East Canadian Reformed Church
     denomination: CanRC
-    presbytery: Niagara
-    worship_address: 109 Inman Rd. Dunnville ON N1A 2X1
-    mailing_address: P.O. Box 51 Dunnville ON N1A 2X1
-    phone: (289) 369-0589
-    website: http://www.dunnvillecanrc.org/
+    presbytery: Classis Niagara
+    worship_address: Dunnville Canadian Reformed Church 109 Inman Road Dunnville, Ontario Canada N1A 2X1
+    latitude: 42.9063
+    longitude: -79.5819
+    email: dunnvilleclerk@gmail.com
+    website: https://www.youtube.com/c/DunnvilleCanadianReformedChurch/live
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-dunnville-west-canadian-reformed-church-dunnville-canadian-reformed-church
+    name: Dunnville West Canadian Reformed Church
+    denomination: CanRC
+    presbytery: Classis Niagara
+    worship_address: Dunnville Canadian Reformed Church 109 Inman Road Dunnville, Ontario Canada N1A 2X1
+    mailing_address: Dunnville West Canadian Reformed Church 11 Thrush St Dunnville, Ontario Canada N1A 1X7
+    latitude: 42.9063
+    longitude: -79.5819
+    email: dunnvillewestclerk@gmail.com
+    website: https://www.youtube.com/channel/UCFQNRTyNg6FeldwDSwjhSDA
+    status: active
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-eben-ezer-canadia-reformed-church-chatham-on
-    name: Eben-Ezer Canadia Reformed Church
+    name: Eben-Ezer Canadian Reformed Church
     denomination: CanRC
-    presbytery: Ontario West
-    worship_address: 483 McNaughton Ave. East Chatham ON N7L 2H2
-    mailing_address: 483 McNaughton Ave. East Chatham ON N7L 2H2
+    presbytery: Classis Ontario West
+    worship_address: 483 McNaughton Avenue East Chatham, Ontario Canada N7L 2H2
+    mailing_address: 483 McNaughton Avenue East Chatham, Ontario Canada N7L 2H2
+    latitude: 42.427
+    longitude: -82.1824
     phone: (519) 352-1914
     email: ebenezerchatham@gmail.com
-    website: https://chatham-ebenezer.com/
+    website: https://chatham-ebenezer.com
     status: active
-    source: kml_import
-  - id: canrc-ebenezer-canadian-reformed-church-burlington-on
-    name: Ebenezer Canadian Reformed Church
-    denomination: CanRC
-    presbytery: Central Ontario
-    worship_address: 607 Dynes Rd. Burlington ON L7N 2V4
-    mailing_address: 607 Dynes Rd. Burlington ON L7N 2V4
-    phone: (905) 333-3555
-    email: info@burlingtonebenezer.ca
-    website: https://burlingtonebenezer.ca/
-    status: active
-    source: kml_import
-  - id: canrc-elm-creek-canadian-reformed-church-elm-creek-mc
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-elm-creek-canadian-reformed-church-elm-creek-canadian-reformed-church-101
     name: Elm Creek Canadian Reformed Church
     denomination: CanRC
-    presbytery: Manitoba
-    worship_address: 101 Church Ave. Elm Creek MB R0G 0N0
+    presbytery: Classis Manitoba
+    worship_address: Elm Creek Canadian Reformed Church 101 Church Ave Elm Creek, Manitoba Canada R0G 0N0
+    mailing_address: Box 279 Elm Creek, MB Canada R0G 0N0
+    latitude: 49.675754
+    longitude: -97.998743
     email: elmcreekclerk@gmail.com
+    website: https://elmcreekreformed.ca/
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-emmanuel-canadian-reformed-church-eramosa-on
     name: Emmanuel Canadian Reformed Church
     denomination: CanRC
-    presbytery: Northern Ontario
-    worship_address: 8037 Hwy 7 Eramosa ON N1H 6H8
-    mailing_address: 8037 Hwy 7 Eramosa ON N1H 6H8
+    presbytery: Classis Northern Ontario
+    worship_address: Emmanuel Canadian Reformed Church 8037 Hwy 7 East Guelph-Eramosa, Ontario Canada N1H 6H8
+    mailing_address: 8037 Hwy 7 East Guelph-Eramosa, Guelph-Eramosa Canada N1H 6H8
+    latitude: 43.5835
+    longitude: -80.1837
     phone: (519) 836-2270
     website: https://emmanuelguelph.ca/
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-fellowship-church-burlington-on
     name: Fellowship Church
     denomination: CanRC
-    presbytery: Central Ontario
-    worship_address: 664 Spring Gardens Road Burlington ON L7R 3X5
-    mailing_address: P.O. Box 91539 Roseland Plaza Burlington ON L7R 4L6
-    email: clerk@fellowshipchurch.ca
+    presbytery: Classis Central Ontario
+    worship_address: 3422 New Street Burlington, Ontario Canada L7N 1N3 Just a little west of Walker's Line, on south side of New Street
+    mailing_address: 3416 New Street Burlington, Ontario Canada L7N 1N3
+    latitude: 43.349331
+    longitude: -79.772336
+    email: info@fellowshipchurch.ca
     website: http://www.fellowshipchurch.ca/
     status: active
-    source: kml_import
-  - id: canrc-grace-canadian-reformed-church-brampton-on
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-grace-canadian-reformed-church-10301-creditview-road-brampton-ontario-cana
     name: Grace Canadian Reformed Church
     denomination: CanRC
-    presbytery: Northern Ontario
-    worship_address: 10301 Creditview Rd. Brampton ON L7A 0X3
-    mailing_address: 10301 Creditview Rd. Brampton ON L7A 0X3
-    phone: (905) 459-4511
-    email: clerk_brampton@canrc.org
-    website: https://gracealone.ca/
+    presbytery: Classis Northern Ontario
+    worship_address: 10301 Creditview Road Brampton, Ontario Canada L7A 0X3
+    mailing_address: 10301 Creditview Road Brampton, Ontario Canada L7A 0X3
+    latitude: 43.6818
+    longitude: -79.827
+    website: https://gracebrampton.ca/
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-grace-canadian-reformed-church-kerwood-on
     name: Grace Canadian Reformed Church
     denomination: CanRC
-    presbytery: Ontario West
-    worship_address: 27968 Kerwood Rd. Kerwood ON N0M 2B0
-    mailing_address: P.O. Box 276 Strathroy ON N7G 3J2
+    presbytery: Classis Ontario West
+    worship_address: 27968 Kerwood Road Kerwood, Ontario Canada N0M 2B0
+    mailing_address: P.O Box 276 Strathroy, Ontario Canada N7G 3J2
+    latitude: 42.9555
+    longitude: -81.7437
     phone: (519) 247-1106
-    email: clerk_kerwood@canrc.org
-    website: https://kerwoodchurch.ca/
+    email: janssens@brktel.on.ca
+    website: https://kerwoodchurch.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-grace-canadian-reformed-church-winnipeg-mb
     name: Grace Canadian Reformed Church
     denomination: CanRC
-    presbytery: Manitoba
-    worship_address: 730 Pandora Ave West Winnipeg MB R2C 1N1
-    mailing_address: P.O. Box 43021 RPO Kildonan Place Winnipg MB R2C 5G5
+    presbytery: Classis Manitoba
+    worship_address: 730 Pandora Ave West Winnipeg, Manitoba Canada R2C 1N1
+    mailing_address: P.O. Box 43021 RPO Kildonan Place Winnipeg, Manitoba Canada R2C 5G5
+    latitude: 49.8931
+    longitude: -97.0246
     phone: (204) 661-6970
-    website: https://gracecanrc.ca/
+    website: http://gracecanrc.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-grand-rapids-american-reformed-church-michigan-49316-located-on-the-corner
+    name: Grand Rapids American Reformed Church
+    denomination: CanRC
+    presbytery: Classis Ontario West
+    worship_address: 3169-68th Street S.E. Caledonia, Michigan 49316 Located on the corner of Hanna Lake Road and 68th
+      Street in Dutton, Michigan
+    mailing_address: 3169-68th Street S.E. Caledonia, Michigan United States 49316
+    latitude: 42.8412
+    longitude: -85.5856
+    website: https://churchsocial.com
+    status: active
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-grand-valley-canadian-reformed-church-grand-valley-on
     name: Grand Valley Canadian Reformed Church
     denomination: CanRC
-    presbytery: Northern Ontario
-    worship_address: 173354 County Road 25 Grand Valley ON L0N 1G0
+    presbytery: Classis Northern Ontario
+    worship_address: 173354 County Road 25 Grand Valley, Ontario Canada L9W 0L7
     mailing_address: 173354 County Road 25 Grand Valley ON L0N 1G0
-    website: https://www.grandvalley.church/
+    latitude: 43.899
+    longitude: -80.315
+    website: http://www.grandvalley.church/
     status: active
-    source: kml_import
-  - id: canrc-hope-canadian-reformed-church-of-neerlandia-neerlandia-ab
-    name: Hope Canadian Reformed Church of Neerlandia
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-hope-canadian-reformed-church-john-calvin-christian-school-gym-320-station
+    name: Hope Canadian Reformed Church
     denomination: CanRC
-    presbytery: Alberta
-    worship_address: 4705-50 Ave. Neerlandia AB T0G 1R0
-    mailing_address: P.O. Box 4694 Barrhead AB T7N 1A5
+    presbytery: Classis Niagara
+    worship_address: John Calvin Christian School (gym) 320 Station Street Smithville, Ontario Canada LOR 2A0
+    mailing_address: PO Box 867 Smithville, ON Canada L0R 2A0
+    latitude: 43.105158
+    longitude: -79.54247
+    website: https://churchsocial.com
+    status: active
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-hope-canadian-reformed-church-of-neerlandia-neerlandia-ab
+    name: Hope Canadian Reformed Church
+    denomination: CanRC
+    presbytery: Classis Alberta
+    worship_address: 3303 Township Road 611A County of Barrhead, Alberta Canada T7N 1A2
+    mailing_address: Site 10 Box 9 RR1 Barrhead, Alberta Canada T7N 1N2
+    latitude: 54.260532
+    longitude: -114.378067
     phone: (780) 674-4660
     email: clerkneerlandiasouthcanrc@gmail.com
-    website: https://hopeneerlandia.ca/
+    website: http://hopeneerlandia.ca/
     status: active
-    source: kml_import
-  - id: canrc-houston-canadian-reformed-church-houston-bc
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-houston-canadian-reformed-church-3797-equity-place-houston-british-columbi
     name: Houston Canadian Reformed Church
     denomination: CanRC
-    presbytery: Pacific West
-    worship_address: 3797 Equity Place Houston BC V0J 1Z2
-    mailing_address: P.O. Box 162 Houston BC V0J 1Z0
-    phone: (250) 845-2145
+    presbytery: Classis Pacific West
+    worship_address: 3797 Equity Place Houston, British Columbia Canada V0J 1Z2
+    mailing_address: 'PO Box 162 Houston, British Columbia Canada V0J 1Z0 Church Phone: (250) 845-2145 Minister Rev. Han Gil
+      Lee Minister News Rev. Han Gil Lee accepts call to Houston May 11, 2022 Houston calls Rev. Han Gil Lee April 6,
+      2022 Rev. Veurink declines calls to Houston and Chilliwack September 1, 2021 Houston calls Rev. Veurink June 30,
+      2021 Candidate Daniel Shin declines call to Houston November 16, 2020 Houston CanRC calls Candidate Daniel Shin
+      September 24, 2020 Rev. Ben Schoof declines call to Houston August 10, 2020 Houston calls Rev. Ben Schoof June 30,
+      2020 Rev. Carl Van Dam accepts call to Carman East October 28, 2019 Carman East calls Rev Carl Van Dam October 7,
+      2019 Call Accepted May 14, 2012 Call Extended April 23, 2012 Call Accepted December 19, 2011 Call Declined
+      December 28, 2010 var churches = [{"name":"Houston Canadian Reformed
+      Church","slug":"houston","worship_latitude":"54.39920000","worship_longitude":"-126.63300000"}] Beliefs Worship
+      Study Publications Missions Organizations Government History Unity © 2026 Committee for the Canadian Reformed
+      Website. Website by Church Social and Compass Creative.'
+    latitude: 54.3992
+    longitude: -126.633
+    website: https://churchsocial.com
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-immanuel-canadian-reformed-church-edmonton-ab
     name: Immanuel Canadian Reformed Church
     denomination: CanRC
-    presbytery: Alberta
-    worship_address: 5280 Edgemont Blvd. NW Edmonton AB T6M 2P6
-    mailing_address: 5280 Edgemont Blvd. NW Edmonton AB T6M 2P6
+    presbytery: Classis Alberta
+    worship_address: 5280 Edgemont Blvd. NW Edmonton, Alberta Canada T6M 2P6
+    mailing_address: 5280 Edgemont Blvd. NW Edmonton, Alberta Canada T6M 2P6
+    latitude: 53.46814
+    longitude: -113.67926
     phone: (780) 444-5151
     email: info@edmontonimmanuel.ca
-    website: https://www.edmontonimmanuel.ca/
+    website: http://www.edmontonimmanuel.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-jubilee-church-ottawa-on
     name: Jubilee Church
     denomination: CanRC
-    presbytery: Central Ontario
-    worship_address: 1061 Pinnecrest Rd. Ottawa ON K2B 6B7
-    mailing_address: 22 Sandhead Terrace Ottawa ON K2J 1L4
-    website: https://www.jubileechurch.ca/
+    presbytery: Classis Central Ontario
+    worship_address: 1061 Pinecrest Road Ottawa, Ontario Canada K2B 6B7
+    mailing_address: 22 Sandhead Terrace Ottawa, Ontario Canada K2J 1L4
+    latitude: 45.351282
+    longitude: -75.790688
+    website: http://www.jubileechurch.ca/
     status: active
-    source: kml_import
-  - id: canrc-living-light-canadian-reformed-church-grimsby-on
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-langley-canadian-reformed-church-langley-canadian-reformed-church-21804-52
+    name: Langley Canadian Reformed Church
+    denomination: CanRC
+    presbytery: Classis Pacific West
+    worship_address: Langley Canadian Reformed Church 21804 52nd Avenue Langley, British Columbia Canada V2Y 1L3
+    mailing_address: 21804 52nd Avenue Langley, British Columbia Canada V2Y 1L3
+    latitude: 49.0968
+    longitude: -122.619
+    email: office@langleycanrc.org
+    website: https://churchsocial.com
+    status: active
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-living-hope-canadian-reformed-church-bellstone-christian-school-6025-white
+    name: Living Hope Canadian Reformed Church
+    denomination: CanRC
+    presbytery: Classis Ontario West
+    worship_address: Bellstone Christian School 6025 White Church Road Mount Hope, Ontario Canada L0R 1W0 Parking is off
+      Nebo Road. The entrance used on Sundays is through the long parking lot at the back of the school near the gym.
+    mailing_address: PO Box 2052 Caledonia Stn Main Caledonia, Ontario Canada N3W 2G6
+    latitude: 43.13203
+    longitude: -79.865415
+    website: https://www.livinghopecaledonia.ca
+    status: active
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-living-light-canadian-reformed-church-beamsville-ontario
     name: Living Light Canadian Reformed Church
     denomination: CanRC
-    presbytery: Niagara
-    worship_address: 10 Mountain St. Grimsby ON L3M 3J6
-    mailing_address: P.O. Box 30031 East Main PO Gimsby ON L3M 0A3
-    email: clerk.grimsbycanrc@gmail.com
+    presbytery: Classis Niagara
+    worship_address: Living Light Canadian Reformed Church 10 Mountain Street Grimsby, Ontario Canada L3M 3J6 Effective
+      August 23, 2026, Living Light will be worshipping in the Vineyard Canadian Reformed Church, 4628 John Street,
+      Beamsville, Ontario.
+    mailing_address: PO Box 30031 East Main PO Grimsby, Ontario Canada L3M 0A3
+    latitude: 43.193251
+    longitude: -79.56311
+    website: https://livinglightgrimsby.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-living-water-canadian-reformed-church-guelph-on
-    name: Living Water Canadian Reformed Church
+    name: Living Word Canadian Reformed Church
     denomination: CanRC
-    presbytery: Northern Ontario
-    worship_address: 206 Victoria Rd N Guelph ON N1E 5H8
-    mailing_address: 206 Victoria Rd N Guelph ON N1E 5H8
+    presbytery: Classis Northern Ontario
+    worship_address: 206 Victoria Road North Guelph, Ontario Canada N1E 5H8
+    mailing_address: 206 Victoria Road North Guelph, Ontario Canada N1E 5H8
+    latitude: 43.566256
+    longitude: -80.244896
     website: http://livingwordguelph.ca/
     status: active
-    source: kml_import
-  - id: canrc-maranatha-canadian-reformed-church-of-gergus-fergus-on
-    name: Maranatha Canadian Reformed Church of Gergus
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-lynden-american-reformed-church-8868-northwood-road-lynden-washington-unit
+    name: Lynden American Reformed Church
     denomination: CanRC
-    presbytery: Northern Ontario
-    worship_address: 600 Belsyde Ave E Fergus ON N1M 3J4
-    mailing_address: 600 Belsyde Ave E Fergus ON N1M 3J4
-    website: https://maranathacanrcf.org/
+    presbytery: Classis Pacific East
+    worship_address: 8868 Northwood Road Lynden, Washington United States 98264
+    mailing_address: PO Box 455 Lynden, Washington United States 98264
+    latitude: 48.9605
+    longitude: -122.408
+    website: https://lyndenchurch.com
     status: active
-    source: kml_import
-  - id: canrc-maranatha-canadian-reformed-church-surrey-bc
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-maranatha-canadian-reformed-church-12300-92-ave-surrey-british-columbia-ca
     name: Maranatha Canadian Reformed Church
     denomination: CanRC
-    presbytery: Pacific West
-    worship_address: 12300 92 Ave Surrey BC V3V 1G4
-    mailing_address: 12300 92 Ave Surrey BC V3V 1G4
-    phone: (604) 584-2727
-    email: maranatha.homemission@gmail.com
-    website: https://maranatha-canrc.org/
+    presbytery: Classis Pacific West
+    worship_address: 12300-92 Ave Surrey, British Columbia Canada V3V 1G4
+    latitude: 49.1703
+    longitude: -122.882
+    website: https://canrc.org/news/843
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-maranatha-canadian-reformed-church-of-gergus-fergus-on
+    name: Maranatha Canadian Reformed Church
+    denomination: CanRC
+    presbytery: Classis Northern Ontario
+    worship_address: 600 Belsyde Ave E Fergus, Ontario Canada Minister Rev. John Ludwig Minister News Rev. John Ludwig
+      accepts the call to Fergus (Maranatha) November 30, 2022 Fergus (Maranatha) calls Rev. John Ludwig November 10,
+      2022 Rev. Gerard Veurink declines call to Fergus (Maranatha) June 23, 2022 Fergus (Maranatha) calls Rev. Gerard
+      Veurink June 2, 2022 Rev. Theo Wierenga accepts the call to Elora May 16, 2021 Press Release of Classis Northern
+      Ontario (Fergus Marantha) - September 21, 2017 September 22, 2017 Call Accepted & Call Declined October 20, 2013
+      Calls Extended September 12, 2013 Call Declined December 4, 2012 Call Extended November 13, 2012 New Worship Times
+      for Maranatha Church in Fergus December 29, 2011 var churches = [{"name":"Maranatha Canadian Reformed
+      Church","slug":"fergus-maranatha","worship_latitude":"43.70840000","worship_longitude":"-80.36010000"}] Beliefs
+      Worship Study Publications Missions Organizations Government History Unity © 2026 Committee for the Canadian
+      Reformed Website. Website by Church Social and Compass Creative.
+    mailing_address: 600 Belsyde Ave E Fergus ON N1M 3J4
+    latitude: 43.7084
+    longitude: -80.3601
+    website: https://maranathacanrcf.org
+    status: active
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-mercy-christian-church-hamilton-on
     name: Mercy Christian Church
     denomination: CanRC
-    presbytery: Central Ontario
-    worship_address: 260 Melvin Ave. Hamilton ON L8H 2K2
+    presbytery: Classis Central Ontario
+    worship_address: Guido de Brès Christian High School 350 Albright Road Hamilton, Ontario Canada L8K 5J4
+    latitude: 43.218991
+    longitude: -79.798863
     phone: (289) 680-0284
     email: info@mercychurch.ca
     website: https://mercychurch.ca/
     status: active
-    source: kml_import
-  - id: canrc-neerlandia-canadian-reformed-church-neerlandia-ab
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-messiah-canadian-reformed-church-4110-15th-avenue-prince-george-british-co
+    name: Messiah Canadian Reformed Church
+    denomination: CanRC
+    presbytery: Classis Pacific West
+    worship_address: 4110 – 15th Avenue Prince George, British Columbia Canada V2M 1V8
+    mailing_address: PO Box 3868 Smithers, British Columbia Canada V0J 2N0
+    latitude: 53.910754
+    longitude: -122.798002
+    email: pastortim@messiahcanrc.ca
+    website: https://messiahcanrc.ca
+    status: active
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-neerlandia-canadian-reformed-church-4705-50-avenue-neerlandia-alberta-cana
     name: Neerlandia Canadian Reformed Church
     denomination: CanRC
-    presbytery: Alberta
-    worship_address: 4705-50 Ave. Neerlandia AB T0G 1R0
-    mailing_address: 4705-50 Ave. Neerlandia AB T0G 1R0
-    phone: (780) 674-4660
-    email: neerlandiacanrc@gmail.com
+    presbytery: Classis Alberta
+    worship_address: 4705-50 Avenue Neerlandia, Alberta Canada T0G 1R0 At the intersection between the highway and the Co-op road.
+    mailing_address: 4705-50 Avenue Neerlandia, Alberta Canada T0G 1R0
+    latitude: 54.3192
+    longitude: -114.377
+    website: http://neerlandiacanrc.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-niagara-south-canandian-reformed-church-welland-on
-    name: Niagara South Canandian Reformed Church
+    name: Niagara South Canadian Reformed Church
     denomination: CanRC
-    presbytery: Niagara
-    worship_address: 335 Fitch St. Welland ON L3C 4W7
-    mailing_address: P.O. Box 21012 Northtown Postal Outlet Welland ON L3C 7E6
+    presbytery: Classis Niagara
+    worship_address: Niagara South Canadian Reformed Church 335 Fitch Street Welland, Ontario Canada L3C 4W7
+    mailing_address: 335 Fitch Street Welland, Ontario Canada L3C 4W7
+    latitude: 42.994228
+    longitude: -79.272102
     email: info@niagarasouth.ca
-    website: https://niagarasouth.ca/
+    website: http://niagarasouth.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-nooksack-valley-american-reformed-church-sumas-christian-reformed-church-7
+    name: Nooksack Valley American Reformed Church
+    denomination: CanRC
+    presbytery: Classis Pacific East
+    worship_address: Sumas Christian Reformed Church 700 Sumas Ave Sumas, Washington United States 98295
+    mailing_address: PO Box 24 Everson, Washington United States 98247
+    latitude: 48.996976
+    longitude: -122.263072
+    email: clerk@nooksackvalleychurch.org
+    website: https://nooksackvalleychurch.org/
+    status: active
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-orangeville-canadian-reformed-church-orangeville-on
     name: Orangeville Canadian Reformed Church
     denomination: CanRC
-    presbytery: Northern Ontario
-    worship_address: 55 C-Line Orangeville ON L9W 6C1
+    presbytery: Classis Northern Ontario
+    worship_address: 55 C-Line Orangeville, Ontario Canada L9W 6C1
     mailing_address: 55 C-Line Orangeville ON L9W 6C1
-    website: https://orangevillechurch.ca/wp/
+    latitude: 43.9108
+    longitude: -80.1239
+    website: http://orangevillechurch.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-pathway-christian-church-abbotsford-bc
     name: Pathway Christian Church
     denomination: CanRC
-    presbytery: Pacific East
-    worship_address: 3939 Old Clayburn Rd. Abbotsford BC V3G 1J9
-    mailing_address: 2270 Bewster Place Abbotsford BC V2S 5P9
+    presbytery: Classis Pacific East
+    worship_address: 3215 Trethewey Street Abbotsford, British Columbia Canada V2T 4C1
+    mailing_address: 34875 Mcleod Ave Abbotsford, British Columbia Canada V3G 1G9
+    latitude: 49.060284
+    longitude: -122.327803
     phone: (604) 614-6182
     email: office@pathwaychristianchurch.ca
-    website: https://pathwaychristianchurch.ca/
+    website: https://pathwaychristianchurch.ca
     status: active
-    source: kml_import
-  - id: canrc-pilgrim-canadian-reformed-church-of-london-london-on
-    name: Pilgrim Canadian Reformed Church of London
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-pilgrim-canadian-reformed-church-266-high-street-london-ontario-canada-n6c
+    name: Pilgrim Canadian Reformed Church
     denomination: CanRC
-    presbytery: Ontario West
-    worship_address: 266 High St. London ON N6C 4L4
-    mailing_address: P.O. Box 9072 While Oaks Postal Outlet 1795 Ernest Ave. London ON N6E 2V5
-    phone: (519) 601-8400
-    email: clerk@londoncanrc.org
-    website: https://www.londoncanrc.org/
+    presbytery: Classis Ontario West
+    worship_address: 266 High Street London, Ontario Canada N6C 4L4
+    mailing_address: "P.O. Box # 9072 White Oaks Postal Outlet 1795 Ernest Avenue London, Ontario Canada N6E 2V5"
+    latitude: 42.9632
+    longitude: -81.2361
+    website: https://churchsocial.com
     status: active
-    source: kml_import
-  - id: canrc-prince-george-canadian-reformed-church-prince-george-bc
-    name: Prince George Canadian Reformed Church
-    denomination: CanRC
-    presbytery: Pacific West
-    worship_address: 4110-15th Ave. Prince George BC V0J 2N0
-    mailing_address: P.O. Box 3868 Smithers BC V0J 2N0
-    phone: (250) 613-1496
-    email: pgcanref@gmail.com
-    website: http://www.pgchurch.ca/
-    status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-providence-canadian-reformed-church-ancaster-on
     name: Providence Canadian Reformed Church
     denomination: CanRC
-    presbytery: Ontario West
-    worship_address: 582 Southcote Rd. Ancaster ON L9G 3L1
-    mailing_address: P.O. Box 90006 Golf Links RPO Ancaster ON L9K 0B4
+    presbytery: Classis Ontario West
+    worship_address: 582 Southcote Road Ancaster, Ontario Canada L9G 3L1
+    mailing_address: P.O. Box 90006, Golf Links RPO Ancaster, Ontario Canada L9K 0B4
+    latitude: 43.2041
+    longitude: -79.9578
     phone: (905) 304-0621
     email: contact@providence.hamilton.canrc.org
-    website: https://providencechurch.ca/
+    website: https://providencechurch.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-providence-canadian-reformed-church-edmonton-ab
     name: Providence Canadian Reformed Church
     denomination: CanRC
-    presbytery: Alberta
-    worship_address: 12905-122 Ave NW Edmonton AB T5L 2T8
-    mailing_address: 12905-122 Ave NW Edmonton AB T5L 2T8
+    presbytery: Classis Alberta
+    worship_address: Providence Canadian Reformed Church 12905-122 Avenue NW Edmonton, Alberta Canada T5L 2T8
+    mailing_address: 12905-122 Avenue NW Edmonton, Alberta Canada T5L 2T8
+    latitude: 53.5766
+    longitude: -113.545
     email: info@providencereformed.ca
-    website: https://www.providencereformed.ca/
+    website: http://www.providencereformed.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-redeemer-canadian-reformed-church-winnipeg-mb
     name: Redeemer Canadian Reformed Church
     denomination: CanRC
-    presbytery: Manitoba
-    worship_address: 15 Bates Ave. Winnpeg MB R2C 3G8
-    mailing_address: 15 Bates Ave. Winnpeg MB R2C 3G8
+    presbytery: Classis Manitoba
+    worship_address: Redeemer Canadian Reformed Church 15 Bates Ave Winnipeg, Manitoba Canada R2C 3G8
+    mailing_address: 15 Bates Avenue Winnipeg, Manitoba Canada R2C 3G8
+    latitude: 49.8855
+    longitude: -97.0155
     phone: (204) 222-1217
     email: info@redeemer-canrc.ca
-    website: https://redeemer-canrc.ca/
+    website: http://www.redeemer-canrc.ca/
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-redemption-canadian-reformed-church-millgrove-on
     name: Redemption Canadian Reformed Church
     denomination: CanRC
-    presbytery: Central Ontario
-    worship_address: 823 Safari Rd. Millgrove ON L8B 1S4
+    presbytery: Classis Central Ontario
+    worship_address: 823 Safari Road Flamborough, Ontario Canada
     mailing_address: 823 Safari Rd. Millgrove ON L8B 1S4
+    latitude: 43.362487
+    longitude: -80.022277
     email: info@redemption-church.ca
-    website: https://www.redemptionchristian.church/
+    website: http://redemptionchristian.church/
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-refuge-church-langley-bc
     name: Refuge Church
     denomination: CanRC
-    presbytery: Pacific West
-    worship_address: 5521 Brydon Crescent Langley BC V3A 6Y7
-    mailing_address: 4969 207A St. Langley BC V3A 6Y7
-    email: clerk@therefugechurch.ca
-    website: https://www.therefugechurch.ca/
+    presbytery: Classis Pacific West
+    worship_address: The Bridge Church Building 5521 Brydon Crescent Langley, British Columbia Canada V3A 4A3
+    mailing_address: 22244 46A Ave Langley, British Columbia Canada V2Z1M3
+    latitude: 49.10305
+    longitude: -122.672735
+    email: pastor@therefugechurch.ca
+    website: https://www.therefugechurch.ca
     status: active
-    source: kml_import
-  - id: canrc-rehoboth-canadian-reformed-church-burlington-on
-    name: Rehoboth Canadian Reformed Church
-    denomination: CanRC
-    presbytery: Central Ontario
-    worship_address: 1255 Dundas St. Burlington ON L7P 0S9
-    mailing_address: 1255 Dundas St. Burlington ON L7P 0S9
-    email: contact@rehotothchurch.ca
-    website: https://rehobothchurch.ca/
-    status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-sardis-canadian-reformed-church-chilliwack-bc
     name: Sardis Canadian Reformed Church
     denomination: CanRC
-    presbytery: Pacific East
-    worship_address: 45625 South Sumas Rd. Chilliwack BC V2R 4M7
-    mailing_address: P.O. Box 1083 Vedder Crossing Chilliwack BC V2R 3N7
+    presbytery: Classis Pacific East
+    worship_address: Sardis Community Church 45625 South Sumas Road Chilliwack, British Columbia Canada V2R 4M7
+    mailing_address: P.O. Box 1083 Vedder Crossing Chilliwack, British Columbia Canada V2R 3N7
+    latitude: 49.118553
+    longitude: -121.963902
     email: clerk@sardisreformed.ca
-    website: https://sardisreformed.ca/
+    website: https://sardisreformed.ca
     status: active
-    source: kml_import
-  - id: canrc-smithers-canadian-reformed-church-smithers-bc
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-smithers-canadian-reformed-church-2788-upper-viewmount-road-smithers-briti
     name: Smithers Canadian Reformed Church
     denomination: CanRC
-    presbytery: Pacific West
-    worship_address: 2788 Upper Viewmount Rd Smithers BC V0J 2N0
-    mailing_address: P.O. Box 2229 Smithers BC V0J 2N0
-    phone: (250) 847-3707
-    website: https://smitherscanrc.org/
+    presbytery: Classis Pacific West
+    worship_address: 2788 Upper Viewmount Road Smithers, British Columbia Canada
+    mailing_address: PO BOX 2229 Smithers, British Columbia Canada V0J 2N0
+    latitude: 54.7535
+    longitude: -127.107
+    website: https://churchsocial.com
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-smithville-canandian-reformed-church-smithville-on
-    name: Smithville Canandian Reformed Church
+    name: Smithville Canadian Reformed Church
     denomination: CanRC
-    presbytery: Niagara
-    worship_address: 330 Station St. Smithville ON L0R 2A0
+    presbytery: Classis Niagara
+    worship_address: 330 Station St Smithville, Ontario Canada
     mailing_address: 330 Station St. Smithville ON L0R 2A0
+    latitude: 43.1046
+    longitude: -79.5444
     phone: (905) 957-3204
     email: smithvilleclerk@gmail.com
-    website: https://smithvillecanrc.ca/
+    website: https://smithvillecanrc.ca
     status: active
-    source: kml_import
-  - id: canrc-spring-creek-canadian-reformed-church-tintem-on
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-spring-creek-canadian-reformed-church-3981-spring-creek-rd-tintern-ontario
     name: Spring Creek Canadian Reformed Church
     denomination: CanRC
-    presbytery: Niagara
-    worship_address: 3981 Spring Creek Rd. Tintern ON L0R 2C0
-    mailing_address: 3981 Spring Creek Rd., P.O. Box 927 Vineland ON L0R 2C0
-    phone: (905) 563-9933
-    email: springcreekcanrc.clerk@gmail.com
-    website: http://springcreekcanrc.org/
+    presbytery: Classis Niagara
+    worship_address: 3981 Spring Creek Rd Tintern, Ontario Canada L0R 2C0
+    mailing_address: 3981 Spring Creek Road, P.O. BOX 927 Vineland, Ontario Canada L0R 2C0
+    latitude: 43.1043
+    longitude: -79.4198
+    website: https://canrc.org/news/810
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-st-albert-canadian-reformed-church-sturgeon-county-ab
-    name: St. Albert Canadian Reformed Church
+    name: Spruce Grove Church Plant
     denomination: CanRC
-    presbytery: Alberta
-    worship_address: 54203 Range Rd. 261 Sturgeon County AB T8T 0X2
+    presbytery: Classis Alberta
+    worship_address: St. Matthew's Lutheran Church 101 McLeod Ave Spruce Grove, Alberta Canada T7X 2H8
     mailing_address: P.O. Box 46 St. Albert Main St. Albert AB T8N 1N2
+    latitude: 53.542385
+    longitude: -113.910003
     email: info@stalbercanrd.com
-    website: https://stalbertcanrc.com/index.html
+    website: https://stalbertcanrc.com/churchplant.html
     status: active
-    source: kml_import
-  - id: canrc-streetlight-christian-church-hamilton-on
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-streetlight-christian-church-82-ferguson-ave-n-hamilton-ontario-canada-l8r
     name: Streetlight Christian Church
     denomination: CanRC
-    presbytery: Central Ontario
-    worship_address: 55 Victoria Ave. N Hamilton ON L8L 5E3
-    mailing_address: P.O. Box 37073 Cannon St. E Hamilton ON L8L 0A8
-    phone: (905) 523-7697
-    email: info@streetlightchurch.ca
-    website: https://www.streetlightchurch.ca/
+    presbytery: Classis Central Ontario
+    worship_address: 82 Ferguson Ave. N. Hamilton, Ontario Canada L8R 1L4
+    mailing_address: 82 Ferguson Ave. N. Hamilton, Ontario Canada L8R 1L4
+    latitude: 43.2566
+    longitude: -79.8602
+    email: info@streetlightministries.ca
+    website: http://www.streetlightministries.ca
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-taber-canadian-reformed-church-taber-ab
     name: Taber Canadian Reformed Church
     denomination: CanRC
-    presbytery: Alberta
-    worship_address: 4502-38 Ave Taber AB T1G 1B8
+    presbytery: Classis Alberta
+    worship_address: 5402-38th Avenue Taber, Alberta Canada T1G 1B8 Minister Rev. Josh Peters Minister News Candidate Josh
+      Peters accepts call to Taber December 2, 2024 Taber calls Candidate Josh Peters September 23, 2024 Candidate
+      Faustin Emadjeu accepts call to Neerlandia (North) November 27, 2023 Taber calls Candidate Faustin Emadjeu October
+      3, 2023 Candidate Tim Slaa accepts call to serve as missionary in Papua New Guinea August 7, 2023 Taber calls
+      Candidate Tim Slaa June 9, 2023 Smithers calls Rev. Tyler Vandergaag February 6, 2023 Guelph (Emmanuel) calls Rev.
+      Tyler Vandergaag January 25, 2023 Arthur calls Rev. Tyler Vandergaag January 17, 2023 Guelph (Emmanuel) calls Rev.
+      Tyler Vandergaag February 22, 2021 Ordination Examination Sustained October 15, 2014 Call Accepted and Calls
+      Declined July 7, 2014 Call Extended May 30, 2014 New Website for Taber CanRC March 19, 2012 var churches =
+      [{"name":"Taber Canadian Reformed
+      Church","slug":"taber","worship_latitude":"49.77570000","worship_longitude":"-112.13900000"}] Beliefs Worship
+      Study Publications Missions Organizations Government History Unity © 2026 Committee for the Canadian Reformed
+      Website. Website by Church Social and Compass Creative.
     mailing_address: 4502-38 Ave Taber AB T1G 1B8
+    latitude: 49.7757
+    longitude: -112.139
     phone: (403) 223-4584
-    website: https://www.tabercanrc.com/
+    website: http://www.tabercanrc.com/
     status: active
-    source: kml_import
-  - id: canrc-trinity-canadian-reformed-church-mount-hope-on
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-trinity-canadian-reformed-church-on-3081-tisdale-road-mount-hope-ontario-c
     name: Trinity Canadian Reformed Church
     denomination: CanRC
-    presbytery: Ontario West
-    worship_address: 3081 Tisdale Rd. Mount Hope ON L0R 1W0
-    mailing_address: P.O. Box 160 Binbrook ON L0R 1C0
-    phone: (289) 425-0126
-    email: clerk@trinitycanrc.org
-    website: https://trinitycanrc.org/
+    presbytery: Classis Ontario West
+    worship_address: Trinity Canadian Reformed Church of Glanbrook, ON 3081 Tisdale Road Mount Hope, Ontario Canada L0R 1W0
+    mailing_address: P.O. Box 160 Binbrook, Ontario Canada L0R 1C0
+    latitude: 43.126053
+    longitude: -79.851488
+    website: https://www.youtube.com/@TrinityCanRefChurch/streams
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-unity-canadian-reformed-church-607-dynes-road-burlington-ontario-canada-l7
+    name: Unity Canadian Reformed Church
+    denomination: CanRC
+    presbytery: Classis Central Ontario
+    worship_address: 607 Dynes Road Burlington, Ontario Canada L7N 2V4
+    mailing_address: 607 Dynes Road Burlington, Ontario Canada L7N 2V4
+    latitude: 43.3466
+    longitude: -79.7862
+    website: https://churchsocial.com
+    status: active
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-vernon-canadian-reformed-church-vernon-bc
     name: Vernon Canadian Reformed Church
     denomination: CanRC
-    presbytery: Pacific East
-    worship_address: 600 MacDonald Rd. Vernon BC V1B 3L2
-    mailing_address: 600 MacDonald Rd. Vernon BC V1B 3L2
+    presbytery: Classis Pacific East
+    worship_address: 5600 MacDonald Road Vernon, British Columbia Canada V1B 3L2
+    mailing_address: 5600 MacDonald Road Vernon, British Columbia Canada V1B 3L2
+    latitude: 50.2869
+    longitude: -119.246
     phone: (250) 877-1077
     email: pastor@vernon.canrc.org
-    website: https://vernoncanrc.com/
+    website: http://www.vernoncanrc.com
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-vineyeard-canadian-reformed-church-of-lincoln-lincoln-on
-    name: Vineyeard Canadian Reformed Church of Lincoln
+    name: Vineyard Canadian Reformed Church of Lincoln
     denomination: CanRC
-    presbytery: Niagara
-    worship_address: 3981 Spring Creek Rd. Tintern ON L0R 2C0
-    mailing_address: P.O. Box 831 Beamsville ON L0R 1B0
+    presbytery: Classis Niagara
+    worship_address: 4628 John Street Beamsville, Ontario Canada L0R 1B1
+    mailing_address: PO Box 831 Beamsville, Ontario Canada L0R 1B0
+    latitude: 43.171467
+    longitude: -79.457832
     phone: (905) 348-6884
     email: mail@lincolnvineyard.org
-    website: https://lincolnvineyard.org/
+    website: http://lincolnvineyard.org
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
   - id: canrc-willoughby-heights-canadian-reformed-church-langley-bc
     name: Willoughby Heights Canadian Reformed Church
     denomination: CanRC
-    presbytery: Pacific West
-    worship_address: 7949-202A St. Langley BC V2Y 1W8
-    mailing_address: 7949-202A St. Langley BC V2Y 1W8
+    presbytery: Classis Pacific West
+    worship_address: Willoughby Heights Canadian Reformed Church 7949 - 202A Street Langley, British Columbia Canada V2Y 1W8
+    mailing_address: 7949 - 202A Street Langley, British Columbia Canada V2Y 1W8
+    latitude: 49.1473
+    longitude: -122.661
     phone: (604) 882-2997
-    email: info@whcanrc.com
-    website: https://whcanrc.com/
+    email: clerk@whcanrc.com
+    website: https://whcanrc.com
     status: active
-    source: kml_import
-  - id: canrc-yarrow-canadian-reformed-church-chilliwack-bc
+    source: directory_sync:canrc
+    last_verified: 2026-12-15
+  - id: canrc-yarrow-canadian-reformed-church-42285-yarrow-central-road-chilliwack-briti
     name: Yarrow Canadian Reformed Church
     denomination: CanRC
-    presbytery: Pacific East
-    worship_address: 42285 Yarrow Central Rd. Chilliwack BC V2R 5E3
-    mailing_address: 42285 Yarrow Central Rd. Chilliwack BC V2R 5E3
-    website: https://yarrowchurch.ca/
+    presbytery: Classis Pacific East
+    worship_address: 42285 Yarrow Central Road Chilliwack, British Columbia Canada V2R 5E3
+    mailing_address: 42285 Yarrow Central Road Chilliwack, British Columbia Canada V2R 5E3
+    latitude: 49.0821
+    longitude: -122.054
+    website: https://www.sermonaudio.com/search.asp?SourceOnly=true&currSection=sermonssource&keyword=yarrowchurch
     status: active
-    source: kml_import
+    source: directory_sync:canrc
+    last_verified: 2026-12-15

@@ -1,4 +1,4 @@
-# URCNA congregations (135 total)
+# URCNA congregations (141 total)
 
 denomination: URCNA
 churches:
@@ -6,1483 +6,1920 @@ churches:
     name: Adoration United Reformed Church
     denomination: URCNA
     presbytery: Ontario East
-    worship_address: 5425 Twenty Mile Rd. Saint Ann's ON L0R 1Y0
+    worship_address: 4402 Victoria Ave Vineland Station ON L0R 2E0
     mailing_address: B-3327 Menno St. Vineland ON L0R 2C0
-    phone: (905) 321-0083
+    latitude: 43.173756
+    longitude: -79.394539
+    phone: (905) 380-0914
     email: clerk@adorationurc.ca
-    website: https://www.adorationurc.ca/
+    website: https://www.adorationurc.ca
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-anchor-of-hope-reformed-church-silverdale-wa
     name: Anchor of Hope Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 10625 Ridgetop Blvd. Silverdale WA 98383
+    worship_address: 10625 Ridgetop Blvd Silverdale WA 98383
     mailing_address: 10625 Ridgetop Blvd. Silverdale WA 98383
+    latitude: 47.65811
+    longitude: -122.67111
     phone: (360) 698-9487
-    email: pastor@anchorofhope.org
-    website: https://anchorofhopechurch.org/
+    email: pastor@anchorofhopechurch.org
+    website: https://www.anchorofhopechurch.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-ascension-reformed-church-2147-auburn-ave-cincinnati-oh-45219
+    name: Ascension Reformed Church
+    denomination: URCNA
+    worship_address: 2147 Auburn Ave. Cincinnati OH 45219
+    latitude: 39.121758
+    longitude: -84.508583
+    phone: (513) 620-6212
+    email: pastor@ascensionreformed.org
+    website: http://ascensionreformed.org/
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-belgrade-united-reformed-church-belgrade-mt
     name: Belgrade United Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 17333 Frontage Rd. West Belgrade MT 59714
     mailing_address: P.O. Box 324 Belgrade MT 59714
+    latitude: 45.8002
+    longitude: -111.224
     phone: (406) 220-2343
     email: pastor@urcbelgrade.com
-    website: https://www.urcbelgrade.com/
+    website: https://www.urcbelgrade.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-bellingham-united-reformed-church-bellingham-wa
     name: Bellingham United Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 4454 Pacific Hwy. Bellingham WA 98226
+    worship_address: 4454 Pacific Highway Bellingham WA 98226
     mailing_address: P.O. Box 31265 Bellingham WA 98227
-    phone: (425) 971-5376
-    email: tommyrivers.burc@gmail.com
-    website: https://www.bellinghamurc.com/home.php
+    latitude: 48.7999
+    longitude: -122.53
+    phone: (604) 614-2070
+    email: jzvanderhorst@gmail.com
+    website: https://www.bellinghamurc.com
     status: active
-    source: kml_import
-  - id: urcna-bethany-united-reformed-church-wymoning-mi
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-bethany-united-reformed-church-5401-byron-center-ave-sw-wyoming-mi-49519
     name: Bethany United Reformed Church
     denomination: URCNA
-    presbytery: Michigan
-    worship_address: 5401 Bryon Center Ave. SW "5401 Bryon Center Ave. SW Wyoming MI 49519"
-    mailing_address: 5401 Bryon Center Ave. SW Wyoming MI 49519
+    worship_address: 5401 Byron Center Ave., SW Wyoming MI 49519
+    latitude: 42.8665
+    longitude: -85.7235
     phone: (616) 534-0006
     email: bethany@bethanyurc.com
-    website: https://www.bethanyurc.net/
+    website: http://www.bethanyurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-bethel-reformed-church-smithers-bc
     name: Bethel Reformed Church
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 3115 Gould Place Smithers BC V0J 2N0
     mailing_address: P.O. Box 3847 Smithers BC V0J 2N0
+    latitude: 54.772646
+    longitude: -127.155302
     phone: (250) 847-5100
-    email: clerk.bethelsmithers@gmail.com
-    website: http://www.bethelsmithers.ca/
+    email: bethelsmithers@gmail.com
+    website: https://www.bethelsmithers.ca
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-bethel-united-reformed-church-brockville-on
-    name: Bethel United Reformed Church
+    name: Bethel United Reformed Church of Brockville
     denomination: URCNA
     presbytery: Ontario East
-    worship_address: 3938 County Rd. 26 Brockville ON K6V 5T2
+    worship_address: 3938 County Road 26 Brockville ON K6V 5T2
     mailing_address: 3938 County Rd. 26 Brockville ON K6V 5T2
-    phone: (613) 349-2505
+    latitude: 44.645545
+    longitude: -75.674658
+    phone: (613) 989-2743
     email: brockvilleurc@gmail.com
-    website: http://www.brockville-urc.com/
+    website: https://www.brockville-urc.com
     status: active
-    source: kml_import
-  - id: urcna-bethel-united-reformed-church-calgary-ab
-    name: Bethel United Reformed Church
-    denomination: URCNA
-    presbytery: Western Canada
-    worship_address: 730 - 101 St. SW Calgary AB T3H 3Z5
-    mailing_address: 730 - 101 St. SW Calgary AB T3H 3Z5
-    phone: (403) 249-9971
-    email: office@bethelurc.org
-    website: http://www.bethelurc.com/index.php
-    status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-bethel-united-reformed-church-jenison-mi
-    name: Bethel United Reformed Church
+    name: Bethel United Reformed Church of Jenison
     denomination: URCNA
     presbytery: Michigan
-    worship_address: 8360 Cotton Dr. Jenison MI 49428
+    worship_address: 8360 Cottonwood Dr. Jenison MI 49428-9319
     mailing_address: 8360 Cotton Dr. Jenison MI 49428
+    latitude: 42.919722
+    longitude: -85.809098
     phone: (616) 457-4001
-    email: betheljenison@gmail.com
-    website: https://www.betheljenison.com/
+    email: BethelJenison@gmail.com
+    website: https://www.BethelJenison.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-bethel-united-reformed-church-of-aylmer-aylmer-on
     name: Bethel United Reformed Church of Aylmer
     denomination: URCNA
     presbytery: Southwestern Ontario
-    worship_address: 49823 Talbot Line Aylmer ON N5H 2R1
+    worship_address: 49823 Talbot Line (Hwy 3 East of Aylmer) Aylmer ON N5H 2R1
     mailing_address: P.O. Box 244 Springfield ON N0L 2J0
+    latitude: 42.7691
+    longitude: -80.9679
     phone: (519) 765-1500
     email: clerk@bethelurcaylmer.com
-    website: https://www.bethelurcaylmer.com/
+    website: https://www.bethelurcaylmer.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-bethel-united-reformed-church-of-calgary-730-101-st-sw-calgary-ab-t3h-3z5
+    name: Bethel United Reformed Church of Calgary
+    denomination: URCNA
+    worship_address: 730 - 101 St. SW Calgary AB T3H 3Z5
+    latitude: 51.0651
+    longitude: -114.234
+    phone: (403) 249-9971
+    email: office@bethelurc.org
+    website: https://www.bethelurc.org
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-bethel-united-reformed-church-woodstock-on
-    name: Bethel United Reformed Church
+    name: Bethel United Reformed Church of Woodstock
     denomination: URCNA
     presbytery: Southwestern Ontario
-    worship_address: 862 Alice St. Woodstock ON N4S 2J6
+    worship_address: 862 Alice Street Woodstock ON N4S 2J6
     mailing_address: 862 Alice St. Woodstock ON N4S 2J6
-    phone: (289) 683-8095
+    latitude: 43.1243
+    longitude: -80.7356
+    phone: (519) 533-1536
     email: clerk@bethelurcwoodstock.com
-    website: https://bethelurcwoodstock.com/
+    website: https://www.bethelurcwoodstock.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-big-spring-community-church-montague-ca
-    name: Big Spring Community Church
+    name: Big Springs United Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 7220 County Hwy. A12 Montague CA 96064
+    worship_address: 7220 County Highway A12 Montague CA 96064
     mailing_address: 7220 County Hwy. A12 Montague CA 96064
-    phone: (530) 598-7584
-    email: threejs@cot.net
-    website: https://www.bigspringsurc.com/
+    latitude: 41.623631
+    longitude: -122.407844
+    phone: (925) 435-8125
+    email: dvopilgrim@gmail.com
+    website: https://www.bigspringsurc.com
     status: active
-    source: kml_import
-  - id: urcna-birmingham-united-reformed-church-birmingham-al
-    name: Birmingham United Reformed Church
-    denomination: URCNA
-    presbytery: "?"
-    worship_address: 2832 Linden Ave. Homewood AL 35209
-    email: luke.gossett@christreformeddc.org
-    website: https://www.birminghamurc.org/
-    status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-burlington-united-reformed-church-burlington-wa
     name: Burlington United Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 778 N. Burlington Blvd. Burlington WA 98233
     mailing_address: 778 N. Burlington Blvd. Burlington WA 98233
-    phone: (360) 354-4620
-    email: webmaster@burlingtonurc.org
-    website: http://burlingtonurc.org/
+    latitude: 48.4814
+    longitude: -122.335
+    phone: (562) 276-0318
+    email: burlingtonurc@gmail.com
+    website: https://www.burlingtonurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-calvary-united-reformed-church-loveland-co
     name: Calvary United Reformed Church
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: 3901 14th St. SW Loveland CO 80537
+    worship_address: 3901 14th St. S.W. Loveland CO 80537
     mailing_address: 3901 14th St. SW Loveland CO 80537
+    latitude: 40.3786
+    longitude: -105.132
     phone: (970) 667-0603
     email: office@calvaryurc.org
-    website: https://calvaryurc.org/
+    website: https://calvaryurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-central-oregon-united-reformed-church-redmond-or-150-sw-25th-street-redmon
+    name: Central Oregon United Reformed Church, Redmond OR
+    denomination: URCNA
+    worship_address: 150 SW 25th Street Redmond OR 97756
+    latitude: 44.275752
+    longitude: -121.19625
+    phone: (760) 622-3638
+    email: pastor@courc.org
+    website: https://courc.org
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-christ-reformed-church-anaheim-ca
-    name: Christ Reformed Church
+    name: Christ Reformed Church of Anaheim, California
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 900 S. Sunkist St. Anaheim CA 92806
     mailing_address: PO Box 6287 Anaheim CA 92816
+    latitude: 33.8277
+    longitude: -117.88
     phone: (714) 538-1057
     email: urcanaheim@aol.com
-    website: http://www.christreformed.org/
+    website: https://www.christreformed.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-christ-reformed-church-nampa-id
-    name: Christ Reformed Church
+    name: Christ Reformed Church of Nampa
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 12693 Orchard Ave. Nampa ID 83651
     mailing_address: 12693 Orchard Ave. Nampa ID 83651
+    latitude: 43.58995
+    longitude: -116.646759
     phone: (208) 466-4444
     email: office@christreformednampa.org
-    website: https://christreformednampa.org/
+    website: https://www.christreformednampa.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-christ-reformed-church-of-bellevue-306-center-street-bellevue-ky-41073
+    name: Christ Reformed Church of Bellevue
+    denomination: URCNA
+    worship_address: 306 Center Street Bellevue KY 41073
+    latitude: 39.102763
+    longitude: -84.480424
+    phone: (859) 466-3340
+    email: christreformednky@gmail.com
+    website: https://christreformednky.org
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-christ-reformed-church-sioux-falls-sd
-    name: Christ Reformed Church
+    name: Christ Reformed Church of Sioux Falls
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 400 E. 42st St. Sioux Falls SD 57105
+    worship_address: 400 E. 41st St Sioux Falls SD 57105
     mailing_address: 400 E. 42st St. Sioux Falls SD 57105
+    latitude: 43.515178
+    longitude: -96.721725
     phone: (605) 330-0271
     email: info@christreformedsf.org
-    website: https://www.christreformedsf.org/
+    website: https://www.ChristReformedSF.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-christ-reformed-dc-washington-d-c
-    name: Christ Reformed DC
+    name: Christ Reformed Church of Washington D.C.
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 914 Massachusetts Ave. NE Washington DC 20002
+    worship_address: 914 Massachusetts Avenue NE Washington DC 20002
     mailing_address: P.O. Box 6135 Washington DC 20044
+    latitude: 38.891277
+    longitude: -76.992974
     phone: (202) 656-1611
     email: info@christreformeddc.org
-    website: https://www.christreformeddc.org/
+    website: https://www.ChristReformedDC.org
     status: active
-    source: kml_import
-  - id: urcna-christ-the-redeemer-reformed-church-eureka-ca
-    name: Christ the Redeemer Reformed Church
-    denomination: URCNA
-    presbytery: Pacific Northwest
-    worship_address: 510 Depot Rd. Fields Landing CA 95537
-    mailing_address: P.O. Box 192 Fields Landing CA 95537
-    phone: (707) 443-9005
-    email: kistlerj@msn.com
-    website: https://101church.com/
-    status: active
-    source: kml_import
-  - id: urcna-christ-united-reformed-church-norfolk-va
-    name: Christ United Reformed Church
-    denomination: URCNA
-    presbytery: Eastern U.S.
-    worship_address: 5429 Tidewater Dr. Norfolk VA 23509
-    mailing_address: P.O. Box 9 Pantego NC 27860
-    phone: (757) 317-0522
-    email: contactus@christreformedva.org
-    website: https://www.christreformedva.org/
-    status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-christ-united-reformed-church-santee-ca
-    name: Christ United Reformed Church
+    name: Christ United Reformed Church of Santee
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 10333 Mast Blvd. Santee CA 92071
     mailing_address: 10333 Mast Blvd. Santee CA 92071
+    latitude: 32.8549
+    longitude: -116.972
     phone: (619) 258-8500
     email: clerk@christurc.org
-    website: https://www.christurc.org/
+    website: https://www.christurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-cloverdale-united-reformed-church-boise-id
     name: Cloverdale United Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 3580 N. Cloverdale Rd. Boise ID 83713
     mailing_address: 3580 N. Cloverdale Rd. Boise ID 83713
+    latitude: 43.6377
+    longitude: -116.334
     phone: (208) 375-4219
-    email: curcoffice@cloverdaleurc.net
-    website: https://www.cloverdaleurc.org/
+    email: clerk@cloverdaleurc.org
+    website: https://www.cloverdaleurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-community-united-reformed-church-schererville-in
     name: Community United Reformed Church
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 8405 Alexander St. Schererville IN 46373
+    worship_address: 8405 Alexander St. Schererville IN 46375
     mailing_address: 8405 Alexander St. Schererville IN 46373
-    phone: (215) 365-9260
+    latitude: 41.4661
+    longitude: -87.4654
+    phone: (219) 365-9260
     email: office@communityurc.org
-    website: http://communityurc.org/
+    website: https://www.communityurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-coram-deo-reformation-church-littleton-co
-    name: Coram Deo Reformation Church
+    name: Coram Deo United Reformed Church
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: 6240 S. Broadway Centennial CO 80121
+    worship_address: 7076 S. Alton Way, Bldg. B Centennial CO 80112
     mailing_address: 15726 E Indian Brook Cir. Parker CO 80134
-    phone: (303) 805-1327
+    latitude: 39.588612
+    longitude: -104.883073
+    phone: (303) 221-0610
     email: derrickvandermeulen@gmail.com
-    website: https://www.coramdeourc.org/
+    website: https://www.coramdeourc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-cornerstone-christian-church-medford-or
-    name: Cornerstone Christian Church
+    name: Cornerstone Christian Church of Medford
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 608 North Bartlett St. Medford OR 97501
+    worship_address: 608 N. Bartlett Street Medford OR 97501
     mailing_address: 608 North Bartlett St. Medford OR 97501
+    latitude: 42.33295
+    longitude: -122.87536
     phone: (541) 773-8163
     email: churchinfo@cccm.org
-    website: https://cccm.org/
+    website: https://cccm.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-cornerstone-united-reformed-church-of-edmonton-edmonton-ab
     name: Cornerstone United Reformed Church of Edmonton
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: 11610 - 95A St. NW Edmonton AB 5G 1P8
+    worship_address: 11610 - 95A St. NW Edmonton AB T5G 1P8
     mailing_address: 11610 - 95A St. NW Edmonton AB 5G 1P8
-    phone: (780) 487-7189
-    email: clerk.cornerstoneurce@gmail
-    website: http://www.cornerstoneurcedmonton.com/index.html
+    latitude: 53.5676
+    longitude: -113.489
+    phone: (780) 474-5091
+    email: clerk@cornerstoneurcedmonton.com
+    website: https://www.cornerstoneurcedmonton.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-cornerstone-united-reformed-church-of-london-london-on
     name: Cornerstone United Reformed Church of London
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 180 Waterloo St. London ON N6B 2M9
     mailing_address: 180 Waterloo St. London ON N6B 2M9
+    latitude: 42.9788
+    longitude: -81.2388
     phone: (519) 432-0808
-    email: info@cornerstoneurc.ca
-    website: http://www.cornerstoneurc.ca/
+    email: clerk@cornerstoneurc.ca
+    website: https://www.cornerstoneurc.ca
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-cornerstone-united-reformed-church-sanborn-ia
-    name: Cornerstone United Reformed Church
+    name: Cornerstone United Reformed Church of Sanborn
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 805 Sunride Ave. Sanborn IA 51248
+    worship_address: 805 Sunrise Ave. Sanborn IA 51248
     mailing_address: P.O. Box 544 Sanborn IA 51248
-    phone: (712) 729-3789
+    latitude: 43.1849
+    longitude: -95.6468
+    phone: (712) 729-3266
     email: sanborncurc@gmail.com
-    website: https://www.cornerstone-urc.org/
+    website: https://www.cornerstone-urc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-cornertsone-united-reformed-church-hudsonville-mi
-    name: Cornertsone United Reformed Church
+    name: Cornerstone United Reformed Church of Hudsonville
     denomination: URCNA
     presbytery: Michigan
     worship_address: 6442 36th Ave. Hudsonville MI 49426
     mailing_address: 6442 36th Ave. Hudsonville MI 49426
+    latitude: 42.88617
+    longitude: -85.86978
     phone: (616) 669-2190
-    email: office@coernetsoneurc.com
-    website: https://www.cornerstoneurc.com/
+    email: office@cornerstoneurc.com
+    website: https://www.cornerstoneurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-covenant-chinese-reformed-church-900-south-sunkist-street-anaheim-ca-92806
+    name: Covenant Chinese Reformed Church
+    denomination: URCNA
+    worship_address: 900 South Sunkist Street Anaheim CA 92806
+    latitude: 33.827949
+    longitude: -117.879973
+    phone: (714) 538-1057
+    email: info@ccreformed.org
+    website: https://www.ccreformed.org
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-christian-church-wyoming-on
     name: Covenant Christian Church
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 5783 Camlachie Rd. Wyoming ON N0N 1T0
     mailing_address: P.O. Box 774 Wymoning ON N0N 1T0
+    latitude: 42.9761
+    longitude: -82.1641
     phone: (519) 845-0758
     email: cccclerk@slicc.ca
-    website: https://covchristian.com/contact
+    website: https://www.covchristian.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-grace-reformed-church-lyden-wa
     name: Covenant Grace Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 1227 Loomis Trail Rd. Lynden WA 98264
+    worship_address: 1227 Loomis Trail Road Lynden WA 98264
     mailing_address: 1227 Loomis Trail Rd. Lynden WA 98264
+    latitude: 48.949585
+    longitude: -122.547757
     phone: (360) 354-2781
-    email: cgrchurch@hotmail.com
-    website: https://www.covenantgracereformedchurch.org/
+    email: clerkcgrchurch@outlook.com
+    website: https://www.covenantgracereformedchurch.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-reformed-church-carbondale-pa
-    name: Covenant Reformed Church
+    name: Covenant Reformed Church of Carbondale
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 47 S. Church St. Cardonedale PA 18407
+    worship_address: 47 S. Church St Carbondale PA 18407
     mailing_address: 47 S. Church St. Cardonedale PA 18407
+    latitude: 41.5699
+    longitude: -75.5015
     phone: (570) 282-6400
     email: info@covenantrc.org
-    website: https://www.covenantrc.org/
+    website: http://www.covenantrc.org/
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-reformed-church-grande-prairie-ab
-    name: Covenant Reformed Church
+    name: Covenant Reformed Church of Grande Prairie
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: 10803 94th St. Grand Prairie AB T8V 1Y8
+    worship_address: 10803 94th St. Grande Prairie AB T8V 1Y8
     mailing_address: 10803 94th St. Grand Prairie AB T8V 1Y8
+    latitude: 55.1782
+    longitude: -118.778
     phone: (587) 771-0374
     email: clerk@grandeprairieurc.org
-    website: https://grandeprairieurc.org/
+    website: https://www.grandeprairieurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-reformed-church-kansas-city-mo
-    name: Covenant Reformed Church
+    name: Covenant Reformed Church of Kansas City
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 9511 Lane Ave. Kansas City MO 64134
+    worship_address: 9511 Lane Ave Kansas City MO 64134
     mailing_address: 9511 Lane Ave. Kansas City MO 64134
+    latitude: 38.9508
+    longitude: -94.4799
     phone: (816) 765-0882
-    email: covenantkcwebsite@gmail.com
-    website: https://www.covenantreformed.org/
+    email: pastor@covenantreformed.org
+    website: https://www.covenantreformed.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-reformed-church-missoula-mt
-    name: Covenant Reformed Church
+    name: Covenant Reformed Church of Missoula
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 2512 Sunset Lane Missoula MT 59804
     mailing_address: 2512 Sunset Lane Missoula MT 59804
+    latitude: 46.858297
+    longitude: -114.040293
     phone: (406) 203-2515
     email: info@missoulaurc.com
-    website: https://www.missoulaurc.com/
+    website: https://www.missoulaurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-reformed-church-of-toronto-toronto-on
     name: Covenant Reformed Church of Toronto
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 265 Albion Rd. Toronto ON M9W 3P1
     mailing_address: 265 Albion Rd. Toronto ON M9W 3P1
+    latitude: 43.7208
+    longitude: -79.5453
     phone: (416) 747-1179
     email: reformedtoronto@gmail.com
-    website: http://reformedtoronto.org/
+    website: https://www.reformedtoronto.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-reformed-church-pella-ia
-    name: Covenant Reformed Church
+    name: Covenant Reformed Church of Pella
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 2805 Fifield Rd. Pella IA 50219
+    worship_address: 2805 Fifield Road Pella IA 50219
     mailing_address: 2805 Fifield Rd. Pella IA 50219
+    latitude: 41.407373
+    longitude: -92.951135
     phone: (641) 620-1777
     email: pellacovenant@gmail.com
-    website: https://www.covenantpella.org/
+    website: https://www.covenantpella.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-united-reformed-church-bryon-center-mi
-    name: Covenant United Reformed Church
+    name: Covenant United Reformed Church of Byron Center
     denomination: URCNA
     presbytery: Michigan
     worship_address: 58 100th St. Byron Center MI 49315
     mailing_address: 58 100th St. Byron Center MI 49315
-    phone: (616) 890-5959
+    latitude: 42.7826
+    longitude: -85.6604
+    phone: (616) 890-5950
     email: clerk.curcb@gmail.com
-    website: https://covenanturc.com/
+    website: https://www.covenanturc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-united-reformed-church-colorado-springs-co
-    name: Covenant United Reformed Church
+    name: Covenant United Reformed Church of Colorado Springs
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: 1218 Prairie Rd. Colorado Springs CO 80909
+    worship_address: 4825 Mallow Rd. Colorado Springs CO 80907
     mailing_address: 8808 Wolf Lake Dr. Colorado Springs CO 80924
-    phone: (401) 932-1732
+    latitude: 38.897353
+    longitude: -104.811064
+    phone: (719) 314 - 9559
     email: info@urccovenant.org
-    website: https://www.urccovenant.org/
+    website: https://www.urccovenant.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-united-reformed-church-fresno-ca
-    name: Covenant United Reformed Church
+    name: Covenant United Reformed Church of Fresno
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 2775 E. Shaw Ave. Fresno CA 93710
     mailing_address: 2775 E. Shaw Ave. Fresno CA 93710
+    latitude: 36.8075
+    longitude: -119.73608
     phone: (559) 276-7382
-    email: Email previously listed, clerk@graceurc.org, was from the UCR's website. Replaced with different email
-    website: https://www.fresnourc.com/
+    email: westminsteropc@comcast.net
+    website: https://www.fresnourc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-united-reformed-church-kalamazoo-mi
-    name: Covenant United Reformed Church
+    name: Covenant United Reformed Church of Kalamazoo
     denomination: URCNA
     presbytery: Michigan
     worship_address: 3724 Lovers Lane Kalamazoo MI 49001
     mailing_address: 3724 Lovers Lane Kalamazoo MI 49001
-    phone: (269) 345-3355
-    email: covenanturckazz@gmail.com
-    website: https://www.covenant-urc.org/
+    latitude: 42.2547
+    longitude: -85.5704
+    phone: (616) 259-0172
+    email: christopher.engelsma@tutamail.com
+    website: https://www.covenant-urc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-covenant-united-reformed-church-of-saskatoon-1801-lorne-ave-saskatoon-sk-s
+    name: Covenant United Reformed Church of Saskatoon
+    denomination: URCNA
+    worship_address: 1801 Lorne Ave. Saskatoon SK S7H 1Y5
+    latitude: 52.107986
+    longitude: -106.670018
+    phone: (306) 222-8455
+    email: clerk.covenanturc@gmail.com
+    website: http://www.covenanturc.ca/
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-covenant-united-reformed-church-pantego-nc
-    name: Covenant United Reformed Church
+    name: Covenant United Reformed Church of Pantego
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 24599 Hwy. 264 Pantego NC 27860
+    worship_address: 24599 Highway 264 East Pantego NC 27860
     mailing_address: P.O. Box 9 Pantego NC 27860
+    latitude: 35.579
+    longitude: -76.6797
     phone: (252) 935-2002
-    email: clerk@covenant@gmail.com
-    website: https://www.covenanturc.org/
+    email: clerkcovenant@gmail.com
+    website: https://www.covenanturc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-dayspring-united-reformed-church-boise-id
-    name: Dayspring United Reformed Church
+    name: Dayspring Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 3102 Palouse St. Boise ID 83707
+    worship_address: 2323 S Vista Ave. Boise ID 83705
     mailing_address: 3102 Palouse St. Boise ID 83707
+    latitude: 43.581288
+    longitude: -116.214342
     phone: (208) 484-3700
     email: church@dayspringboise.com
-    website: https://dayspringboise.com/
+    website: https://www.dayspringboise.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-doon-united-reformed-church-doon-ia
     name: Doon United Reformed Church
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 608 Rice Ave. Doon IA 51235
     mailing_address: 608 Rice Ave. Doon IA 51235
-    phone: (712) 726-3314
-    email: info@doonurc.org
-    website: https://www.doonurc.org/
+    latitude: 43.2733
+    longitude: -96.2344
+    phone: (712) 470-6210
+    email: jrvanbeek@premieronline.net
+    website: https://www.doonurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-dutton-united-reformed-church-dutton-mi
     name: Dutton United Reformed Church
     denomination: URCNA
     presbytery: Michigan
-    worship_address: 6950 Hanna Lake Ave. SE Caledonia MI 49316
+    worship_address: 6950 Hanna Lake Ave. SE Dutton MI 49316
     mailing_address: 6950 Hanna Lake Ave. SE Caledonia MI 49316
+    latitude: 42.838492
+    longitude: -85.583853
     phone: (616) 698-6850
     email: office@duttonurc.org
-    website: http://www.duttonurc.org/
+    website: https://www.duttonurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-eastmanville-united-reformed-church-coopersville-mi
     name: Eastmanville United Reformed Church
     denomination: URCNA
     presbytery: Michigan
     worship_address: 6845 Leonard St. Coopersville MI 49404
     mailing_address: 6845 Leonard St. Coopersville MI 49404
+    latitude: 43.0168
+    longitude: -85.9568
     phone: (616) 997-9554
     email: jephnobel@gmail.com
-    website: https://www.eastmanvilleurc.org/
+    website: https://www.eastmanvilleurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-emmanuel-united-reformed-church-barrhead-ab
-    name: Emmanuel United Reformed Church
+    name: Emmanuel Reformed Church of Neerlandia
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: 5102 60th St. Barrhead AB T7N 1A1
+    worship_address: 5102 60th Street Barrhead AB T7N 1A1
     mailing_address: Box 4641, STN Main Barrhead AB T7N 1A5
-    phone: (780) 674-4229
-    email: ercbulletin@gmail.com
-    website: http://www.emmanuelurc.org/contact
+    latitude: 54.121687
+    longitude: -114.420608
+    phone: (250) 877-8302
+    email: neerlandiaurc@xplornet.com
+    website: https://www.emmanuelurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-escondido-united-reformed-church-escondido-ca
     name: Escondido United Reformed Church
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: 1864 N Broadway Escondido CA 92926
+    worship_address: 1864 N. Broadway Escondido CA 92026
     mailing_address: 1864 N Broadway Escondido CA 92926
+    latitude: 33.152881
+    longitude: -117.090941
     phone: (760) 745-1679
     email: office@escondidourc.org
-    website: https://www.escondidourc.org/
+    website: https://www.escondidourc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-faith-reformed-church-telkwa-bc
-    name: Faith Reformed Church
+    name: Faith Reformed Church of Telkwa
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: P.O. Box 504 Telkwa BC V0J 2X0
+    worship_address: 1170 Highway 16 Telkwa BC V0J 2X0
     mailing_address: P.O. Box 504 Telkwa BC V0J 2X0
+    latitude: 54.709057
+    longitude: -127.05928
     phone: (250) 846-9710
-    email: frclerk@gmail.com
-    website: https://telkwafaithurc.com/
+    email: frctclerk@gmail.com
+    website: https://www.telkwafaithurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-faith-reformed-church-west-olive-mi
-    name: Faith Reformed Church
+    name: Faith United Reformed Church of Holland
     denomination: URCNA
     presbytery: Michigan
-    worship_address: 8270 120th Ave. West Olive MI 49460
+    worship_address: 8270 120th Ave. Holland MI 49460
     mailing_address: 8270 120th Ave. West Olive MI 49460
+    latitude: 42.919259
+    longitude: -86.080637
     phone: (616) 875-7533
-    email: brandon@summitsalesgrp.com
-    website: https://www.faithurc.net/
+    email: faithurcclerk@gmail.com
+    website: https://www.faithurc.net
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-faith-united-reformed-church-beecher-il
-    name: Faith United Reformed Church
+    name: Faith United Reformed Church of Beecher
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 130 West Corning Rd. Beecher IL 60401
     mailing_address: P.O. Box 729 Beecher IL 60401
+    latitude: 41.326705
+    longitude: -87.615189
     phone: (708) 946-3210
-    email: faithurcclerk@faithurc.org
-    website: https://faithurc.org/
+    email: elders@faithurc.org
+    website: https://www.faithurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-first-united-reformed-church-chino-ca
-    name: First United Reformed Church
+    name: First United Reformed Church of Chino
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: 6159 Riverside Dr. Chino CA 91710
+    worship_address: 6159 Riverside Drive Chino CA 91710
     mailing_address: 6159 Riverside Dr. Chino CA 91710
+    latitude: 34.0191
+    longitude: -117.671
     phone: (909) 591-9111
     email: office@chinourc.org
-    website: http://www.chinourc.org/
+    website: https://www.chinourc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-first-united-reformed-church-of-oak-lawn-oak-lawn-il
     name: First United Reformed Church of Oak Lawn
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 9350 S 54th Ave. Oak Lawn IL 60453
     mailing_address: 9401 S 54th Ave.Oak Lawn IL 60453
+    latitude: 41.7225
+    longitude: -87.7557
     phone: (708) 636-0758
     email: oaklawnurc@gmail.com
-    website: https://www.oaklawnurc.org/
+    website: https://www.oaklawnurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-gig-harbor-united-reformed-church-gig-harbor-wa
     name: Gig Harbor United Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 3177 Harborview Dr.Gig Harbor WA 98335
+    worship_address: 3008 36th St NW Gig Harbor WA 98335
     mailing_address: P.O. Box 1535 Gig Harbor WA 98335
-    phone: (218) 316-4409
+    latitude: 47.289634
+    longitude: -122.578796
+    phone: (616) 239-6190
     email: pastor@gigharborurc.org
-    website: https://www.gigharborurc.org/
+    website: https://www.gigharborurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-grace-reformed-bible-church-newton-nj
     name: Grace Reformed Bible Church
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 23 Thompson St. Newton NJ 7860
+    worship_address: 23 Thompson Street Newton NJ 07860
     mailing_address: P.O. Box 279 Newton NJ 7860
-    phone: (973) 362-8531
-    email: edyie4@gmail.com
-    website: https://www.newtoncov.org/
+    latitude: 41.056246
+    longitude: -74.759196
+    phone: (973) 383-9635
+    email: pastorverhoef@gmail.com
+    website: https://www.newtoncov.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-grace-reformed-church-dunnville-on
-    name: Grace Reformed Church
+    name: Grace Reformed Church, Dunnville
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 514 George St. Dunnville ON N1A 2X1
     mailing_address: P.O. Box 85 Dunnville ON N1A 2X1
+    latitude: 42.91104
+    longitude: -79.62702
     phone: (905) 774-6877
-    email: grace.clerk@gmail.comm
-    website: https://www.dunnvilleurc.com/
+    email: grace.clerk@gmail.com
+    website: https://www.dunnvilleurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-grace-reformed-church-jersey-city-nj
-    name: Grace Reformed Church
+    name: Grace Reformed Church of Jersey City
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 240 Fairmount Ave. Jersey City NJ 7306
+    worship_address: 240 Fairmount Ave. Jersey City NJ 07306
     mailing_address: 924 Bergen Ave. 272 Jersey City NJ 7306
+    latitude: 40.723008
+    longitude: -74.068612
     phone: (917) 204-1775
     email: jerseycitygrace@gmail.com
-    website: https://jerseycitygrace.org/home
+    website: https://www.jerseycitygrace.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-grace-reformed-church-kelowna-bc
-    name: Grace Reformed Church
+    name: Grace Reformed Church in Kelowna
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: 1710 Garner Rd.
+    worship_address: 1710 Garner Road Kelowna BC V1P 1E5
     mailing_address: 101-2293 Leckie Rd. Kelowna BC V1X 6Y5
+    latitude: 49.867721
+    longitude: -119.364697
     phone: (250) 762-3998
     email: gracereformedkelowna@gmail.com
-    website: https://www.gracereformedkelowna.com/
+    website: https://www.gracereformedkelowna.com
     status: active
-    source: kml_import
-  - id: urcna-grace-reformed-church-leduc-county-ab
-    name: Grace Reformed Church
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-grace-reformed-church-of-leduc-leduc-county-ab-t4x-2k3
+    name: Grace Reformed Church of Leduc
     denomination: URCNA
-    presbytery: Western Canada
-    worship_address: 49445, RR 255 Leduc County AB T9E 2X1
-    mailing_address: P.O. Box 3244 Leduc AB T9E 6M1
+    worship_address: . Leduc County AB T4X 2K3
+    latitude: 53.259213
+    longitude: -113.632726
     phone: (780) 986-7855
     email: reformed.leduc@gmail.com
+    website: https://www.graceleduc.org
     status: active
-    source: kml_import
-  - id: urcna-grace-torrance-united-reformed-church-torrance-ca
-    name: Grace Torrance United Reformed Church
-    denomination: URCNA
-    presbytery: Southwest U.S.
-    worship_address: 2400 W. Carson St. Suite 120 Torrance CA 90501
-    mailing_address: 2400 W. Carson St. Suite 120 Torrance CA 90501
-    phone: (310) 782-7019
-    email: info@graceurctorrance.org
-    website: https://gracetorrance.org/
-    status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-grace-united-reformed-church-alto-mi
-    name: Grace United Reformed Church
+    name: Grace United Reformed Church of Alto
     denomination: URCNA
     presbytery: Michigan
     worship_address: 9255 84th St. SE Alto MI 49302
     mailing_address: 9255 84th St. SE Alto MI 49302
+    latitude: 42.8126
+    longitude: -85.4363
     phone: (616) 891-8440
     email: secretary@graceurcmi.com
     website: https://graceurcmi.com/
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-grace-united-reformed-church-kennewick-wa
-    name: Grace United Reformed Church
+    name: Grace United Reformed Church of Kennewick
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 2500 W 4th Ave. Kennewick WA 99336
+    worship_address: 2500 W. 4th Ave Kennewick WA 99336-3179
     mailing_address: 2500 W 4th Ave. Kennewick WA 99336
+    latitude: 46.206
+    longitude: -119.154
     phone: (509) 586-6657
-    email: craig@graceurc.org
-    website: https://www.graceurc.org/
+    email: gurcclerk@graceurc.org
+    website: https://www.graceurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-grace-united-reformed-church-milwaukie-or
-    name: Grace United Reformed Church
+    name: Grace United Reformed Church of Portland
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 2800 Concord Rd. Milwaukie OR 97267
+    worship_address: 2800 Concord Rd Milwaukie OR 97267
     mailing_address: 2800 Concord Rd. Milwaukie OR 97267
-    phone: (503) 619-7387
-    email: soeverman@gmail.com
-    website: https://www.graceunitedreformedchurch.org/
+    latitude: 45.406474
+    longitude: -122.634193
+    phone: (503) 984-1475
+    email: grace.urcna@gmail.com
+    website: https://www.graceunitedreformedchurch.org
     status: active
-    source: kml_import
-  - id: urcna-grace-united-reformed-church-oro-station-on
-    name: Grace United Reformed Church
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-grace-united-reformed-church-of-simcoe-county-80-15-16-sideroad-east-oro-m
+    name: Grace United Reformed Church (of Simcoe County)
     denomination: URCNA
-    presbytery: Ontario East
-    worship_address: 80 Sideroad 15/16 E Oro Station ON L0L 2E0
-    mailing_address: P.O. Box 2668 Orillia ON L3V 7C1
-    latitude: 44.504655
-    longitude: -79.55721
-    phone: (905) 449-7259
+    worship_address: 80 15/16 Sideroad East Oro-Medonte ON L0L 2E0
+    latitude: 44.504704
+    longitude: -79.551466
+    phone: (705) 345-9544
     email: graceurcclerk@gmail.com
-    website: http://www.graceurc.com/Welcome.html
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-grace-united-reformed-church-of-torrance-2400-w-carson-st-suite-120-torran
+    name: Grace United Reformed Church of Torrance
+    denomination: URCNA
+    worship_address: 2400 W. Carson St. Suite 120 Torrance CA 90501
+    latitude: 33.8312
+    longitude: -118.326
+    phone: (310) 782-7019
+    email: GraceURC@graceurctorrance.org
+    website: https://www.graceurctorrance.org
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-grace-united-reformed-church-waupun-wi
-    name: Grace United Reformed Church
+    name: Grace United Reformed Church of Waupun
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 601 Buwalda Dr. Waupun WI 53963
+    worship_address: 601 Buwalda Drive Waupun WI 53963
     mailing_address: 601 Buwalda Dr. Waupun WI 53963
+    latitude: 43.614409
+    longitude: -88.724367
     phone: (920) 324-2924
     email: pastor@waupungraceurc.org
-    website: https://www.waupungraceurc.org/
+    website: https://www.WaupunGraceURC.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-high-desert-united-reformed-church-victorville-ca
     name: High Desert United Reformed Church
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: Community Buliding, 12975 Rolling Ridge Dr. Victorville CA 92395
+    worship_address: Community Building, 12975 Rolling Ridge Dr. Victorville CA 92395
     mailing_address: P.O. Box 3418 Victorville CA 92395
+    latitude: 34.518935
+    longitude: -117.211628
     phone: (760) 951-0809
     email: pastor@highdeserturc.org
-    website: https://www.highdeserturc.org/
+    website: https://www.highdeserturc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-hills-unitred-reformed-church-410-s-central-ave-hills-mn-56138
-    name: Hills Unitred Reformed Church
+    name: Hills United Reformed Church
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 410 S. Central Ave. Hills MN 56138
     mailing_address: P.O. Box 485 Hills MN 56138
+    latitude: 43.5257
+    longitude: -96.3577
     phone: (507) 962-3254
     email: hillsurc@alliancecom.net
-    website: http://www.hillsurc.com/index.htm
+    website: https://www.hillsurc.com
     status: active
-    source: kml_import
-  - id: urcna-hope-centre-brampton-on
-    name: Hope Centre
-    denomination: URCNA
-    presbytery: Southwestern Ontario
-    worship_address: 8999 The Gore Rd. Brampton ON L6P 2P7
-    mailing_address: 72 Stevenson Rd. Etobicoke ON M9V 3J5
-    phone: (416) 740-0543
-    email: hopecentre@primus.ca
-    website: https://www.hope-centre.ca/
-    status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-hope-reformed-church-brampton-on
     name: Hope Reformed Church
     denomination: URCNA
     presbytery: Ontario East
-    worship_address: 375 Clark Blvd. Bramption ON L6T 2E2
+    worship_address: 375 Clark Blvd Brampton ON L6T 2E2
     mailing_address: P.O. Box 36029 Bramption ON L6S 6A3
+    latitude: 43.71914
+    longitude: -79.71092
     phone: (905) 872-6072
-    email: clerk@hopereformedchurch.com
-    website: https://www.hopereformedchurch.ca/
+    email: clerk@hopereformedchurch.ca
+    website: https://www.hopereformedchurch.ca
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-hope-urc-of-mitchell-160-wellington-street-mitchell-on-n0k1n0
+    name: Hope URC of Mitchell
+    denomination: URCNA
+    worship_address: 160 Wellington Street Mitchell ON N0K1N0
+    latitude: 43.480529
+    longitude: -81.191564
+    phone: (226) 377-9593
+    email: hopeurcclerk@outlook.com
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-hudson-valley-united-reformed-church-new-hampton-ny
     name: Hudson Valley United Reformed Church
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 1043 County Route 12 New Hampton NY 10958
     mailing_address: 1043 County Route 12 New Hampton NY 10958
+    latitude: 41.3716
+    longitude: -74.4418
     phone: (845) 355-2556
     email: hossink@frontiernet.net
-    website: https://www.hudsonvalleyunitedreformedchurch.com/
+    website: https://www.hvurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-immanuel-covenant-reformed-church-abbotsford-bc
     name: Immanuel Covenant Reformed Church
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: 35063 Page Rd. Abbotsford BC V3G 1N8
+    worship_address: 35063 Page Road Abbotsford BC V3G 1N8
     mailing_address: P.O. Box 344 Abbotsford BC V2S 6Z6
+    latitude: 49.1204
+    longitude: -122.254
     phone: (604) 826-8854
-    email: clerk@abbotsfordurc.org
-    website: https://www.abbotsfordurc.org/
+    email: abbotsfordurc@gmail.com
+    website: https://www.abbotsfordurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-immanuel-felloship-church-kalamazoo-mi
-    name: Immanuel Felloship Church
+    name: Immanuel Fellowship Church of Kalamazoo
     denomination: URCNA
     presbytery: Michigan
-    worship_address: 6015 West H Ave. Kalamazoo MI 49009
+    worship_address: 6015 West H Avenue Kalamazoo MI 49009
     mailing_address: 6015 West H Ave. Kalamazoo MI 49009
+    latitude: 42.316944
+    longitude: -85.668596
     phone: (269) 375-4012
-    email: reformedifc@gmail.com
-    website: https://www.reformedifc.com/
+    email: billboek@hotmail.com
+    website: https://www.reformedIFC.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-immanuel-reformed-church-bolton-on
-    name: Immanuel Reformed Church
+    name: Immanuel Reformed Church of Bolton
     denomination: URCNA
     presbytery: Ontario East
     worship_address: 110 King St. W Bolton ON L7E 1A2
     mailing_address: 110 King St. W Bolton ON L7E 1A2
-    phone: (905) 859-3425
-    email: mauricehl@yahoo.com
-    website: https://www.immanuelreformed.com/
+    latitude: 43.9017
+    longitude: -79.6553
+    phone: (416) 435-9961
+    email: clerk@immanuelreformed.com
+    website: https://www.immanuelreformed.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-immanuel-s-reformed-church-salem-or
-    name: Immanuel's Reformed Church
+    name: Immanuel's Reformed Church of Salem
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 4653 Sunnyview Rd. NE Salem OR 97305
+    worship_address: 4653 Sunnyview Road NE Salem OR 97305
     mailing_address: 4653 Sunnyview Rd. NE Salem OR 97305
+    latitude: 44.9548
+    longitude: -122.969
     phone: (503) 581-6764
     email: toddjoling@gmail.com
-    website: https://immanuelsreformed.org/
+    website: https://www.immanuelsreformed.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-immanuel-united-reformed-church-demotta-in
-    name: Immanuel United Reformed Church
+    name: Immanuel United Reformed Church of DeMotte
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 9991 W. 1200 N. DeMotte IN 46310
     mailing_address: 9991 W. 1200 N. DeMotte IN 46310
+    latitude: 41.1946
+    longitude: -87.1971
     phone: (219) 987-6247
-    email: immanuelurcclerk@gmail.com
-    website: https://www.immanuelurcdemotte.org/
+    email: immanuelurcsecretary@gmail.com
+    website: https://www.immanuelurcdemotte.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-immanuel-united-reformed-church-jordan-on
-    name: Immanuel United Reformed Church
+    name: Immanuel United Reformed Church of Jordan
     denomination: URCNA
     presbytery: Ontario East
-    worship_address: 2900 Fourth Ave. Jordan ON L0R 1S0
+    worship_address: 2900 Fourth Avenue Jordan ON L0R 1S0
     mailing_address: P.O. Box 279 Jordan Station ON L0R 1S0
-    phone: (905) 323-5214
+    latitude: 43.144836
+    longitude: -79.367981
+    phone: (905) 562-8223
     email: clerk@immanuelurc.com
-    website: https://www.immanuelurc.com/
+    website: https://www.immanuelurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-immanuel-united-reformed-church-listowel-on
-    name: Immanuel United Reformed Church
+    name: Immanuel United Reformed Church of Listowel
     denomination: URCNA
     presbytery: Southwestern Ontario
-    worship_address: 750 Davidson Ave. North Listowel ON N4W 3H2
+    worship_address: 750 Davidson Avenue North Listowel ON N4W 3H2
     mailing_address: P.O. Box 55 Listowel ON N2W 3H2
+    latitude: 43.7318
+    longitude: -80.9538
     phone: (519) 291-6286
     email: consistoryclerk@urclistowel.com
-    website: https://urclistowel.com/
+    website: https://www.urclistowel.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-indy-reformed-church-westfield-in
     name: Indy Reformed Church
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 16231 Carey Rd. Westfield IN 46074
     mailing_address: 46060 Sandpiper Ct. Noblesville IN 46060
-    phone: (661) 559-2556
+    latitude: 40.02439
+    longitude: -86.10696
+    phone: (661) 599-2556
     email: indyreformed@gmail.com
-    website: https://www.indyurc.org/
+    website: https://indyurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-inheritance-urc-418-s-citrus-rd-goodyear-az-85338
+    name: Inheritance URC
+    denomination: URCNA
+    worship_address: 418 S Citrus Rd Goodyear AZ 85338
+    latitude: 33.441944
+    longitude: -112.445287
+    phone: (520) 709-8940
+    website: https://www.inheritanceurc.org
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-living-water-reformed-church-brantford-on
     name: Living Water Reformed Church
     denomination: URCNA
     presbytery: Southwestern Ontario
-    worship_address: 22 Holiday Dr. Brantford ON N3R 7J4
+    worship_address: 22 Holiday Drive Brantford ON N3R 7J4
     mailing_address: 22 Holiday Dr. Brantford ON N3R 7J4
+    latitude: 43.16375
+    longitude: -80.23952
     phone: (289) 667-3667
-    email: info@lwrchurch.ca
-    website: https://livingwaterreformedchurch.com/
+    email: clerk@livingwaterreformedchurch.com
+    website: https://www.livingwaterreformedchurch.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-lynden-united-reformed-church-lynden-wa
     name: Lynden United Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 8650 Benson Rd. Lynden WA 98264
     mailing_address: P.O. Box 593 Lynden WA 98264
+    latitude: 48.9554
+    longitude: -122.463
     phone: (360) 656-6140
-    email: bulletin@lyndenurc.org
-    website: https://www.lyndenurc.org/
+    email: clerk@lyndenurc.org
+    website: https://www.lyndenurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-lynwood-united-reformed-church-lynwood-il
     name: Lynwood United Reformed Church
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 1990 East Glenwood-Dyer Rd. Lynwood IL 60411
     mailing_address: P.O. Box 685 Lansing IL 60438
+    latitude: 41.530098
+    longitude: -87.569017
     phone: (708) 474-4100
-    email: kdevries@lynwood.org
-    website: https://www.lynwoodurc.org/
+    email: pastoralons@yahoo.com
+    website: https://www.lynwoodurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-madison-reformed-church-madison-in
     name: Madison Reformed Church
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 309 E. 5th St. Madison IN 47250
+    worship_address: 309 E. 5th St Madison IN 47250
     mailing_address: 509 West St. Madison IN 47250
+    latitude: 38.739899
+    longitude: -85.37674
     phone: (812) 493-9133
     email: contact@madisonreformed.com
-    website: https://www.madisonreformed.com/
+    website: https://www.madisonreformed.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-messiah-s-reformed-fellowship-new-york-ny
     name: Messiah's Reformed Fellowship
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 61 Gramercy Park North New York NY 10010
     mailing_address: 6823 Ft. Hamilton Pkwy. 136 Brooklyn NY 11219
+    latitude: 40.738769
+    longitude: -73.986577
     phone: (646) 450-8849
-    email: contact@merfnyc.com
-    website: https://merfnyc.org/
+    email: contact@merfnyc.org
+    website: https://www.merfnyc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-new-covenant-united-reformed-church-twin-falls-id
     name: New Covenant United Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 1306 Filer Ave. E. Twin Falls ID 83301
     mailing_address: 1306 Filer Ave. E. Twin Falls ID 83301
+    latitude: 42.5666
+    longitude: -114.452
     phone: (208) 735-8285
     email: newcovenanturc@gmail.com
-    website: https://newcovenanturc.org/
+    website: https://www.newcovenanturc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-new-haven-united-reformed-church-new-haven-vt
     name: New Haven United Reformed Church
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 1660 Eathan Allen Hwy Route 7 New Haven VT 5472
+    worship_address: 1660 Ethan Allen Highway - Route 7 New Haven VT 05472
     mailing_address: P.O. Box 9 New Haven VT 5472
+    latitude: 44.07199
+    longitude: -73.172635
     phone: (802) 388-1345
     email: newhavenvturc@gmail.com
-    website: http://www.nhurc.org/
+    website: https://www.nhurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-new-horizon-church-scarborough-on
-    name: New Horizon Church
+    name: New Horizon United Reformed Church
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 2300 Bridletowne Circle Scarborough ON M1W 2L2
     mailing_address: 4 Littleborough Court Scarborough ON M1C 4S6
-    phone: (647) 389-2729
+    latitude: 43.799333
+    longitude: -79.313808
+    phone: (416) 335-0958
     email: mitchellpersaud@gmail.com
-    website: https://www.newhorizonchurch.ca/wp/
+    website: https://www.newhorizonchurch.ca
     status: active
-    source: kml_import
-  - id: urcna-new-westminster-united-reformed-church-new-westminster-bc
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-new-westminster-united-reformed-church-701-6th-street-new-westminster-bc-v
     name: New Westminster United Reformed Church
     denomination: URCNA
-    presbytery: Western Canada
-    worship_address: 701 6th St. New Westminster BC V3L 3C6
-    mailing_address: 701 6th St. New Westminster BC V3L 3C6
-    phone: (604) 515-7555
+    worship_address: 701 6th Street New Westminster BC V3L 3C6
+    latitude: 49.214906
+    longitude: -122.922463
+    phone: (778) 714-3215
     email: newwesturc@gmail.com
-    website: https://Website not found
+    website: https://www.newwesturc.ca
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-oak-glen-united-reformed-church-lansing-il
     name: Oak Glen United Reformed Church
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 2244 Indiana Ave. Lansing IL 60438
     mailing_address: 2244 Indiana Ave. Lansing IL 60438
-    phone: (708) 474-9576
-    email: facolvin@msn.com
-    website: http://www.oakglenurc.org/
+    latitude: 41.5667
+    longitude: -87.5626
+    phone: (708) 474-0172
+    email: clerk@oakglenurc.org
+    website: https://www.oakglenurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-oceanside-united-reformed-church-oceanside-ca
     name: Oceanside United Reformed Church
     denomination: URCNA
     presbytery: Southwest U.S.
     worship_address: 2605 Carlsbad Blvd. Carlsbad CA 92008
     mailing_address: 4318 Forest Ranch Way Oceanside CA 91761
+    latitude: 33.162875
+    longitude: -117.354554
     phone: (760) 803-0981
     email: pastor@oceansideurc.org
-    website: https://oceansideurc.org/
+    website: https://www.oceansideurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-ontario-united-reformed-church-ontario-ca
     name: Ontario United Reformed Church
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: 205 East Philadelphia St. Ontario CA 90257
+    worship_address: 205 East Philadelphia St. Ontario CA 91761
     mailing_address: 205 East Philadelphia St. Ontario CA 90257
+    latitude: 34.034
+    longitude: -117.649
     phone: (909) 986-9889
-    email: pastortaylorkern@yahoo.com
-    website: https://www.ontariourc.org/
+    email: ontariourc@gmail.com
+    website: https://www.ontariourc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-parkland-united-reformed-church-ponoka-ab
-    name: Parkland United Reformed Church
+    name: Parkland Reformed Church
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: 261030 Twp Rd 422 Ponoka AB T4J 1R5
+    worship_address: . Ponoka AB T4J 1R5
     mailing_address: P.O. Box 4066 Ponoka AB T4J 1R5
+    latitude: 52.609302
+    longitude: -113.633774
     phone: (403) 783-1888
     email: clerk@parklandurc.org
-    website: https://parklandurc.org/index.php
+    website: https://www.parklandurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-pasadena-united-reformed-church-pasadena-ca
     name: Pasadena United Reformed Church
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: 1515 Garfield Ave. South Pasadena CA 91030
+    worship_address: 1515 Garfield Ave South Pasadena CA 91030
     mailing_address: P.O. Box 1737 Monrovia CA 91017
+    latitude: 34.144473
+    longitude: -118.039779
     phone: (626) 437-4944
-    email: office@pasadenaurc.org
-    website: https://www.pasadenaurc.org/
+    email: mjanbazian@verizon.net
+    website: https://www.pasadenaurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-peace-united-reformed-church-vancouver-wa
     name: Peace United Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 1450 NE 138th Ave. Vancouver WA 98684
+    worship_address: 5602 E. Mill Plain Blvd. Vancouver WA 98661
     mailing_address: 1450 NE 138th Ave. Vancouver WA 98684
+    latitude: 45.63415
+    longitude: -122.53305
     phone: (360) 506-8318
     email: chris@peaceurc.com
-    website: https://peaceurc.com/
+    website: https://www.peaceurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-pelham-united-reformed-church-1050-church-st-fenwick-on-l0s-1c0
+    name: Pelham United Reformed Church
+    denomination: URCNA
+    worship_address: 1050 Church St. Fenwick ON L0S 1C0
+    latitude: 43.023852
+    longitude: -79.36338
+    phone: (905) 658-6987
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-phoenix-united-reformed-church-phoenix-az
     name: Phoenix United Reformed Church
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: 2002 E. Missouri St. Phoenix AZ 85016
+    worship_address: 2002 E. Missouri Ave. Phoenix AZ 85016
     mailing_address: P.O. Box 44996 Phoenix AZ 85064
-    phone: (602) 955-1643
-    email: pastor@phoenixurc.org
-    website: https://www.phoenixurc.org/
+    latitude: 33.51703
+    longitude: -112.03827
+    phone: (480) 258-1358
+    email: clerk@phoenixurc.org
+    website: https://www.phoenixurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-pocono-reformed-bible-church-stroudsburg-pa
     name: Pocono Reformed Bible Church
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 7164 Business Route 209 Stroudsburgh PA 18360
+    worship_address: 7164 Business Route 209 Stroudsburg PA 18360
     mailing_address: 11 Schoolhouse Rd. East Stroudsburgh PA 18302
-    phone: (272) 200-2585
-    email: poconoreformed@gmail.com
-    website: https://www.poconoreformedbiblechurch.com/
+    latitude: 40.973427
+    longitude: -75.250287
+    phone: (570) 994-9494
+    email: ncostanzoprbc@gmail.com
+    website: https://www.poconoreformedbiblechurch.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-pompton-plains-reformed-bible-church-pompton-plains-nj
     name: Pompton Plains Reformed Bible Church
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 415 Blvd., County Rd 511 Alt Pompton Plains NJ 0 7444
+    worship_address: 415 Boulevard Pompton Plains NJ 07444
     mailing_address: 415 Blvd. Pompton Plains NJ 0 7444
+    latitude: 40.9642
+    longitude: -74.2951
     phone: (973) 835-4784
     email: office@pprbc.org
-    website: https://pprbc.org/
+    website: https://www.pprbc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-preakness-valley-united-reformed-church-wayne-nj
     name: Preakness Valley United Reformed Church
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 480 Valley Rd. Wayne NJ 0 7470
+    worship_address: 480 Valley Rd Wayne NJ 07470
     mailing_address: 480 Valley Rd. Wayne NJ 0 7470
+    latitude: 40.927392
+    longitude: -74.231164
     phone: (973) 628-1313
-    email: secretary.pvurc@gmail.com
-    website: https://www.pvurc.org/
+    email: pvurcconsistory@gmail.com
+    website: https://www.pvurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-providence-covenant-reformed-church-2520-patterson-avenue-armstong-bc-v0e1
+    name: Providence Covenant Reformed Church
+    denomination: URCNA
+    worship_address: 2520 Patterson Avenue Armstong BC V0E1B0
+    latitude: 50.447299
+    longitude: -119.19208
+    phone: (604) 826-8854
+    email: clerk@abbotsfordurc.org
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-providence-reformed-church-des-moines-ia
-    name: Providence Reformed Church
+    name: Providence Reformed Church of Des Moines
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 3615 University Ave. Des Moines IA 50311
+    worship_address: 3400 E. Euclid Avenue, Unit C Des Moines IA 50317
     mailing_address: 3615 University Ave. Des Moines IA 50311
+    latitude: 41.581642
+    longitude: -93.524971
     phone: (515) 707-8022
-    email: provrefchurch@gmail.com
-    website: https://www.providencerc.org/
+    email: ProvRefChurch@gmail.com
+    website: https://www.providenceRC.org
     status: active
-    source: kml_import
-  - id: urcna-providence-reformed-church-strathroy-on
-    name: Providence Reformed Church
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-providence-reformed-church-of-meridian-1150-e-pienza-st-meridian-id-83642
+    name: Providence Reformed Church of Meridian
     denomination: URCNA
-    presbytery: Southwestern Ontario
-    worship_address: 447 Seconrd St. Strathroy ON N7G 3H8
-    mailing_address: 447 Seconrd St. Strathroy ON N7G 3H8
-    phone: (519) 245-3600
-    email: clerk@providenceurc.com
-    website: http://strathroyurc.net/
+    worship_address: 1150 E Pienza St Meridian ID 83642
+    latitude: 43.575373
+    longitude: -116.379975
+    phone: (208) 466-4444
+    email: info@providenceurc.org
+    website: https://www.providenceurc.org/
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-providence-reformed-church-of-sioux-falls-47135-260th-st-sioux-falls-sd-57
+    name: Providence Reformed Church of Sioux Falls
+    denomination: URCNA
+    worship_address: 47135 260th St Sioux Falls SD 57107
+    latitude: 43.615581
+    longitude: -96.785493
+    phone: (605) 610-8394
+    email: providencesiouxfalls@gmail.com
+    website: https://www.providencesiouxfalls.com
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-providence-reformed-church-winnipeg-mb
-    name: Providence Reformed Church
+    name: Providence Reformed Church of Winnipeg
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: 2615 Henderson Hwy. East St. Paul MB R2E 0C4
+    worship_address: 2615 Henderson Hwy East St Paul MB R2E 0C4
     mailing_address: P.O. Box 28014 RPO North Kildonan Winnipeg MB R2G 4E9
+    latitude: 49.972091
+    longitude: -97.059081
     phone: (204) 654-1729
-    email: clerk@providencereformed.net
-    website: https://providencereformed.net/
+    email: wpgclerk@provurcna.ca
+    website: https://www.providencereformed.net
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-providence-united-reformed-church-of-strathroy-447-second-st-strathroy-on
+    name: Providence United Reformed Church of Strathroy
+    denomination: URCNA
+    worship_address: 447 Second St. Strathroy ON N7G 3J1
+    latitude: 42.9804
+    longitude: -81.6007
+    phone: (519) 245-3600
+    email: clerk@providenceurc.com
+    website: https://www.providenceurc.com
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-redeemer-reformation-church-regina-sk
     name: Redeemer Reformation Church
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: 3717 Hill Ave. Regina SK S4S 0X4
+    worship_address: 3717 Hill Avenue Regina SK S4S 0X4
     mailing_address: 3717 Hill Ave. Regina SK S4S 0X4
+    latitude: 50.4265
+    longitude: -104.634
     phone: (306) 585-1841
-    email: brian@redeemerchurch.ca
-    website: https://redeemerchurch.ca/home
+    email: elders@redeemerchurch.ca
+    website: https://www.redeemerchurch.ca
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-redeemer-reformed-church-golden-valley-mn-1300-lilac-dr-n-golden-valley-mn
+    name: Redeemer Reformed Church, Golden Valley, MN
+    denomination: URCNA
+    worship_address: 1300 Lilac Dr N Golden Valley MN 55422
+    latitude: 44.992129
+    longitude: -93.348488
+    phone: (218) 316-4409
+    email: pastor@redeemerreformed.org
+    website: https://redeemerreformed.org/
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-redeemer-united-reformed-church-anchorage-ak
-    name: Redeemer United Reformed Church
+    name: Redeemer United Reformed Church of Anchorage
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 1612 Ocean View Dr. Anchorage AK 99515
+    worship_address: 1612 Ocean View Dr Anchorage AK 99515
     mailing_address: 1612 Ocean View Dr. Anchorage AK 99515
+    latitude: 61.099399
+    longitude: -149.852357
     phone: (907) 317-9635
     email: info@akredeemer.org
-    website: https://www.akredeemer.org/?p=home
+    website: http://www.akredeemer.org/
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-redeemer-united-reformed-church-lacombe-ab
-    name: Redeemer United Reformed Church
+    name: Redeemer United Reformed Church of Lacombe
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: 4519 - 46th Ave. Lacombe AB T4L 9G9
+    worship_address: 4519 - 46 Avenue Lacombe AB T4L 0G9
     mailing_address: 4519 - 46th Ave. Lacombe AB T4L 9G9
+    latitude: 52.455863
+    longitude: -113.72363
     phone: (403) 789-9035
     email: clerk@redeemerurc.ca
-    website: https://redeemerurc.ca/
+    website: https://www.redeemerurc.ca
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-redeemer-united-reformed-church-orange-city-ia
-    name: Redeemer United Reformed Church
+    name: Redeemer United Reformed Church of Orange City
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 302 St. Paul Ave. SE Orange City IA 51041
     mailing_address: 302 St. Paul Ave. SE Orange City IA 51041
+    latitude: 43.0118
+    longitude: -96.0609
     phone: (712) 737-8749
-    email: secretary@redeemerurc.org
-    website: https://www.redeemerurc.org/
+    email: redeemerurcclerk@gmail.com
+    website: https://www.redeemerurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-redeemer-united-reformed-church-saint-john-in
-    name: Redeemer United Reformed Church
+    name: Redeemer United Reformed Church of Saint John
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 10681 Park Place Saint John IN 46373
     mailing_address: P.O. Box 37 Saint John IN 46373
+    latitude: 41.436575
+    longitude: -87.438336
     phone: (708) 935-6283
-    email: secretary@redeemerurc.com
-    website: http://www.redeemerurc.com/
+    email: Secretary@redeemerurc.com
+    website: https://www.redeemerurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-redeeming-grace-brantford-on
-    name: Redeeming Grace
+    name: Redeeming Grace Reformed Church
     denomination: URCNA
     presbytery: Southwestern Ontario
-    worship_address: 66 Port St. Brantford ON N3S 1Y4
+    worship_address: 66 Port Street Brantford ON N3S 1Y4
     mailing_address: 66 Port St. Brantford ON N3S 1Y4
+    latitude: 43.131381
+    longitude: -80.258398
     phone: (905) 818-3018
     email: clerk@redeeminggrace.ca
-    website: https://redeeminggrace.ca/
+    website: https://www.redeeminggrace.ca
     status: active
-    source: kml_import
-  - id: urcna-redemption-reformed-church-chilliwack-bc
-    name: Redemption Reformed Church
-    denomination: URCNA
-    presbytery: Western Canada
-    worship_address: 46048 Gore Ave. Chilliwack BC V2P 1Z6
-    mailing_address: 49208 Castleman Rd. Chilliwack BC V2P 6H4
-    phone: (250) 845-4425
-    email: redemptionreformedchurch2021@gmail.com
-    website: https://www.redemptionreformed.ca/
-    status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-rehoboth-united-reformed-church-ancaster-on
     name: Rehoboth United Reformed Church
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 77 Glancaster Rd. Ancaster ON L9G 3K9
     mailing_address: 77 Glancaster Rd. Ancaster ON L9G 3K9
+    latitude: 43.2086
+    longitude: -79.9284
     phone: (905) 574-5527
     email: rurcsecretary@gmail.com
-    website: https://rehobothurc.ca/
+    website: https://www.rehobothurc.ca
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-river-of-life-niagrar-falls-on
-    name: River of Life
+    name: River of Life United Reformed Church
     denomination: URCNA
     presbytery: Ontario East
-    worship_address: 4189 Stanley Ave. Niagara Falls ON L2E 4Z2
+    worship_address: 4189 Stanley Avenue Niagara Falls ON L2E 4Z2
     mailing_address: 4189 Stanley Ave. Niagara Falls ON L2E 4Z2
+    latitude: 43.112811
+    longitude: -79.086482
     phone: (905) 348-7424
     email: rbultje@icloud.com
     website: https://www.riveroflifeniagarafalls.com/
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-rock-valley-united-reformed-church-rock-valley-ia
     name: Rock Valley United Reformed Church
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 2485 300th St. Rock Valley IA 51247
     mailing_address: 2485 300th St. Rock Valley IA 51247
+    latitude: 43.2164
+    longitude: -96.3012
     phone: (712) 476-6050
     email: clerk.rvurc@gmail.com
-    website: http://www.rockvalleyurc.com/
+    website: https://www.rockvalleyurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-salem-united-reformed-church-bowmanville-on
     name: Salem United Reformed Church
     denomination: URCNA
     presbytery: Ontario East
-    worship_address: 2607 Concession Rd. 4 Bowmanville ON L1C 3L1
+    worship_address: 2607 Concession Road 4 Bowmanville ON L1C 3L1
     mailing_address: P.O. Box 321 Bowmanville ON L1C 3L1
+    latitude: 43.9152
+    longitude: -78.6822
     phone: (905) 263-8333
     email: clerk@salemurc.org
-    website: https://www.salemurc.org/
+    website: https://www.salemurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-santa-clarita-united-reformed-church-santa-clarita-ca
     name: Santa Clarita United Reformed Church
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: 23670 Newhall Ranch Rd. Santa Clarita CA 91355
+    worship_address: 26860 Seco Canyon Road Santa Clarita CA 91350
     mailing_address: 25876 The Old Road, 126 Santa Clarita CA 91381
+    latitude: 34.43519
+    longitude: -118.5319
     phone: (661) 434-1842
-    email: info@santaclaritaurc.org
-    website: https://www.santaclaritaurc.org/
+    email: info@SantaClaritaURC.org
+    website: https://www.SantaClaritaURC.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-sioux-center-united-reformed-church-sioux-center-ia
     name: Sioux Center United Reformed Church
     denomination: URCNA
     presbytery: Central U.S.
     worship_address: 744 N. Main Ave. Sioux Center IA 51250
     mailing_address: 744 N. Main Ave. Sioux Center IA 51250
+    latitude: 43.0846
+    longitude: -96.1755
     phone: (712) 722-1965
-    email: info@siouxcenterurc.org
-    website: https://www.siouxcenterurc.org/
+    email: pastor@siouxcenterurc.org
+    website: https://www.siouxcenterurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-sovereign-grace-united-reformed-church-comstock-park-mi
     name: Sovereign Grace United Reformed Church
     denomination: URCNA
     presbytery: Michigan
     worship_address: 62 Lamoreux Dr. NE Comstock Park MI 49321
     mailing_address: P.O. Box 132 Comstock Park MI 49321
+    latitude: 43.035767
+    longitude: -85.668255
     phone: (616) 929-9170
     email: info@sgurc.org
-    website: https://sovereigngraceurc.org/
+    website: https://www.sovereigngraceurc.org/
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-surrey-covenant-reformed-church-surrey-bc
     name: Surrey Covenant Reformed Church
     denomination: URCNA
     presbytery: Western Canada
     worship_address: 17400 60th Ave. Surrey BC V3S 1T8
     mailing_address: 17400 60th Ave. Surrey BC V3S 1T8
+    latitude: 49.111215
+    longitude: -122.74049
     phone: (604) 574-1929
     email: surreyurc@gmail.com
-    website: https://surreycovenantreformed.com/
+    website: https://www.surreycovenantreformed.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-taber-united-reformed-church-taber-ab
     name: Taber United Reformed Church
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: 5219 49th Ave. Taber AB T1G 1W1
+    worship_address: 4619-56 Avenue Taber AB T1G 1G8
     mailing_address: P.O. Box 4902, STN MAIN Taber AB T1G 2E1
-    phone: (403) 308-4956
+    latitude: 49.785712
+    longitude: -112.145953
+    phone: (825) 967-7057
     email: taberurc@gmail.com
-    website: https://www.taberurc.com/
+    website: https://Taberurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-the-hope-centre-congregation-8999-the-gore-road-brampton-on-l6p-2p7
+    name: The Hope Centre (Congregation)
+    denomination: URCNA
+    worship_address: 8999 The Gore Road Brampton ON L6P 2P7
+    latitude: 43.772197
+    longitude: -79.66285
+    phone: (416) 740-0543
+    email: hopebrampton@gmail.com
+    website: https://www.hopecentrebrampton.com
+    status: active
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-trinity-reformed-church-cape-coral-fl
-    name: Trinity Reformed Church
+    name: Trinity Reformed Church of Cape Coral
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 2220 Hancock Bridge Pkwy. Cape Coral FL 33990
     mailing_address: 2220 Hancock Bridge Pkwy. Cape Coral FL 33990
+    latitude: 26.652566
+    longitude: -81.926665
     phone: (239) 574-1424
     email: church@trinityurc.com
-    website: https://trinityurc.com/
+    website: https://www.trinityurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-trinity-united-reformed-church-caledonia-mi
-    name: Trinity United Reformed Church
+    name: Trinity United Reformed Church of Caledonia
     denomination: URCNA
     presbytery: Michigan
-    worship_address: 7350 Kalamazoo Ave. SE Caledonia MI 49316
+    worship_address: 7350 Kalamazoo Ave. S.E. Caledonia MI 49316
     mailing_address: 7350 Kalamazoo Ave. SE Caledonia MI 49316
+    latitude: 42.8317
+    longitude: -85.6245
     phone: (616) 554-5763
-    email: info@trinityurc.net
-    website: https://www.trinityurc.net/
+    email: secretary@trinityurc.net
+    website: https://www.trinityurc.net
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-trinity-united-reformed-church-concord-ca
-    name: Trinity United Reformed Church
+    name: Trinity United Reformed Church of Walnut Creek
     denomination: URCNA
     presbytery: Pacific Northwest
     worship_address: 1092 Alberta Way Concord CA 94521
     mailing_address: P.O. Box 3120 Walnut Creek CA 94598
+    latitude: 37.946809
+    longitude: -121.968818
     phone: (925) 639-5313
-    email: jgangar@aol.com
-    website: http://trinityurcwc.org/
+    email: jwkamphuis@astound.net
+    website: https://www.trinityurcwc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-trinity-united-reformed-church-lethbridge-ab
-    name: Trinity United Reformed Church
+    name: Trinity Reformed Church of Lethbridge
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: 1100 40th Ave. N Lethbridge AB T1H 6B7
+    worship_address: 1100 40th Ave. North Lethbridge AB T1H 6B7
     mailing_address: 1100 - 40th Ave. North Lethbridge AB T1H 6B7
+    latitude: 49.7377
+    longitude: -112.829
     phone: (403) 327-6434
-    email: bulletin@trinityurc.ca
-    website: https://www.trinityurc.ca/
+    email: clerk@trinityurc.ca
+    website: https://www.trinityurc.ca
     status: active
-    source: kml_import
-  - id: urcna-trinity-united-reformed-church-st-catharines-on
-    name: Trinity United Reformed Church
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-trinity-united-reformed-church-of-st-catharines-99-scott-street-st-cathari
+    name: Trinity United Reformed Church of St. Catharines
     denomination: URCNA
-    presbytery: Ontario East
-    worship_address: 99 Scott St. St. Catharines ON L2N 1G8
-    mailing_address: 99 Scott St. St. Catharines ON L2N 1G8
+    worship_address: 99 Scott Street St. Catharines ON L2N 1G8
+    latitude: 43.179559
+    longitude: -79.256304
     phone: (905) 935-8322
-    email: info@trinityorc.org
-    website: https://www.trinityorc.org/
+    email: info@trinity-urc.org
+    website: https://www.trinity-urc.org
     status: active
-    source: kml_import
-  - id: urcna-trinity-united-reformed-church-visalia-ca
-    name: Trinity United Reformed Church
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-trinity-united-reformed-church-of-visalia-6400-w-walnut-ave-visalia-ca-932
+    name: Trinity United Reformed Church of Visalia
     denomination: URCNA
-    presbytery: Pacific Northwest
-    worship_address: 6400 W Walnut Ave. Visalia CA 93277
-    mailing_address: 6400 W Walnut Ave. Visalia CA 93277
+    worship_address: 6400 W Walnut Ave Visalia CA 93277
+    latitude: 36.3129
+    longitude: -119.365
     phone: (559) 636-2540
     email: office@trinityurcvisalia.org
-    website: https://trinityurcvisalia.org/
+    website: https://www.trinityurcvisalia.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-united-reformed-church-of-pei-winsloe-pe
     name: United Reformed Church of PEI
     denomination: URCNA
     presbytery: Ontario East
-    worship_address: 70 Royalty Junction Rd. Winsloe PE C1E 1Z2
+    worship_address: 1191 New Glasgow Road Ebenezer PE C1E 0T2
     mailing_address: 29 Donald Dr. Charlottetown PE C1E 1Z5
+    latitude: 46.359104
+    longitude: -63.272331
     phone: (902) 629-1755
     email: peiurc@yahoo.com
-    website: https://peiurc.org/
+    website: https://www.peiurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-united-reformed-church-of-sunnyside-sunnyside-wa
     name: United Reformed Church of Sunnyside
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 1750 Sheller Rd. Sunnyside WA 98944
+    worship_address: 1750 Sheller Road Sunnyside WA 98944
     mailing_address: "PMB #216, 633 Yakima Valley Hwy Sunnyside WA 98944"
-    phone: (630) 440-3420
-    email: jordanchuff@gmail.com
-    website: https://www.sunnysideurc.com/
+    latitude: 46.3312
+    longitude: -119.996
+    phone: (509) 728-5008
+    email: jeffrey.karel5@gmail.com
+    website: https://www.sunnysideurc.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-united-reformed-church-of-thunder-bay-thunder-bay-on
     name: United Reformed Church of Thunder Bay
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: King's Hwy. 130 Thunder Bay ON P7C 4V2
+    worship_address: King's Highway 130 Thunder Bay ON P7K 0C9
     mailing_address: P.O. Box 32012 Thunder Bay ON P7E 0A1
-    phone: (807) 939-1916
+    latitude: 48.3918
+    longitude: -89.275
+    phone: (807) 939-1916 (unattended, at church building)
     email: clerk@thunderbayurc.com
-    website: http://www.thunderbayurc.com/
+    website: https://www.thunderbayurc.com
     status: active
-    source: kml_import
-  - id: urcna-united-reformed-church-wellsburg-ia
-    name: United Reformed Church
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
+  - id: urcna-united-reformed-church-of-wellsburg-608-s-adams-wellsburg-ia-50680
+    name: United Reformed Church of Wellsburg
     denomination: URCNA
-    presbytery: Central U.S.
     worship_address: 608 S. Adams Wellsburg IA 50680
-    mailing_address: P.O. Box 10 Wellsburg IA 50680
-    phone: (641) 869-3663
-    email: rev.joel.wories@gmail.com
-    website: https://No website found
+    latitude: 42.4332
+    longitude: -92.9268
+    phone: (641) 869-3633
+    email: davidpruin@gmail.com
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-ventura-reformed-ventura-ca
     name: Ventura Reformed
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: 78 Christman Ave. Ventura CA 93001
+    worship_address: 78 Chrisman Ave. Ventura CA 93001
     mailing_address: P.O. Box 7725 Ventura CA 93006
+    latitude: 34.27871
+    longitude: -119.27749
     phone: (805) 535-5502
     email: adam.kaloostian@venturareformed.org
-    website: https://www.venturareformed.org/
+    website: https://www.venturareformed.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-walker-united-reformed-church-grand-rapids-mi
     name: Walker United Reformed Church
     denomination: URCNA
     presbytery: Michigan
-    worship_address: 1941 Randall NW Grand Rapids MI 49534
+    worship_address: 1941 Randall Avenue N.W. Grand Rapids MI 49534
     mailing_address: 1941 Randall NW Grand Rapids MI 49534
+    latitude: 43.0009
+    longitude: -85.7691
     phone: (616) 453-2960
     email: clerk@walkerurc.org
-    website: https://www.walkerurc.org/
+    website: https://www.walkerurc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-wellandport-united-reformed-church-wellandport-on
     name: Wellandport United Reformed Church
     denomination: URCNA
     presbytery: Ontario East
-    worship_address: 74082 Wellandport Rd. Wellandport ON L0R 2J0
+    worship_address: 74082 Wellandport Road Wellandport ON L0R 2J0
     mailing_address: 74082 Wellandport Rd. Wellandport ON L0R 2J0
+    latitude: 42.9939
+    longitude: -79.4803
     phone: (905) 386-0737
     email: secretary.wurc@gmail.com
-    website: https://www.wellandporturc.org/
+    website: http://www.wellandporturc.org
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-west-sayville-reformed-bible-church-west-sayville-ny
     name: West Sayville Reformed Bible Church
     denomination: URCNA
     presbytery: Eastern U.S.
     worship_address: 31 Rollstone Ave. West Sayville NY 11796
     mailing_address: 31 Rollstone Ave. West Sayville NY 11796
+    latitude: 40.7289
+    longitude: -73.0978
     phone: (631) 589-9281
     email: office@wsrbc.org
-    website: https://wsrbc.org/
+    website: https://www.wsrbc.org
     status: active
-    source: kml_import
-  - id: urcna-westside-reformed-church-cincinnati-oh
-    name: Westside Reformed Church
-    denomination: URCNA
-    presbytery: Eastern U.S.
-    worship_address: 3620 Epley Lane Cincinnati OH 45247
-    mailing_address: P.O. Box 112266 Cincinnati OH 45211
-    phone: (513) 620-6212
-    email: pastor@westsidereformed.org
-    website: http://westsidereformed.org/
-    status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-zeltenreich-reformed-church-new-holland-pa
-    name: Zeltenreich Reformed Church
+    name: Zeltenreich Reformed Church of New Holland
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 752 Hollander Rd. New Holland PA 17557
+    worship_address: 752 Hollander Road New Holland PA 17557
     mailing_address: 752 Hollander Rd. New Holland PA 17557
+    latitude: 40.0747
+    longitude: -76.106
     phone: (717) 354-9642
     email: office@zeltenreich.org
-    website: http://www.zeltenreich.org/
+    website: https://www.zeltenreich.org
     status: active
-    source: kml_import
-  - id: urcna-zion-united-reformed-church-ripon-ca
-    name: Zion United Reformed Church
-    denomination: URCNA
-    presbytery: Pacific Northwest
-    worship_address: 1220 Canal Blvd. Ripon CA 95366
-    mailing_address: 1220 Canal Blvd. Ripon CA 95366
-    phone: (209) 599-9399
-    email: secretary@zionurc.org
-    website: https://www.zionurc.org/
-    status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
   - id: urcna-zion-united-reformed-church-sheffield-on
-    name: Zion United Reformed Church
+    name: Zion United Reformed Church of Sheffield
     denomination: URCNA
     presbytery: Southwestern Ontario
     worship_address: 1238 Old Hwy 8 Sheffield ON L0R 1Z0
     mailing_address: 1238 Old Hwy 8 Sheffield ON L0R 1Z0
+    latitude: 43.3246
+    longitude: -80.2048
     phone: (519) 624-9416
     email: zionadmin@zurch.ca
-    website: https://zurch.ca/
+    website: https://www.zurch.ca
     status: active
-    source: kml_import
+    source: directory_sync:urcna
+    last_verified: 2026-12-15
