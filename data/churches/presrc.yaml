@@ -15,67 +15,82 @@ churches:
   - id: presrc-presbyterian-reformed-church-chesley-on-chesley-on
     name: Presbyterian Reformed Church (Chesley, ON)
     denomination: PresRC
-    worship_address: Chesley, ON
-    latitude: 44.29874
-    longitude: -81.095289
+    worship_address: 135 1st Ave S, Chesley, ON N0G 1L0, Canada
+    latitude: 44.296781
+    longitude: -81.094457
     phone: (519) 363-5278
     email: ddgebbie@gmail.com
     website: https://www.presbyterianreformed.org/presbyterian-reformed-church-chesley
+    google_place_id: ChIJoYP41BSUKYgRAJ2YMKaiGkA
+    google_maps_url: https://maps.google.com/?cid=4619183202485443840&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:presrc
     last_verified: 2026-12-15
   - id: presrc-presbyterian-reformed-church-corbin-city-nj-corbin-city-nj
     name: Presbyterian Reformed Church (Corbin City, NJ)
     denomination: PresRC
-    worship_address: Corbin City, NJ
-    latitude: 39.303448
-    longitude: -74.755719
+    worship_address: 1870 NJ-50, Woodbine, NJ 08270
+    latitude: 39.280766
+    longitude: -74.749937
+    phone: (609) 827-4939
     email: prcofcorbincity@gmail.com
     website: https://www.presbyterianreformed.org/corbin-city-nj
+    google_place_id: ChIJ535OLwC5wIkR6lQkbGsYpAQ
+    google_maps_url: https://maps.google.com/?cid=334419121987146986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:presrc
     last_verified: 2026-12-15
   - id: presrc-presbyterian-reformed-church-des-moines-ia-des-moines-ia
     name: Presbyterian Reformed Church (Des Moines, IA)
     denomination: PresRC
-    worship_address: Des Moines, IA
-    latitude: 41.586865
-    longitude: -93.624949
+    worship_address: 6401 Merle Hay Rd., Johnston, IA 50131
+    latitude: 41.678322
+    longitude: -93.697165
+    phone: (515) 259-1846
     email: trinity@presbyterianreformed.org
     website: https://www.presbyterianreformed.org/desmoines-ia
+    google_place_id: ChIJr8VTxeac7ocROMdQduGXIjU
+    google_maps_url: https://maps.google.com/?cid=3828789627826784056&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:presrc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: presrc-presbyterian-reformed-church-east-greenwich-ri-east-greenwich-ri
     name: Presbyterian Reformed Church (East Greenwich, RI)
     denomination: PresRC
-    worship_address: East Greenwich, RI
-    latitude: 41.660379
-    longitude: -71.455891
+    worship_address: 1340 S County Trl, East Greenwich, RI 02818
+    latitude: 41.660148
+    longitude: -71.497129
+    phone: (616) 816-7433
     email: vincegebhart1@gmail.com
     website: https://www.presbyterianreformed.org/ri
+    google_place_id: ChIJjac0ybS05YkRibqrnGJ9f_0
+    google_maps_url: https://maps.google.com/?cid=18266456476126788233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:presrc
     last_verified: 2026-12-15
   - id: presrc-presbyterian-reformed-church-king-nc-king-nc
     name: Presbyterian Reformed Church (King, NC)
     denomination: PresRC
-    worship_address: King, NC
-    latitude: 36.280557
-    longitude: -80.359379
+    worship_address: 2473 Slate Rd, King, NC 27021
+    latitude: 36.297606
+    longitude: -80.293356
     phone: (336) 577-4661
     email: jgeorge@providenceindustrial.com
     website: https://www.presbyterianreformed.org/elkin-nc
+    google_place_id: ChIJh_ARA09JUogRfYICau2Vhq4
+    google_maps_url: https://maps.google.com/?cid=12575903856397025917&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:presrc
     last_verified: 2026-12-15
   - id: presrc-presbyterian-reformed-church-stockton-on-tees-uk-stockton-on-tees-uk
     name: Presbyterian Reformed Church (Stockton-on-Tees, UK)
     denomination: PresRC
-    worship_address: Stockton-on-Tees, UK
-    latitude: 54.554578
-    longitude: -1.358491
+    worship_address: The Bible Centre, Frederick St, Stockton-on-Tees TS18 2BF, UK
+    latitude: 54.570844
+    longitude: -1.31457
     website: https://www.presbyterianreformed.org/stockton-uk
+    google_place_id: ChIJaxQqoP2SfkgRdK22IKMRaGU
+    google_maps_url: https://maps.google.com/?cid=7307109787734814068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:presrc
     last_verified: 2026-12-15

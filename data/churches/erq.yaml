@@ -18,10 +18,13 @@ churches:
   - id: erq-eglise-de-la-rive-sud-charny-qc-g6x-3c9
     name: Église de la Rive-Sud
     denomination: ERQ
-    worship_address: 5377 Ave. du Maréchal-Joffre, Charny, QC G6X 3C9
-    latitude: 46.716903
-    longitude: -71.260453
+    worship_address: 5377 DU MARÉCHAL-JOFFRE AVE, Charny, QC G6X 3C7, Canada
+    latitude: 46.716866
+    longitude: -71.26012
+    phone: (418) 832-1969
     website: https://errs.erq.qc.ca/fr/
+    google_place_id: ChIJ0_AV3TCSuEwRClEEzMM2KpI
+    google_maps_url: https://maps.google.com/?cid=10532290893128683786&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: website_check
     last_verified: 2026-12-15

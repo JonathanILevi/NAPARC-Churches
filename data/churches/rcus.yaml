@@ -67,12 +67,14 @@ churches:
     name: Covenant Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 305 North Fifth Street, Manhattan, MT
+    worship_address: 1828 Amsterdam Rd unit 104, Belgrade, MT 59714
     mailing_address: 305 N. 5th St. Manhattan MT 59741
-    latitude: 45.858688
-    longitude: -111.328356
+    latitude: 45.77204
+    longitude: -111.219621
     phone: (406) 579-4020
     website: https://covenantreformedmt.com/
+    google_place_id: ChIJ5x9N4qsxRVMRyWgKDej4lm8
+    google_maps_url: https://maps.google.com/?cid=8040887860251486409&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -123,13 +125,15 @@ churches:
     name: Covenant Reformed Church
     denomination: RCUS
     presbytery: Northern Plains
-    worship_address: 15 12th Ave NE, Watertown, SD
+    worship_address: 810 10th St SW, Watertown, SD 57201
     mailing_address: 15 12th Ave NE Watertown SD 57201
-    latitude: 44.916959
-    longitude: -97.112157
+    latitude: 44.891304
+    longitude: -97.131441
     phone: "605-881-4997Email: watertownrcus@icloud.comMore Details: watertownrcus.orgsermonaudio.com/watertownrcus"
     email: watertownrcus@icloud.comMore
-    website: https://www.watertownrcus.org/about-us
+    website: http://www.watertownrcus.org/
+    google_place_id: ChIJ-W9pSL7XzFIRD-Vl1jgLT2Y
+    google_maps_url: https://maps.google.com/?cid=7372123453771867407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -368,24 +372,28 @@ churches:
   - id: rcus-grace-reformed-church-rosamond-ca-93560
     name: Grace Reformed Church
     denomination: RCUS
-    worship_address: Rosemond Public Library, 3611 W Rosamond Blvd, Rosamond, CA 93560
-    latitude: 34.676812
-    longitude: -118.131111
+    worship_address: 3611 W Rosamond Blvd, Rosamond, CA 93560
+    latitude: 34.864322
+    longitude: -118.195414
     phone: "661-940-4669‬Email: gracereformedchurchav@gmail.comgracereformedav.comsermonaudio.com/gracereformedchurch"
     email: gracereformedchurchav@gmail.comgracereformedav.comsermonaudio.com/gracereformedchurch
     website: https://gracereformedav.com/
+    google_place_id: ChIJK6P__0JFwoARY26d39ZIq1I
+    google_maps_url: https://maps.google.com/?cid=5956935019839450723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
   - id: rcus-grace-reformed-church-rosamond-ca-93560-2
     name: Grace Reformed Church
     denomination: RCUS
-    worship_address: Rosemond Public Library, 3611 W Rosamond Blvd, Rosamond, CA 93560
-    latitude: 34.676812
-    longitude: -118.131111
+    worship_address: 3611 W Rosamond Blvd, Rosamond, CA 93560
+    latitude: 34.864322
+    longitude: -118.195414
     phone: "661-940-4669‬Email: gracereformedchurchav@gmail.comgracereformedav.comsermonaudio.com/gracereformedchurch"
     email: gracereformedchurchav@gmail.comgracereformedav.comsermonaudio.com/gracereformedchurch
     website: https://gracereformedav.com/
+    google_place_id: ChIJK6P__0JFwoARY26d39ZIq1I
+    google_maps_url: https://maps.google.com/?cid=5956935019839450723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -652,13 +660,15 @@ churches:
     name: Salem Ebenezer Reformed Church
     denomination: RCUS
     presbytery: Covenant East
-    worship_address: 6524 Highway C, Manitowoc, WI 54220
+    worship_address: 6524 County Rd C, Manitowoc, WI 54220
     mailing_address: 6524 County Rd C Manitowoc WI 54220
-    latitude: 44.126078
-    longitude: -87.801487
+    latitude: 44.008789
+    longitude: -87.740738
     phone: 920-726-4940salemebenezer.orgsermonaudio.com/salemebenzer
     email: info@salemebenezer.org
-    website: https://www.salemebenezer.org/
+    website: http://www.salemebenezer.org/
+    google_place_id: ChIJUUHakohGA4gR_JZH7Tpw0Ac
+    google_maps_url: https://maps.google.com/?cid=563073351812617980&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15
@@ -723,13 +733,15 @@ churches:
     name: St. Paul’s Evangelical Reformed Church
     denomination: RCUS
     presbytery: Covenant East
-    worship_address: 15480 County Road 31, Hamburg, MN
+    worship_address: 15470 County Rd 31, Hamburg, MN 55339
     mailing_address: 15470 County Road 31 Hamburg MN 55339
-    latitude: 44.76797
-    longitude: -93.949791
+    latitude: 44.723801
+    longitude: -93.929232
     phone: "952-467-3878Email: hello@stpaulsrcus.orgstpaulsrcus.org"
     email: hello@stpaulsrcus.orgstpaulsrcus.org
-    website: https://www.stpaulsrcus.org/index.html
+    website: http://www.stpaulsrcus.org/
+    google_place_id: ChIJCRQ2St7u9YcR4k8DRE6QhDo
+    google_maps_url: https://maps.google.com/?cid=4216653816948543458&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:rcus
     last_verified: 2026-12-15

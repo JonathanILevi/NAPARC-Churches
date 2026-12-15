@@ -114,17 +114,17 @@ churches:
     name: Bethel United Reformed Church of Brockville
     denomination: URCNA
     presbytery: Ontario East
-    worship_address: 3938 26, Brockville, ON K6V 5T2, Canada
+    worship_address: 3938 County Road 26 (Concession 3), Brockville, ON K6V 5T2
     mailing_address: 3938 County Rd. 26 Brockville ON K6V 5T2
-    latitude: 44.645639
-    longitude: -75.674741
+    latitude: 44.604662
+    longitude: -75.666457
     phone: (613) 989-2743
     email: brockvilleurc@gmail.com
     website: http://www.brockville-urc.com/
     google_place_id: ChIJ_az-vOUIzUwRKIcirAWb1go
     google_maps_url: https://maps.google.com/?cid=780982034060445480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:urcna
+    source: website_scrape
     last_verified: 2026-12-15
   - id: urcna-bethel-united-reformed-church-jenison-mi
     name: Bethel United Reformed Church of Jenison
@@ -475,12 +475,14 @@ churches:
   - id: urcna-covenant-chinese-reformed-church-900-south-sunkist-street-anaheim-ca-92806
     name: Covenant Chinese Reformed Church
     denomination: URCNA
-    worship_address: 900 South Sunkist Street Anaheim CA 92806
-    latitude: 33.827949
-    longitude: -117.879973
+    worship_address: 900 Sunkist St, Anaheim, CA 92806
+    latitude: 33.827928
+    longitude: -117.880116
     phone: (714) 538-1057
     email: info@ccreformed.org
-    website: https://www.ccreformed.org
+    website: http://www.christreformed.org/
+    google_place_id: ChIJS-6Rk6rX3IARKys_ujCV-Mg
+    google_maps_url: https://maps.google.com/?cid=14481488638325500715&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:urcna
     last_verified: 2026-12-15
@@ -726,13 +728,15 @@ churches:
     name: Doon United Reformed Church
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 608 Rice Ave. Doon IA 51235
+    worship_address: 608 Rice Ave, Doon, IA 51235
     mailing_address: 608 Rice Ave. Doon IA 51235
-    latitude: 43.2733
-    longitude: -96.2344
+    latitude: 43.272996
+    longitude: -96.233903
     phone: (712) 470-6210
     email: jrvanbeek@premieronline.net
-    website: https://www.doonurc.org
+    website: https://www.doonurc.org/
+    google_place_id: ChIJa1fcrtU8jIcRQpZRCK67Z_M
+    google_maps_url: https://maps.google.com/?cid=17539193629955954242&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:urcna
     last_verified: 2026-12-15
@@ -868,13 +872,15 @@ churches:
     name: First United Reformed Church of Oak Lawn
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 9350 S 54th Ave. Oak Lawn IL 60453
+    worship_address: 9350 S 54th Ave, Oak Lawn, IL 60453
     mailing_address: 9401 S 54th Ave.Oak Lawn IL 60453
-    latitude: 41.7225
-    longitude: -87.7557
+    latitude: 41.721841
+    longitude: -87.756045
     phone: (708) 636-0758
     email: oaklawnurc@gmail.com
-    website: https://www.oaklawnurc.org
+    website: https://www.oaklawnurc.org/
+    google_place_id: ChIJ55ZKPWs6DogRiS1438hWuTs
+    google_maps_url: https://maps.google.com/?cid=4303566339671862665&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:urcna
     last_verified: 2026-12-15
@@ -1068,13 +1074,15 @@ churches:
     name: High Desert United Reformed Church
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: Community Building, 12975 Rolling Ridge Dr. Victorville CA 92395
+    worship_address: 12975 Rolling Ridge Dr, Victorville, CA 92395
     mailing_address: P.O. Box 3418 Victorville CA 92395
-    latitude: 34.518935
-    longitude: -117.211628
+    latitude: 34.487472
+    longitude: -117.260292
     phone: (760) 951-0809
     email: pastor@highdeserturc.org
-    website: https://www.highdeserturc.org
+    website: http://www.highdeserturc.org/
+    google_place_id: ChIJ15cQjG1kw4ARffN3av0GvQ8
+    google_maps_url: https://maps.google.com/?cid=1134070366649971581&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:urcna
     last_verified: 2026-12-15
@@ -1128,7 +1136,7 @@ churches:
     name: Hudson Valley United Reformed Church
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 1043 County Rd 12, New Hampton, NY 10958
+    worship_address: 1043 Lower Road, New Hampton, NY 10958
     mailing_address: 1043 County Route 12 New Hampton NY 10958
     latitude: 41.371357
     longitude: -74.442728
@@ -1138,7 +1146,7 @@ churches:
     google_place_id: ChIJNeDuPa0xw4kReMsfAMbWpCk
     google_maps_url: https://maps.google.com/?cid=3000759397629545336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:urcna
+    source: website_scrape
     last_verified: 2026-12-15
   - id: urcna-immanuel-covenant-reformed-church-abbotsford-bc
     name: Immanuel Covenant Reformed Church
@@ -1176,13 +1184,15 @@ churches:
     name: Immanuel Reformed Church of Bolton
     denomination: URCNA
     presbytery: Ontario East
-    worship_address: 110 King St. W Bolton ON L7E 1A2
+    worship_address: 110 King St W, Bolton, ON L7E 1A2, Canada
     mailing_address: 110 King St. W Bolton ON L7E 1A2
-    latitude: 43.9017
-    longitude: -79.6553
+    latitude: 43.876969
+    longitude: -79.740645
     phone: (416) 435-9961
     email: clerk@immanuelreformed.com
-    website: https://immanuelreformed.com/
+    website: http://immanuelreformed.com/
+    google_place_id: ChIJb5fwVTYfK4gRjIolpdKNZHI
+    google_maps_url: https://maps.google.com/?cid=8242869153848199820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -1206,13 +1216,15 @@ churches:
     name: Immanuel United Reformed Church of DeMotte
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 9991 W. 1200 N. DeMotte IN 46310
+    worship_address: 9991 1200 N, De Motte, IN 46310
     mailing_address: 9991 W. 1200 N. DeMotte IN 46310
-    latitude: 41.1946
-    longitude: -87.1971
+    latitude: 41.187818
+    longitude: -87.236681
     phone: (219) 987-6247
     email: immanuelurcsecretary@gmail.com
-    website: https://www.immanuelurcdemotte.org
+    website: https://www.immanuelurcdemotte.org/
+    google_place_id: ChIJZV-S2bshEogRWK2ufjImMJ4
+    google_maps_url: https://maps.google.com/?cid=11398652655190322520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:urcna
     last_verified: 2026-12-15
@@ -1252,7 +1264,7 @@ churches:
     name: Indy Reformed Church
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 16231 Carey Rd, Westfield, IN 46074
+    worship_address: Meeting at Carey Ridge Elementary School, 16231 Carey Rd, Westfield, IN 46074
     mailing_address: 46060 Sandpiper Ct. Noblesville IN 46060
     latitude: 40.024768
     longitude: -86.106229
@@ -1262,20 +1274,20 @@ churches:
     google_place_id: ChIJwaBzwxRTE4gRbpobuN8l-ds
     google_maps_url: https://maps.google.com/?cid=15850742006303922798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:urcna
+    source: website_scrape
     last_verified: 2026-12-15
   - id: urcna-inheritance-urc-418-s-citrus-rd-goodyear-az-85338
     name: Inheritance URC
     denomination: URCNA
-    worship_address: 418 S Citrus Rd, Goodyear, AZ 85338
-    latitude: 33.442026
-    longitude: -112.445812
+    worship_address: 8200 S Dean Rd, Buckeye, AZ 85326
+    latitude: 33.372468
+    longitude: -112.521193
     phone: (520) 709-8940
     website: https://www.inheritanceurc.org/
     google_place_id: ChIJrxTD5b43K4cRudspNTfUSNM
     google_maps_url: https://maps.google.com/?cid=15224651873906187193&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:urcna
+    source: website_scrape
     last_verified: 2026-12-15
   - id: urcna-living-water-reformed-church-brantford-on
     name: Living Water Reformed Church
@@ -1393,7 +1405,7 @@ churches:
     name: New Horizon United Reformed Church
     denomination: URCNA
     presbytery: Southwestern Ontario
-    worship_address: 2300 Bridletowne Cir, Scarborough, ON M1W 2L2, Canada
+    worship_address: 2300 Biridletown Cir, Toronto Ontario
     mailing_address: 4 Littleborough Court Scarborough ON M1C 4S6
     latitude: 43.79947
     longitude: -79.314682
@@ -1403,7 +1415,7 @@ churches:
     google_place_id: ChIJ6QX87B3S1IkRlxzHGxSwsW4
     google_maps_url: https://maps.google.com/?cid=7976350015461727383&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:urcna
+    source: website_scrape
     last_verified: 2026-12-15
   - id: urcna-new-westminster-united-reformed-church-701-6th-street-new-westminster-bc-v
     name: New Westminster United Reformed Church
@@ -1487,13 +1499,15 @@ churches:
     name: Pasadena United Reformed Church
     denomination: URCNA
     presbytery: Southwest U.S.
-    worship_address: 1515 Garfield Ave South Pasadena CA 91030
+    worship_address: 1515 Garfield Ave, South Pasadena, CA 91030
     mailing_address: P.O. Box 1737 Monrovia CA 91017
-    latitude: 34.144473
-    longitude: -118.039779
+    latitude: 34.108161
+    longitude: -118.137549
     phone: (626) 437-4944
     email: mjanbazian@verizon.net
-    website: https://www.pasadenaurc.org
+    website: https://pasadenaurc.org/
+    google_place_id: ChIJKTrGZMjFwoARm0jCpJjwcLU
+    google_maps_url: https://maps.google.com/?cid=13074214256646441115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:urcna
     last_verified: 2026-12-15
@@ -1501,13 +1515,15 @@ churches:
     name: Peace United Reformed Church
     denomination: URCNA
     presbytery: Pacific Northwest
-    worship_address: 5602 E. Mill Plain Blvd. Vancouver WA 98661
+    worship_address: 5602 E Mill Plain Blvd, Vancouver, WA 98661
     mailing_address: 1450 NE 138th Ave. Vancouver WA 98684
-    latitude: 45.63415
-    longitude: -122.53305
+    latitude: 45.62928
+    longitude: -122.613261
     phone: (360) 506-8318
     email: chris@peaceurc.com
-    website: https://peaceurc.com/
+    website: http://peaceurc.com/
+    google_place_id: ChIJ36w7W42vlVQR_Xbe3ZqryF8
+    google_maps_url: https://maps.google.com/?cid=6901955110580942589&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -1541,7 +1557,7 @@ churches:
     name: Pocono Reformed Bible Church
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 7164 Business Route 209 Wilkins Better Homes Real Estate Building, Stroudsburg, PA 18360
+    worship_address: 7164 United States Route 209, Stroudsburg, PA 18360
     mailing_address: 11 Schoolhouse Rd. East Stroudsburgh PA 18302
     latitude: 40.973238
     longitude: -75.249975
@@ -1551,13 +1567,13 @@ churches:
     google_place_id: ChIJL0f3CBGLxIkRwjb-FEQekJM
     google_maps_url: https://maps.google.com/?cid=10633031997980554946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:urcna
+    source: website_scrape
     last_verified: 2026-12-15
   - id: urcna-pompton-plains-reformed-bible-church-pompton-plains-nj
     name: Pompton Plains Reformed Bible Church
     denomination: URCNA
     presbytery: Eastern U.S.
-    worship_address: 415 County Rd 511 Alt, Pompton Plains, NJ 07444
+    worship_address: 415 Boulevard, Pompton Plains, NJ 07444
     mailing_address: 415 Blvd. Pompton Plains NJ 0 7444
     latitude: 40.979389
     longitude: -74.303474
@@ -1567,7 +1583,7 @@ churches:
     google_place_id: ChIJXTU2pF0Dw4kRX96DxxUDQyY
     google_maps_url: https://maps.google.com/?cid=2757050788957380191&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:urcna
+    source: website_scrape
     last_verified: 2026-12-15
   - id: urcna-preakness-valley-united-reformed-church-wayne-nj
     name: Preakness Valley United Reformed Church
@@ -1603,13 +1619,15 @@ churches:
     name: Providence Reformed Church of Des Moines
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 3400 E. Euclid Avenue, Unit C Des Moines IA 50317
+    worship_address: 3400 E Euclid Ave Ste C, Des Moines, IA 50317
     mailing_address: 3615 University Ave. Des Moines IA 50311
-    latitude: 41.581642
-    longitude: -93.524971
+    latitude: 41.628503
+    longitude: -93.550082
     phone: (515) 707-8022
     email: ProvRefChurch@gmail.com
-    website: https://www.providenceRC.org
+    website: https://www.providencerc.org/
+    google_place_id: ChIJC5IsPQCX7ocRl5qgru4NDns
+    google_maps_url: https://maps.google.com/?cid=8867040035122223767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:urcna
     last_verified: 2026-12-15
@@ -1737,13 +1755,15 @@ churches:
     name: Redeemer United Reformed Church of Orange City
     denomination: URCNA
     presbytery: Central U.S.
-    worship_address: 302 St. Paul Ave. SE Orange City IA 51041
+    worship_address: 302 St Paul Ave SE, Orange City, IA 51041
     mailing_address: 302 St. Paul Ave. SE Orange City IA 51041
-    latitude: 43.0118
-    longitude: -96.0609
+    latitude: 43.003618
+    longitude: -96.038038
     phone: (712) 737-8749
     email: redeemerurcclerk@gmail.com
-    website: https://www.redeemerurc.org
+    website: http://www.redeemerurc.org/
+    google_place_id: ChIJ83bEFjC1jYcRi7QcLNxwxwE
+    google_maps_url: https://maps.google.com/?cid=128195205338543243&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:urcna
     last_verified: 2026-12-15
@@ -1767,7 +1787,7 @@ churches:
     name: Redeeming Grace Reformed Church
     denomination: URCNA
     presbytery: Southwestern Ontario
-    worship_address: 66 Port St, Brantford, ON N3S 1Y4, Canada
+    worship_address: 66 Port Street Brantford Ontario
     mailing_address: 66 Port St. Brantford ON N3S 1Y4
     latitude: 43.131345
     longitude: -80.258531
@@ -1777,7 +1797,7 @@ churches:
     google_place_id: ChIJP5qjw65nLIgRM3WkO8HY08g
     google_maps_url: https://maps.google.com/?cid=14471148352112457011&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:urcna
+    source: website_scrape
     last_verified: 2026-12-15
   - id: urcna-rehoboth-united-reformed-church-ancaster-on
     name: Rehoboth United Reformed Church
@@ -1831,13 +1851,15 @@ churches:
     name: Salem United Reformed Church
     denomination: URCNA
     presbytery: Ontario East
-    worship_address: 2607 Concession Road 4 Bowmanville ON L1C 3L1
+    worship_address: 2607 Concession Rd 4, Bowmanville, ON L1C 3K6, Canada
     mailing_address: P.O. Box 321 Bowmanville ON L1C 3L1
-    latitude: 43.9152
-    longitude: -78.6822
+    latitude: 43.953659
+    longitude: -78.704373
     phone: (905) 263-8333
     email: clerk@salemurc.org
-    website: https://salemurc.org/
+    website: http://salemurc.org/
+    google_place_id: ChIJTf7rhRcH1YkR5zEvDcUsIQg
+    google_maps_url: https://maps.google.com/?cid=585798651376251367&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -2063,13 +2085,15 @@ churches:
     name: United Reformed Church of Thunder Bay
     denomination: URCNA
     presbytery: Western Canada
-    worship_address: King's Highway 130 Thunder Bay ON P7K 0C9
+    worship_address: 23 King's Highway 130, Thunder Bay, ON P7K 0B2, Canada
     mailing_address: P.O. Box 32012 Thunder Bay ON P7E 0A1
-    latitude: 48.3918
-    longitude: -89.275
+    latitude: 48.379225
+    longitude: -89.417035
     phone: (807) 939-1916 (unattended, at church building)
     email: clerk@thunderbayurc.com
-    website: https://thunderbayurc.com/
+    website: http://www.thunderbayurc.com/
+    google_place_id: ChIJAQAAAHwfWU0RPJuIQJTatr0
+    google_maps_url: https://maps.google.com/?cid=13670354049202428732&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: website_check
     last_verified: 2026-12-15

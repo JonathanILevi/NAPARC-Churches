@@ -131,13 +131,15 @@ churches:
     name: Blessings Christian Church
     denomination: CanRC
     presbytery: Classis Central Ontario
-    worship_address: Stanley Avenue Baptist Church 115 Stanley Avenue Hamilton, Ontario Canada L8P 2L5
+    worship_address: 115 Stanley Ave, Hamilton, ON L8P 2L5, Canada
     mailing_address: 115 Stanley Ave Hamilton, Ontario Canada L8P 2L5
-    latitude: 43.2511
-    longitude: -79.8889
+    latitude: 43.25161
+    longitude: -79.887863
     phone: (905) 912-0458
     email: info@blessingshamilton.ca
-    website: http://blessingshamilton.ca
+    website: http://www.blessingshamilton.ca/
+    google_place_id: ChIJ85rdNL2bLIgRrMJkp4Z5nRI
+    google_maps_url: https://maps.google.com/?cid=1341361883267252908&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:canrc
     last_verified: 2026-12-15
@@ -366,12 +368,15 @@ churches:
     name: Dunnville West Canadian Reformed Church
     denomination: CanRC
     presbytery: Classis Niagara
-    worship_address: Dunnville Canadian Reformed Church 109 Inman Road Dunnville, Ontario Canada N1A 2X1
+    worship_address: 109 Inman Rd, Dunnville, ON N1A 2X1, Canada
     mailing_address: Dunnville West Canadian Reformed Church 11 Thrush St Dunnville, Ontario Canada N1A 1X7
-    latitude: 42.9063
-    longitude: -79.5819
+    latitude: 42.90837
+    longitude: -79.58535
+    phone: (289) 369-0589
     email: dunnvillewestclerk@gmail.com
-    website: http://www.dunnvillecanrc.org
+    website: https://east.dunnvillecanrc.org/
+    google_place_id: ChIJ5WOC_pXFLIgR1lSEk7cNYhk
+    google_maps_url: https://maps.google.com/?cid=1829039480770942166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:canrc
     last_verified: 2026-12-15
@@ -487,11 +492,13 @@ churches:
     name: Grand Rapids American Reformed Church
     denomination: CanRC
     presbytery: Classis Ontario West
-    worship_address: 3169-68th Street S.E. Caledonia, Michigan 49316 Located on the corner of Hanna Lake Road and 68th
-      Street in Dutton, Michigan
+    worship_address: 3169 68th St SE, Caledonia, MI 49316
     mailing_address: 3169-68th Street S.E. Caledonia, Michigan United States 49316
-    latitude: 42.8412
-    longitude: -85.5856
+    latitude: 42.841423
+    longitude: -85.58548
+    phone: (616) 698-6360
+    google_place_id: ChIJ92kqQEFLGIgRvI7or8NO3dE
+    google_maps_url: https://maps.google.com/?cid=15122329726156836540&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:canrc
     last_verified: 2026-12-15
@@ -514,10 +521,14 @@ churches:
     name: Hope Canadian Reformed Church
     denomination: CanRC
     presbytery: Classis Niagara
-    worship_address: John Calvin Christian School (gym) 320 Station Street Smithville, Ontario Canada LOR 2A0
+    worship_address: 330 Station St, Smithville, ON L0R 2A0, Canada
     mailing_address: PO Box 867 Smithville, ON Canada L0R 2A0
-    latitude: 43.105158
-    longitude: -79.54247
+    latitude: 43.104978
+    longitude: -79.543415
+    phone: (905) 957-3204
+    website: http://www.smithvillecanrc.ca/
+    google_place_id: ChIJHXwVHZSwLIgRAgGLFYpAFns
+    google_maps_url: https://maps.google.com/?cid=8869347477963866370&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:canrc
     last_verified: 2026-12-15
@@ -541,7 +552,7 @@ churches:
     name: Houston Canadian Reformed Church
     denomination: CanRC
     presbytery: Classis Pacific West
-    worship_address: 3797 Equity Place Houston, British Columbia Canada V0J 1Z2
+    worship_address: 3797 Omineca Crescent, Houston, BC V0J 1Z2, Canada
     mailing_address: 'PO Box 162 Houston, British Columbia Canada V0J 1Z0 Church Phone: (250) 845-2145 Minister Rev. Han Gil
       Lee Minister News Rev. Han Gil Lee accepts call to Houston May 11, 2022 Houston calls Rev. Han Gil Lee April 6,
       2022 Rev. Veurink declines calls to Houston and Chilliwack September 1, 2021 Houston calls Rev. Veurink June 30,
@@ -553,8 +564,12 @@ churches:
       Church","slug":"houston","worship_latitude":"54.39920000","worship_longitude":"-126.63300000"}] Beliefs Worship
       Study Publications Missions Organizations Government History Unity © 2026 Committee for the Canadian Reformed
       Website. Website by Church Social and Compass Creative.'
-    latitude: 54.3992
-    longitude: -126.633
+    latitude: 54.398823
+    longitude: -126.633764
+    phone: (250) 845-2145
+    website: http://www.canrc.org/
+    google_place_id: ChIJe2_zPCjEdVQRnlrsnd2BB38
+    google_maps_url: https://maps.google.com/?cid=9153427556491090590&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:canrc
     last_verified: 2026-12-15
@@ -614,6 +629,7 @@ churches:
     latitude: 43.13203
     longitude: -79.865415
     website: https://www.livinghopecaledonia.ca
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:canrc
     last_verified: 2026-12-15
@@ -650,11 +666,14 @@ churches:
     name: Lynden American Reformed Church
     denomination: CanRC
     presbytery: Classis Pacific East
-    worship_address: 8868 Northwood Road Lynden, Washington United States 98264
+    worship_address: 8868 Northwood Rd, Lynden, WA 98264
     mailing_address: PO Box 455 Lynden, Washington United States 98264
-    latitude: 48.9605
-    longitude: -122.408
-    website: https://lyndenchurch.com
+    latitude: 48.96283
+    longitude: -122.406857
+    phone: (360) 354-0507
+    website: https://lyndenchurch.com/
+    google_place_id: ChIJa0gcboa2hVQRYKYxok2Nskk
+    google_maps_url: https://maps.google.com/?cid=5310462275196397152&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:canrc
     last_verified: 2026-12-15
@@ -676,20 +695,14 @@ churches:
     name: Maranatha Canadian Reformed Church
     denomination: CanRC
     presbytery: Classis Northern Ontario
-    worship_address: 600 Belsyde Ave E Fergus, Ontario Canada Minister Rev. John Ludwig Minister News Rev. John Ludwig
-      accepts the call to Fergus (Maranatha) November 30, 2022 Fergus (Maranatha) calls Rev. John Ludwig November 10,
-      2022 Rev. Gerard Veurink declines call to Fergus (Maranatha) June 23, 2022 Fergus (Maranatha) calls Rev. Gerard
-      Veurink June 2, 2022 Rev. Theo Wierenga accepts the call to Elora May 16, 2021 Press Release of Classis Northern
-      Ontario (Fergus Marantha) - September 21, 2017 September 22, 2017 Call Accepted & Call Declined October 20, 2013
-      Calls Extended September 12, 2013 Call Declined December 4, 2012 Call Extended November 13, 2012 New Worship Times
-      for Maranatha Church in Fergus December 29, 2011 var churches = [{"name":"Maranatha Canadian Reformed
-      Church","slug":"fergus-maranatha","worship_latitude":"43.70840000","worship_longitude":"-80.36010000"}] Beliefs
-      Worship Study Publications Missions Organizations Government History Unity © 2026 Committee for the Canadian
-      Reformed Website. Website by Church Social and Compass Creative.
+    worship_address: 600 Belsyde Ave E, Fergus, ON N1M 3J4, Canada
     mailing_address: 600 Belsyde Ave E Fergus ON N1M 3J4
-    latitude: 43.7084
-    longitude: -80.3601
-    website: https://maranathacanrcf.org
+    latitude: 43.708894
+    longitude: -80.360476
+    phone: (519) 843-1118
+    website: http://maranathacanrcf.org/
+    google_place_id: ChIJY3FrwOG9K4gRw0VDg3cndow
+    google_maps_url: https://maps.google.com/?cid=10121320606818584003&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:canrc
     last_verified: 2026-12-15
@@ -697,7 +710,7 @@ churches:
     name: Mercy Christian Church
     denomination: CanRC
     presbytery: Classis Central Ontario
-    worship_address: 350 Albright Rd, Hamilton, ON L8K 5J4, Canada
+    worship_address: Guido de Brès Christian High School, 350 Albright Rd, Hamilton Ontario
     latitude: 43.219157
     longitude: -79.797433
     phone: (289) 680-0284
@@ -706,7 +719,7 @@ churches:
     google_place_id: ChIJT-4Dz-OZLIgRG_ZxMvtvRbg
     google_maps_url: https://maps.google.com/?cid=13278142201045579291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:canrc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: canrc-messiah-canadian-reformed-church-4110-15th-avenue-prince-george-british-co
     name: Messiah Canadian Reformed Church
@@ -758,12 +771,15 @@ churches:
     name: Nooksack Valley American Reformed Church
     denomination: CanRC
     presbytery: Classis Pacific East
-    worship_address: Sumas Christian Reformed Church 700 Sumas Ave Sumas, Washington United States 98295
+    worship_address: 602 E 2nd St, Nooksack, WA 98276
     mailing_address: PO Box 24 Everson, Washington United States 98247
-    latitude: 48.996976
-    longitude: -122.263072
+    latitude: 48.927948
+    longitude: -122.318012
+    phone: (360) 966-7903
     email: clerk@nooksackvalleychurch.org
-    website: https://nooksackvalleychurch.org/
+    website: https://www.nooksackvalleyreformed.org/
+    google_place_id: ChIJc43nCcKzhVQRJP_K098-0Zw
+    google_maps_url: https://maps.google.com/?cid=11299882071101210404&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:canrc
     last_verified: 2026-12-15
@@ -1032,13 +1048,15 @@ churches:
     name: Vernon Canadian Reformed Church
     denomination: CanRC
     presbytery: Classis Pacific East
-    worship_address: 5600 MacDonald Road Vernon, British Columbia Canada V1B 3L2
+    worship_address: 5600 MacDonald Rd, Vernon, BC V1B 3L2, Canada
     mailing_address: 5600 MacDonald Road Vernon, British Columbia Canada V1B 3L2
-    latitude: 50.2869
-    longitude: -119.246
+    latitude: 50.286916
+    longitude: -119.246378
     phone: (250) 877-1077
     email: pastor@vernon.canrc.org
-    website: http://www.vernoncanrc.com
+    website: https://vernoncanrc.com/
+    google_place_id: ChIJW06SnGbYfVMR6_tJc5t_S2Y
+    google_maps_url: https://maps.google.com/?cid=7371125520752835563&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:canrc
     last_verified: 2026-12-15

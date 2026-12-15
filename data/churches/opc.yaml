@@ -135,6 +135,7 @@ churches:
     phone: "Email: gossett.1@opc.org"
     email: gossett.1@opc.org
     website: https://ascensionpres.org
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -209,6 +210,7 @@ churches:
     longitude: -78.00074
     phone: 571-334-7420
     email: crbiggs7777@gmail.com
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -264,13 +266,15 @@ churches:
     name: Bethel Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Mid-Atlantic
-    worship_address: 19856 Evergreen Mill Rd., Leesburg VA
+    worship_address: 19856 Evergreen Mills Rd, Leesburg, VA 20175
     mailing_address: 19856 Evergreen Mills Rd. Leesburg VA 20176
-    latitude: 39.090972
-    longitude: -77.571205
+    latitude: 39.071604
+    longitude: -77.572539
     phone: 703-777-4221
     email: reason.1@opc.org
-    website: https://www.bethelpres.com/
+    website: http://bethelpres.com/
+    google_place_id: ChIJZTkg9XQitokR-aspbMtCslU
+    google_maps_url: https://maps.google.com/?cid=6175071480538835961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -324,12 +328,14 @@ churches:
     name: Blanchard Reformed Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Ohio
-    worship_address: 1648 Lima Ave., Findlay OH
-    latitude: 41.063248
-    longitude: -83.668585
+    worship_address: 1648 Lima Ave, Findlay, OH 45840
+    latitude: 41.016336
+    longitude: -83.678638
     phone: phone
     email: boehler.1@opc.org
-    website: https://blanchardreformed.com/
+    website: http://blanchardreformed.com/
+    google_place_id: ChIJ3UgoCQCvPogRXOt_402W800
+    google_maps_url: https://maps.google.com/?cid=5616998421534600028&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -368,12 +374,14 @@ churches:
     name: Brainerd Lakes Reformed Church Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Wisconsin and Minnesota
-    worship_address: 17280 Country Rd. 25 , Brainerd MN
-    latitude: 46.354506
-    longitude: -94.201242
+    worship_address: 17280 Co Rd 25, Brainerd, MN 56401
+    latitude: 46.40731
+    longitude: -94.092661
     phone: 218-305-1509
     email: dahben@gmail.com
-    website: https://brainerdlakesreformed.org
+    website: https://brainerdlakesreformed.org/
+    google_place_id: ChIJs0MT5Dm3tlIRaWrd99ixj90
+    google_maps_url: https://maps.google.com/?cid=15965174749481233001&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -577,6 +585,7 @@ churches:
     phone: 763-250-9750
     email: pwmchex@gmail.com
     website: https://calvaryscross.net
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -654,6 +663,7 @@ churches:
     phone: 949-870-6362
     email: Office@christheaven.org
     website: https://christheaven.org/
+    google_maps_url: No Maps Listing
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -772,7 +782,7 @@ churches:
     name: Christ Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Dakotas
-    worship_address: 8630 2700 S, Magna, UT 84044
+    worship_address: 8630 West Magna Main Street, Magna, UT
     mailing_address: 3824 Claudia St. Salt Lake City UT 84120
     latitude: 40.711256
     longitude: -112.098253
@@ -782,7 +792,7 @@ churches:
     google_place_id: ChIJmYpS1d_sUocRMOMGB0IoTdw
     google_maps_url: https://maps.google.com/?cid=15874388525601710896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:opc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: opc-christ-presbyterian-church-st-charles-mo
     name: Christ Orthodox Presbyterian Church
@@ -836,12 +846,14 @@ churches:
     name: Christ The King Orthodox Presbyterian Church
     denomination: OPC
     presbytery: New Jersey and Puerto Rico
-    worship_address: 301 Atlantic Ave., North Wildwood (formerly Cape May Courthouse) NJ
-    latitude: 39.000018
-    longitude: -74.932095
+    worship_address: 303 Atlantic Ave, North Wildwood, NJ 08260
+    latitude: 39.004207
+    longitude: -74.792243
     phone: 609-522-8489
     email: zozzaro.1@opc.org
     website: https://www.christthekingwildwood.org/
+    google_place_id: ChIJ3_UoyEupwIkRzy39BAFrbrE
+    google_maps_url: https://maps.google.com/?cid=12785274044274257359&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -968,6 +980,7 @@ churches:
     phone: 951-444-1309
     email: canavan.1@opc.org
     website: https://www.coronaopc.com/
+    google_maps_url: No Maps Listing
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -1355,13 +1368,15 @@ churches:
     name: Covenant Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Northwest
-    worship_address: Kennewick Seventh-day Adventist Church , 7105 W. 10th Ave., Kennewick (Tri-Cities) WA
+    worship_address: 7105 W 10th Ave, Kennewick, WA 99336
     mailing_address: P.O. Box 4423 Pasco WA 99302
-    latitude: 46.237583
-    longitude: -119.102535
+    latitude: 46.198679
+    longitude: -119.217726
     phone: 509-492-1282
     email: collingridge.1@opc.org
-    website: https://copctricities.org/
+    website: http://copctricities.org/contact-us/
+    google_place_id: ChIJAQDQYtp5mFQRvZ_NWPcBUPw
+    google_maps_url: https://maps.google.com/?cid=18181033857553113021&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -1517,6 +1532,7 @@ churches:
     latitude: 29.805789
     longitude: -95.086328
     phone: 346-323-8771 - call for location
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -1563,6 +1579,7 @@ churches:
     phone: 416-319-1593
     email: info@emmanuelopc.ca
     website: https://www.emmanuelopc.ca/ec/
+    google_maps_url: No Maps Listing
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -1633,12 +1650,14 @@ churches:
     name: Eugene Reformed Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Northwest
-    worship_address: Lane County Youth for Christ , 2533 Crescent Ave. , Eugene, OR, Eugene OR
-    latitude: 44.093641
-    longitude: -123.072076
+    worship_address: 2424 Norkenzie Rd, Eugene, OR 97408
+    latitude: 44.090114
+    longitude: -123.089278
     phone: 760-445-1966
     email: baugh.2@opc.org
-    website: https://eugenereformed.org/
+    website: https://www.eugenechurchofchrist.org/
+    google_place_id: ChIJBUBUp23iwFQRP5QnbzufBEs
+    google_maps_url: https://maps.google.com/?cid=5405620530368189503&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -1933,7 +1952,7 @@ churches:
     name: Fox Chase Reformed Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Philadelphia
-    worship_address: 7965 Fillmore St, Philadelphia, PA 19111
+    worship_address: 7965 Fillmore St, Philadelphia, PA 19111 (in the building of St. Timothy Lutheran Church)
     latitude: 40.078303
     longitude: -75.087104
     phone: 601-919-5223
@@ -1942,7 +1961,7 @@ churches:
     google_place_id: ChIJh6wXDLWxxokRnkb2JJWIJLY
     google_maps_url: https://maps.google.com/?cid=13124765388216092318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:opc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: opc-garst-mill-presbyterian-church-roanoke-va
     name: Garst Mill Orthodox Presbyterian Church
@@ -2523,6 +2542,7 @@ churches:
     phone: 717-527-1074
     email: RHM@goodnewscentralpa.org
     website: https://harvestlewistown.org/
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -2562,7 +2582,7 @@ churches:
     name: Hays County Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Southwest
-    worship_address: 15295 S I-35 Frontage Rd, Buda, TX 78610
+    worship_address: Meeting at Comfort Suites Buda, 15295 S I-35 Frontage Rd., Buda, TX 78610
     latitude: 30.090239
     longitude: -97.814541
     phone: 512-265-5465; 828-767-5202
@@ -2571,7 +2591,7 @@ churches:
     google_place_id: ChIJD6oVU9pVW4YRe-Tsdw10ul0
     google_maps_url: https://maps.google.com/?cid=6753838192390890619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:opc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: opc-heritage-orthodox-presbyterian-church-1402-n-college-rd-wilmington-nc
     name: Heritage Orthodox Presbyterian Church
@@ -2670,7 +2690,7 @@ churches:
     name: Holy Trinity Orthodox Presbyterian Church
     denomination: OPC
     presbytery: South
-    worship_address: 2901 SW 26th Terrace, Fort Lauderdale, FL 33334
+    worship_address: PBA Meeting Hall, 2901 SW 26th Terrace, Fort Lauderdale, FL 33312
     mailing_address: 839 NW 45th St. Pompano Beach FL 33064
     latitude: 26.085045
     longitude: -80.17684
@@ -2680,7 +2700,7 @@ churches:
     google_place_id: ChIJs5d__acA2YgRvkJYTkm-uPE
     google_maps_url: https://maps.google.com/?cid=17417880780911690430&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:opc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: opc-hope-presbyterian-church-grayslake-il
     name: Hope Orthodox Presbyterian Church
@@ -2844,7 +2864,7 @@ churches:
     name: Kannapolis OPC
     denomination: OPC
     presbytery: Southeast
-    worship_address: 101 YMCA Drive, Kannapolis, NC 28081
+    worship_address: Meeting at the Kannapolis YMCA, 101 YMCA Drive, Kannapolis, NC 28081
     latitude: 35.503903
     longitude: -80.634903
     phone: 980-500-9705
@@ -2853,7 +2873,7 @@ churches:
     google_place_id: ChIJS-2LpkoJVIgRbCOUs5eFilI
     google_maps_url: https://maps.google.com/?cid=5947713144495547244&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:opc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: opc-ketoctin-covenant-presbyterian-church-purcellville-va
     name: Ketoctin Covenant Orthodox Presbyterian Church
@@ -2954,7 +2974,7 @@ churches:
     name: Landis Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Southeast
-    worship_address: Marion, NC 28752
+    worship_address: 1385 Old 221 S., Marion, NC 28752
     latitude: 35.617006
     longitude: -81.980954
     phone: 828-756-7470
@@ -2963,18 +2983,20 @@ churches:
     google_place_id: ChIJtcWEYQauUIgRxeW9INieYgU
     google_maps_url: https://maps.google.com/?cid=388047169006724549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:opc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: opc-laveen-orthodox-presbyterian-church-9700-57th-ave-laveen-phoenix-az
     name: Laveen Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Southern California
-    worship_address: Laveen Traditional Academy , 9700 57th Ave., Laveen (Phoenix) AZ
-    latitude: 33.392458
-    longitude: -112.188756
+    worship_address: 9700 57th Ave, Laveen, AZ 85339
+    latitude: 33.36005
+    longitude: -112.182261
     phone: 623-385-2451
     email: johnson.4@opc.org
-    website: https://laveenpresbyterian.com/
+    website: https://www.laveenpresbyterian.com/
+    google_place_id: ChIJ82WSEdoXK4cRJd7_zreXT3w
+    google_maps_url: https://maps.google.com/?cid=8957544999570890277&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -3044,7 +3066,7 @@ churches:
     name: Living Hope Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Southern California
-    worship_address: 17700 Dumont Ave, Cerritos, CA 90703
+    worship_address: Meeting at Valley Christian High School, 17700 Dumont Ave, Cerritos, CA 90703
     mailing_address: 18100 Dumont Ave. Cerritos CA 90703
     latitude: 33.871758
     longitude: -118.103111
@@ -3054,7 +3076,7 @@ churches:
     google_place_id: ChIJq6ruJGUt3YARZpcHqBu6rEg
     google_maps_url: https://maps.google.com/?cid=5236765094670997350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:opc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: opc-living-hope-orthodox-presbyterian-church-dorr-mi
     name: Living Hope Orthodox Presbyterian Church
@@ -3114,6 +3136,7 @@ churches:
     phone: 940-839-6860
     email: livingstonefellowshipwf@gmail.com
     website: https://www.livingstonewf.org/
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -3233,6 +3256,7 @@ churches:
     longitude: -77.988957
     phone: 571-334-7420
     email: crbiggs7777@gmail.com
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -3323,6 +3347,7 @@ churches:
     latitude: 44.494191
     longitude: -97.749912
     phone: 605-546-2258
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -3377,7 +3402,7 @@ churches:
     name: New Covenant Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Mid-Atlantic
-    worship_address: 128 St Marys Church Rd, Abingdon, MD 21009
+    worship_address: 128 St. Mary's Church Road, Abingdon, MD 21009
     latitude: 39.490063
     longitude: -76.313864
     phone: 410-569-0289
@@ -3386,7 +3411,7 @@ churches:
     google_place_id: ChIJDZ8bo4Pnx4kRWwKb7EtrmoA
     google_maps_url: https://maps.google.com/?cid=9266837157104517723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:opc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: opc-new-covenant-orthodox-presbyterian-church-south-san-francisco-ca
     name: New Covenant Orthodox Presbyterian Church
@@ -3627,7 +3652,7 @@ churches:
     name: Peninsula Reformed Presbyterian Church Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Southeast
-    worship_address: 5336-A George Washington Memorial Hwy, Yorktown, VA 23693
+    worship_address: The Academy Of Dance and Gymnastics, 5336-A George Washington Memorial Hwy, Yorktown, VA 23692
     mailing_address: 5298 Barharbor Dr. Norfolk VA 23502
     latitude: 37.158692
     longitude: -76.461422
@@ -3637,7 +3662,7 @@ churches:
     google_place_id: ChIJyyHfDLeDuokRMU4QgVEP-bA
     google_maps_url: https://maps.google.com/?cid=12752240662608367153&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:opc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: opc-pilgrim-orthodox-presbyterian-church-2225-west-victoria-dr-alpine-formerly-l
     name: Pilgrim Orthodox Presbyterian Church
@@ -4151,6 +4176,7 @@ churches:
     longitude: -76.160989
     phone: 717-786-8589
     email: phillips.2@opc.org
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -4173,13 +4199,15 @@ churches:
     name: Redding Reformed Fellowship Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Northern California and Nevada
-    worship_address: UPEC Training Center, 1800 Park Marina Dr., Redding CA
+    worship_address: 3291 Rupert Rd, Anderson, CA 96007
     mailing_address: P.O. Box 491855 Redding CA 96049
-    latitude: 40.585148
-    longitude: -122.37628
+    latitude: 40.463433
+    longitude: -122.283222
     phone: 530-275-6188
     email: crow.1@opc.org
-    website: https://reddingreformed.org/
+    website: http://www.reddingreformed.org/
+    google_place_id: ChIJS3Nm29vs0lQR8KetJokDz_0
+    google_maps_url: https://maps.google.com/?cid=18288840499369191408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -4604,6 +4632,7 @@ churches:
     phone: 904-687-3273
     email: watkins.1@opc.org
     website: https://www.saltandlightopc.org
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -4643,13 +4672,15 @@ churches:
     name: Second Parish Orthodox Presbyterian Church
     denomination: OPC
     presbytery: New York and New England
-    worship_address: "**St. Nicholas' Episcopal Church , 350 US Rt 1 , Scarborough, ME, Portland ME"
+    worship_address: 368 Gorham Rd, Scarborough, ME 04074
     mailing_address: 368 Gorham Rd. Scarborough ME 0 4074
-    latitude: 43.585999
-    longitude: -70.352454
+    latitude: 43.628916
+    longitude: -70.379972
     phone: 207-222-0519
     email: patterson.1@opc.org
-    website: https://www.second-parish.org/
+    website: http://www.second-parish.org/
+    google_place_id: ChIJc1n0cBucskwRy52BHCOWfM8
+    google_maps_url: https://maps.google.com/?cid=14950989940509482443&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -4657,13 +4688,15 @@ churches:
     name: Sharon Orthodox Presbyterian Church
     denomination: OPC
     presbytery: South
-    worship_address: Jetbox International , 1670 NW 94 Ave. , Doral, FL, Hialeah FL
+    worship_address: "2510 W 67th Pl # 101-25, Hialeah, FL 33016"
     mailing_address: 6270 W 6 Ave. Hialeah FL 33012
-    latitude: 25.789932
-    longitude: -80.347811
+    latitude: 25.883161
+    longitude: -80.335565
     phone: 305-439-9694
     email: boer.1@opc.org
-    website: http://www.sharonopc.weebly.com
+    website: https://sharonopc.weebly.com/
+    google_place_id: ChIJ4-V3Lha72YgRj7dDFdgRPFU
+    google_maps_url: https://maps.google.com/?cid=6141803611593881487&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:opc
     last_verified: 2026-12-15
@@ -4804,6 +4837,7 @@ churches:
     phone: 571-485-2750
     email: pastor@sterlingopc.org
     website: https://www.sterlingopc.org/
+    google_maps_url: No Maps Listing
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -5013,13 +5047,15 @@ churches:
     name: Trinity Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Southwest
-    worship_address: Valor Preparatory Academy, 4600 Sanger Ave., Waco, TX 76710, Waco TX
+    worship_address: 4600 Sanger Ave, Waco, TX 76710
     mailing_address: 208 Hewitt Dr. Suite 103-169 Waco TX 76712
-    latitude: 31.498958
-    longitude: -97.223437
+    latitude: 31.533078
+    longitude: -97.176108
     phone: 254-374-0774
     email: ansell.1@opc.org
     website: https://trinitywaco.org/
+    google_place_id: ChIJ6xucEouGT4YRRp-AXfoPUH0
+    google_maps_url: https://maps.google.com/?cid=9029734820862795590&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: website_check
     last_verified: 2026-12-15
@@ -5043,15 +5079,17 @@ churches:
     name: West Creek Orthodox Presbyterian Church
     denomination: OPC
     presbytery: Southeast
-    worship_address: "10 a.m.: , Bennett’s Funeral Home, West Chapel, 11020 W. Broad St. , Glen Allen, VA 23060, Henrico VA"
+    worship_address: Morning at Bennett Funeral Home, West Chapel, 11020 West Broad Street, Glen Allen, VA 23060 - Evening
+      at Velocity Christian Church, 3300 Church Road, Richmond, VA 23233
     mailing_address: 4883 Southard Ln. Mechanicsville VA 23116
     latitude: 37.648155
     longitude: -77.588436
     phone: 804-337-6468
     email: westcreekopc@gmail.com
     website: https://www.westcreekopc.org/
+    google_maps_url: No Maps Listing
     status: active
-    source: directory_sync:opc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: opc-westchester-orthodox-presbyterian-church-ny-new-rochelle-formerly-mount-vern
     name: Westchester Orthodox Presbyterian Church

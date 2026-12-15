@@ -10,30 +10,35 @@ churches:
     longitude: -82.559826
     phone: 616-608-5464
     email: makelderman@gmail.com
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
   - id: hrc-bradford-ontario-heritage-reformed-congregation-bradford-ontario
     name: Bradford, Ontario Heritage Reformed Congregation
     denomination: HRC
-    worship_address: Bradford, Ontario
-    latitude: 44.117126
-    longitude: -79.556013
+    worship_address: 55 Forhan Ave, Newmarket, ON L3Y 8X6, Canada
+    latitude: 44.064246
+    longitude: -79.429443
     phone: 905-539-4510
     email: overbeek610@gmail.com
     website: http://www.heritagereformedgta.org/
+    google_place_id: ChIJR8xvpU7QKogRrq8XiKayiBE
+    google_maps_url: https://maps.google.com/?cid=1263456123794993070&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
   - id: hrc-burgessville-ontario-heritage-reformed-congregation-burgessville-ontario
     name: Burgessville, Ontario Heritage Reformed Congregation
     denomination: HRC
-    worship_address: Burgessville, Ontario
-    latitude: 43.023787
-    longitude: -80.653369
+    worship_address: 685 Main St S, Burgessville, ON N0J 1C0, Canada
+    latitude: 43.01774
+    longitude: -80.6516
     phone: 519-424-3066
     email: clerk@hnrc.ca
-    website: https://hnrc.ca/
+    website: https://heritagereformed.church/
+    google_place_id: ChIJP7zOeqQkLIgR3pMTRNB6Ulg
+    google_maps_url: https://maps.google.com/?cid=6364284258341852126&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
@@ -55,10 +60,13 @@ churches:
     name: Conway, Arkansas Heritage Reformed Congregation
     denomination: HRC
     worship_address: 701 Garland St, Conway, AR 72032
-    latitude: 35.093535
-    longitude: -92.434583
+    latitude: 35.093375
+    longitude: -92.434885
     phone: 501-314-2591
     email: pastor.lipsy@gmail.com
+    website: https://conwayreformed.org/
+    google_place_id: ChIJfXiejuOD0ocRcWMuLw43-eg
+    google_maps_url: https://maps.google.com/?cid=16787509620060873585&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
@@ -66,59 +74,69 @@ churches:
     name: Grand Rapids, Michigan Heritage Reformed Congregation
     denomination: HRC
     worship_address: 540 Crescent St NE, Grand Rapids, MI 49503
-    latitude: 42.968823
-    longitude: -85.655946
+    latitude: 42.96845
+    longitude: -85.655505
     phone: (616) 427-1996
     email: admin@hrcgr.org
-    website: http://www.heritagereformedgr.org
+    website: http://www.heritagereformedgr.org/
+    google_place_id: ChIJ_0bzSLCtGYgRDdWu9hNQekM
+    google_maps_url: https://maps.google.com/?cid=4862286794373125389&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
   - id: hrc-harrison-arkansas-heritage-reformed-congregation-harrison-arkansas-72601
     name: Harrison, Arkansas Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 6911 Highway 62 East, Harrison, Arkansas 72601
-    latitude: 36.207517
-    longitude: -93.007195
+    worship_address: 6911 Hwy 62 E, Harrison, AR 72601
+    latitude: 36.207613
+    longitude: -93.007214
     phone: 870-280-9218
     email: terreth.klaver@gmail.com
-    website: http://www.thereformedchurch.net/
+    website: https://www.thereformedchurch.net/
+    google_place_id: ChIJyftPZQBnzocRgYez4cT5JgQ
+    google_maps_url: https://maps.google.com/?cid=299201049262262145&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
   - id: hrc-hull-iowa-heritage-reformed-congregation-hull-iowa-51239
     name: Hull, Iowa Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 1204 3rd St, Hull, Iowa 51239
-    latitude: 43.190616
-    longitude: -96.130759
+    worship_address: 1204 3rd St, Hull, IA 51239
+    latitude: 43.190459
+    longitude: -96.130666
     phone: 712-439-1630
     email: Johnz@zomertrucks.com
-    website: http://www.hullhrc.com/
+    website: https://hullhrc.com/
+    google_place_id: ChIJb_JB7705jIcRvqaGSxgWPMQ
+    google_maps_url: https://maps.google.com/?cid=14140201223638656702&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
   - id: hrc-jordan-ontario-heritage-reformed-congregation-jordan-ontario-l0r-1s0
     name: Jordan, Ontario Heritage Reformed Congregation
     denomination: HRC
-    worship_address: 4171 Fifteenth St., Jordan, Ontario L0R 1S0
-    latitude: 43.136777
-    longitude: -79.348374
+    worship_address: 4171 Fifteenth St, Jordan Station, ON L0R 1S0, Canada
+    latitude: 43.16582
+    longitude: -79.349486
     phone: 905-892-6391
     email: hrcjordanclerk@gmail.com
     website: http://www.hrcj.org/
+    google_place_id: ChIJj27ILuxS04kRCiWsaZuQHCM
+    google_maps_url: https://maps.google.com/?cid=2530056087842596106&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15
   - id: hrc-kinnelon-new-jersey-heritage-reformed-congregation-kinnelon-new-jersey
     name: Kinnelon, New Jersey Heritage Reformed Congregation
     denomination: HRC
-    worship_address: Kinnelon, New Jersey
-    latitude: 41.001764
-    longitude: -74.367096
+    worship_address: 129 Boonton Ave, Kinnelon, NJ 07405
+    latitude: 40.970113
+    longitude: -74.354018
     phone: (616) 264-2193
     email: welcome@hrcnj.org
-    website: http://www.hrcnj.org
+    website: http://hrcnj.org/
+    google_place_id: ChIJW-0lmP4Ew4kR9byAnVADf-Y
+    google_maps_url: https://maps.google.com/?cid=16608997595540405493&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:hrc
     last_verified: 2026-12-15

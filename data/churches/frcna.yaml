@@ -35,71 +35,85 @@ churches:
   - id: frcna-chilliwack-free-reformed-church-chilliwack-bc
     name: Chilliwack Free Reformed Church
     denomination: FRCNA
-    worship_address: 45471 Yale Rd., Chilliwack, British Columbia, V2R 3Z8
+    worship_address: 45471 Yale Rd, Chilliwack, BC V2R 3Z8, Canada
     mailing_address: 45471 Yake Rd. Chiliwack BC V2R 4H3
-    latitude: 49.14842
-    longitude: -121.96524
+    latitude: 49.148485
+    longitude: -121.965881
     phone: (604) 795-2855
-    website: https://www.chilliwackfrc.com
+    website: http://www.chilliwackfrc.com/
+    google_place_id: ChIJP7ZODKBAhFQRsvSdhjrpevA
+    google_maps_url: https://maps.google.com/?cid=17328418953837278386&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-cornerstone-free-reformed-church-blackfalds-ab
     name: Blackfalds Free Reformed Church
     denomination: FRCNA
-    worship_address: 4709 Broadway Ave., Blackfalds, Alberta, T0M 0J0
+    worship_address: 4707 Broadway Ave, Blackfalds, AB T0M 0J0, Canada
     mailing_address: 4707 Broadway Ave. Blackfalds AB T0M 0J0
-    latitude: 52.376964
-    longitude: -113.794993
+    latitude: 52.376919
+    longitude: -113.795159
+    phone: (403) 885-4780
     website: https://www.facebook.com/LacombeFreeReformed/
+    google_place_id: ChIJwUXAy2wAdVMRa8xxgKpBIco
+    google_maps_url: https://maps.google.com/?cid=14564994870448082027&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-dundas-free-reformed-church-ontario-l9h-5e1
     name: Dundas Free Reformed Church
     denomination: FRCNA
-    worship_address: 253 Weirs Ln., Dundas, Ontario, L9H 5E1
-    latitude: 43.267487
-    longitude: -80.011871
+    worship_address: 253 Weirs Ln, Hamilton, ON L9H 5E1, Canada
+    latitude: 43.269924
+    longitude: -80.013152
+    phone: (905) 628-8933
     website: http://dundasfrc.ca/
+    google_place_id: ChIJWW1o4aiGLIgR4ROgpR_-HXA
+    google_maps_url: https://maps.google.com/?cid=8078892718448710625&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-ebenezer-free-reformed-church-dundas-on
     name: Picture Butte Free Reformed Church
     denomination: FRCNA
-    worship_address: 112 4 St. S, Picture Butte, Alberta, T0K 1V0
+    worship_address: 112 4 St S, Picture Butte, AB T0K 1V0, Canada
     mailing_address: 253 Weirs Lane Dundas ON L9H 5E1
-    latitude: 49.874946
-    longitude: -112.779834
+    latitude: 49.874566
+    longitude: -112.780265
     phone: (905) 628-8933
     email: clerk@dundas.frcna.org
+    google_place_id: ChIJ8z11YwB5blMRuViLrz0TQ0g
+    google_maps_url: https://maps.google.com/?cid=5207026749829503161&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-emmanuel-free-reformed-church-abbotsford-bc
     name: Abbotsford Free Reformed Church
     denomination: FRCNA
-    worship_address: 3366 Mt. Lehman Rd., Abbotsford, British Columbia, V4X 2M9
+    worship_address: 3366 Mount Lehman Rd, Abbotsford, BC V2T 5S1, Canada
     mailing_address: 3366 Mt. Lehman Rd. Abbotsford BC V4X 2M9
-    latitude: 49.063569
-    longitude: -122.380386
+    latitude: 49.06346
+    longitude: -122.38038
     phone: (778) 982-9102
     email: clerk@abbotsford.frcna.org
-    website: http://emmanuelfrc.org
+    website: https://emmanuelfrc.org/
+    google_place_id: ChIJX_HLuJrKhVQR7GEnnJiJvis
+    google_maps_url: https://maps.google.com/?cid=3152108077753786860&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-free-reformed-church-of-bornholm-bornholm-on
     name: Bornholm Free Reformed Church
     denomination: FRCNA
-    worship_address: 6082 Line 44 West Perth, Bornholm, Ontario, N0K 1A0
+    worship_address: 6082 Perth County Line 44, Mitchell, ON N0K 1N0, Canada
     mailing_address: 6082 Perth County Line 44 Mitchell ON N0K 1N0
-    latitude: 43.522951
-    longitude: -81.12522
+    latitude: 43.534306
+    longitude: -81.14858
     phone: (519) 619-1970
     email: clerk@bornholm.frcna.org
-    website: https://bornholmfrc.org
+    website: http://www.bornholmfrc.org/
+    google_place_id: ChIJRR14Ie5JKYgR8OotZzVNtOA
+    google_maps_url: https://maps.google.com/?cid=16191651452063443696&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
@@ -121,13 +135,15 @@ churches:
   - id: frcna-free-reformed-church-of-grand-rapids-grand-rapids-mi
     name: Grand Rapids Free Reformed Church
     denomination: FRCNA
-    worship_address: 950 Ball Ave. NE, Grand Rapids, Michigan, 49503
+    worship_address: 950 Ball Ave NE, Grand Rapids, MI 49503
     mailing_address: 950 Ball Ave. NE Grand Rapids MI 40503
-    latitude: 42.978062
-    longitude: -85.63002
+    latitude: 42.980491
+    longitude: -85.629293
     phone: (616) 456-8473
     email: clerk@grandrapids.frcna.org
-    website: https://www.frcgrandrapids.org/
+    website: http://www.frcgrandrapids.org/
+    google_place_id: ChIJaTfYhuOsGYgRmclKnGzmJ5g
+    google_maps_url: https://maps.google.com/?cid=10963985172009765273&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
@@ -163,26 +179,30 @@ churches:
   - id: frcna-free-reformed-church-of-pompton-plains-pompton-plains-nj
     name: Pompton Plains Free Reformed Church
     denomination: FRCNA
-    worship_address: 160 West Pkwy., Pompton Plains, New Jersey, 07444
+    worship_address: 160 West Pkwy, Pompton Plains, NJ 07444
     mailing_address: 160 West Pkwy Pompton Plains NJ 0 7444
-    latitude: 40.987172
-    longitude: -74.31744
+    latitude: 40.969924
+    longitude: -74.309616
     phone: (973) 248-8500
     email: clerk@pomptonplains.frcna.org
-    website: https://www.frcpp.org
+    website: http://www.frcpp.org/
+    google_place_id: ChIJGedOwmIDw4kReIVEZha4dhw
+    google_maps_url: https://maps.google.com/?cid=2051029086658397560&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-grace-free-reformed-church-brantford-on
     name: Brantford Free Reformed Church
     denomination: FRCNA
-    worship_address: 17 Patterson Ave., Brantford, Ontario, N3S 6W8
+    worship_address: 17 Patterson Ave, Brantford, ON N3S 6W8, Canada
     mailing_address: 17 Patterson Ave. Brantford ON N3S 6W8
-    latitude: 43.146275
-    longitude: -80.231667
+    latitude: 43.144735
+    longitude: -80.230748
     phone: (519) 752-9019
     email: clerk@brantford.frcna.org
-    website: https://www.gracefrc.org
+    website: http://gracefrc.org/
+    google_place_id: ChIJiyKKwSpkLIgRLjcDKqATXSU
+    google_maps_url: https://maps.google.com/?cid=2692329730857973550&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
@@ -203,26 +223,30 @@ churches:
   - id: frcna-living-hope-free-reformed-church-chatham-on
     name: Chatham Free Reformed Church
     denomination: FRCNA
-    worship_address: 159 Gregory Dr. E, Chatham, Ontario, N7M 5L1
+    worship_address: 159 Gregory Dr E, Chatham, ON N7L 5J1, Canada
     mailing_address: P.O. Box 844 Chatham ON N7M 5L1
-    latitude: 42.43066
-    longitude: -82.202072
+    latitude: 42.429962
+    longitude: -82.204751
     phone: (519) 354-3100
     email: clerk@chatham.frcna.org
-    website: https://livinghopefrc.com
+    website: http://livinghopefrc.com/
+    google_place_id: ChIJmzZBh7H5L4gR9_gRMVkZMhU
+    google_maps_url: https://maps.google.com/?cid=1527311094498064631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-london-free-reformed-london-on
     name: London Free Reformed Church
     denomination: FRCNA
-    worship_address: 1274 Tote Rd., London, Ontario, N6P 0C4
+    worship_address: 1274 Tote Rd, London, ON N6K 2K0, Canada
     mailing_address: 1274 Tote Rd. London ON N6K 2K0
-    latitude: 42.956059
-    longitude: -81.370483
+    latitude: 42.958393
+    longitude: -81.370936
     phone: (226) 927-8627
     email: benjamin.g.hicks@gmail.com
-    website: https://www.londonfrc.com
+    website: https://www.londonfrc.com/
+    google_place_id: ChIJFwPzZ1r6LogRrDMOtaxmGj8
+    google_maps_url: https://maps.google.com/?cid=4547059665741951916&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
@@ -289,23 +313,27 @@ churches:
   - id: frcna-wyoming-free-reformed-church-michigan-49519
     name: Wyoming Free Reformed Church
     denomination: FRCNA
-    worship_address: 1620 52nd St. SW, Wyoming, Michigan, 49519
-    latitude: 42.86978
-    longitude: -85.70447
+    worship_address: 1620 52nd St SW, Wyoming, MI 49519
+    latitude: 42.868854
+    longitude: -85.704905
     website: https://redeemerfrc.org/
+    google_place_id: ChIJL9FEhlOxGYgR7egr6g_FoDc
+    google_maps_url: https://maps.google.com/?cid=4008420340503668973&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15
   - id: frcna-zion-free-reformed-church-fenwick-on
     name: Fenwick Free Reformed Church
     denomination: FRCNA
-    worship_address: 1075 Boyle Rd., Fenwick, Ontario, L0S 1C0
+    worship_address: 1075 Boyle Rd, Fenwick, ON L0S 1C0, Canada
     mailing_address: P.O. Box 383 Fenwick ON L0S 1C0
-    latitude: 43.011703
-    longitude: -79.412987
+    latitude: 43.022033
+    longitude: -79.410635
     phone: (905) 386-1134
     email: zfrcfenwick@gmail.com
-    website: https://zionfrc.org/
+    website: http://www.zionfrc.org/
+    google_place_id: ChIJ18KlhRq1LIgRlbtYiuWqRaA
+    google_maps_url: https://maps.google.com/?cid=11548824722306808725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:frcna
     last_verified: 2026-12-15

@@ -151,10 +151,12 @@ churches:
   - id: arpc-bethany-arp-church-ms-38849
     name: Bethany ARP Church
     denomination: ARPC
-    worship_address: 488 County Road 833, Guntown, MS, 38849
-    latitude: 34.489072
-    longitude: -88.696365
+    worship_address: 488 Co Rd 833, Guntown, MS 38849
+    latitude: 34.505588
+    longitude: -88.728581
     email: otfrazier@hotmail.com
+    google_place_id: ChIJY5alhRFWh4gRYSFq5YaD1us
+    google_maps_url: https://maps.google.com/?cid=16993914859326939489&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -317,10 +319,13 @@ churches:
   - id: arpc-brookside-presbyterian-church-nc-28607-6286
     name: Brookside Presbyterian Church
     denomination: ARPC
-    worship_address: 1122 Old Highway 421 S, Boone, NC, 28607-6286
-    latitude: 36.219556
-    longitude: -81.657369
+    worship_address: 1122 Old US 421 S, Boone, NC 28607
+    latitude: 36.229821
+    longitude: -81.623062
     phone: 828-262-5020
+    website: http://boonebrooksidechurch.org/
+    google_place_id: ChIJuyyWhV_5UIgRACiZcre_8P8
+    google_maps_url: https://maps.google.com/?cid=18442451268704741376&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -340,22 +345,27 @@ churches:
   - id: arpc-calhoun-presbyterian-church-la-71225-9120
     name: Calhoun Presbyterian Church
     denomination: ARPC
-    worship_address: 1567 Highway 80 E, Calhoun, LA, 71225-9120
-    latitude: 32.518348
-    longitude: -92.331192
+    worship_address: 1567 US-80, Calhoun, LA 71225
+    latitude: 32.526848
+    longitude: -92.301712
     phone: 318-644-0005
-    website: http://www.calhounpres.org/
+    website: https://calhounpres.org/
+    google_place_id: ChIJHZ9MWq06LoYRtkLBbkXRY0w
+    google_maps_url: https://maps.google.com/?cid=5504473265717985974&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
   - id: arpc-calvary-reformed-church-va-22309
     name: Calvary Reformed Church
     denomination: ARPC
-    worship_address: 3921 Old Mill Rd., Washington Farm UMC, Alexandria, VA, 22309
-    latitude: 38.837034
-    longitude: -77.115347
+    worship_address: 6120 N Kings Hwy, Alexandria, VA 22303
+    latitude: 38.784131
+    longitude: -77.078395
     phone: 703-850-2490
     email: solagr@icloud.com
+    website: http://calvarypres.org/
+    google_place_id: ChIJOyz5w8Gxt4kR5XHrSqkfRes
+    google_maps_url: https://maps.google.com/?cid=16952991184272978405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -374,7 +384,7 @@ churches:
   - id: arpc-cannon-s-creek-prosperity-arp-church-sc-29108
     name: Cannon’s Creek-Prosperity ARP Church
     denomination: ARPC
-    worship_address: 14417 CR Koon Hwy, Newberry, SC 29108
+    worship_address: 14395 C R Koon Hwy, Newberry, SC 29108
     latitude: 34.255021
     longitude: -81.576093
     phone: 803-276-1961
@@ -382,7 +392,7 @@ churches:
     google_place_id: ChIJ7U4FKrfVV4gRMmkAW3uLyEU
     google_maps_url: https://maps.google.com/?cid=5028422345883150642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:arpc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: arpc-cayce-presbyterian-church-sc-29033
     name: Cayce Presbyterian Church
@@ -404,6 +414,8 @@ churches:
     worship_address: Cedar Springs Rd, RR 1, Bradley, SC, 29819
     latitude: 34.037188
     longitude: -82.272364
+    google_place_id: ChIJDW4cX63w94gRtf8DVxda5C4
+    google_maps_url: https://maps.google.com/?cid=3378924676725342133&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -479,39 +491,43 @@ churches:
   - id: arpc-christ-presbyterian-church-pa-16127
     name: Christ Presbyterian Church
     denomination: ARPC
-    worship_address: 543 E. Main Street, Grove City YMCA, Grove City, PA, 16127
-    latitude: 41.150615
-    longitude: -80.073507
+    worship_address: 333 Center Church Rd, Grove City, PA 16127
+    latitude: 41.155405
+    longitude: -80.123424
     phone: 724-450-1027
     email: christgrovecity@gmail.com
     website: http://christgrovecity.org/
+    google_place_id: ChIJRSIrn5J0M4gRnKgd2JWlBxo
+    google_maps_url: https://maps.google.com/?cid=1875649832817633436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
   - id: arpc-christ-presbyterian-church-pa-16127-2
     name: Christ Presbyterian Church
     denomination: ARPC
-    worship_address: 608 Twickenham Rd, Glenside, PA, 16127
-    latitude: 40.10076
-    longitude: -75.171616
+    worship_address: 333 Center Church Rd, Grove City, PA 16127
+    latitude: 41.155405
+    longitude: -80.123424
     email: iduguid@wts.edu
     website: http://www.christarp.com/
+    google_place_id: ChIJRSIrn5J0M4gRnKgd2JWlBxo
+    google_maps_url: https://maps.google.com/?cid=1875649832817633436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
   - id: arpc-christ-presbyterian-fl-32034
     name: Christ Presbyterian
     denomination: ARPC
-    worship_address: 1901 Island Way Walk, Fernandina Beach, FL 32034
-    latitude: 30.642443
-    longitude: -81.456975
+    worship_address: 5028 First Coast Highway, Fernandina Beach, FL 32084
+    latitude: 30.584541
+    longitude: -81.455383
     phone: (904) 852-3976
     email: tom@christpresfb.com
     website: http://christpresfb.com/
     google_place_id: ChIJXZivhFH_5IgR2QovZAJ2PuQ
     google_maps_url: https://maps.google.com/?cid=16446712641846446809&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:arpc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: arpc-christ-reformed-church-sc-29621
     name: Christ Reformed Church
@@ -530,12 +546,14 @@ churches:
   - id: arpc-christ-s-community-church-fl-32766
     name: Christ’s Community Church
     denomination: ARPC
-    worship_address: 3101 Snowhill Rd., Walker Elementary, Chuluota, FL, 32766
-    latitude: 28.645
-    longitude: -81.205
+    worship_address: 3101 Snow Hill Rd, Chuluota, FL 32766
+    latitude: 28.647821
+    longitude: -81.127894
     phone: 407-476-1547
     email: markn@christscommunityarp.com
-    website: https://christscommunityarp.com/
+    website: https://www.christscommunityarp.com/
+    google_place_id: ChIJbYsO7RZD54gRajw8-FQdaZY
+    google_maps_url: https://maps.google.com/?cid=10838226229022964842&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -547,6 +565,7 @@ churches:
     longitude: -81.241509
     email: jeffreytell@ gmail.com
     website: https://ctklex.org/
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -581,23 +600,28 @@ churches:
   - id: arpc-church-of-the-harvest-arp-va-23089
     name: Church of the Harvest ARP
     denomination: ARPC
-    worship_address: 4480 N Waterside Dr., Lanexa, VA, 23089
-    latitude: 37.459292
-    longitude: -76.926853
+    worship_address: 7965 Richmond Rd, Toano, VA 23168
+    latitude: 37.381277
+    longitude: -76.806077
     phone: 804-814-2411
     email: kwbush55@gmail.com
-    website: https://churchoftheharvestarp.org/
+    website: http://www.churchoftheharvestarp.org/
+    google_place_id: ChIJb5sTJZuNsIkRvmywoUrT8uQ
+    google_maps_url: https://maps.google.com/?cid=16497480702505282750&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
   - id: arpc-city-church-of-asheville-nc-28803
     name: City Church of Asheville
     denomination: ARPC
-    worship_address: 375 Hendersonville Rd., Asheville, NC, 28803
-    latitude: 35.61046
-    longitude: -82.56752
+    worship_address: 375 Hendersonville Rd, Asheville, NC 28803
+    latitude: 35.556616
+    longitude: -82.539628
     phone: 828-419-0966
     email: duff@citychurchavl.org
+    website: http://citychurchavl.org/
+    google_place_id: ChIJmeMv51nzWYgRs6jcdR5bmuw
+    google_maps_url: https://maps.google.com/?cid=17049039525748975795&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -754,7 +778,7 @@ churches:
   - id: arpc-covenant-presbyterian-church-nc-27215
     name: Covenant Presbyterian Church
     denomination: ARPC
-    worship_address: 2250 Saddle Club Rd, Burlington, NC 27215
+    worship_address: Covenant Presbyterian Church, 2250 Saddle Club Road, Burlington, NC 27215
     latitude: 36.091474
     longitude: -79.480003
     phone: 336-584-6929
@@ -763,17 +787,19 @@ churches:
     google_place_id: ChIJ-YbO7u4pU4gRjReigtjGgpY
     google_maps_url: https://maps.google.com/?cid=10845449485868472205&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:arpc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: arpc-covenant-reformed-church-nc-28694
     name: Covenant Reformed Church
     denomination: ARPC
-    worship_address: 207 Backstreet, West Jefferson, NC, 28694
-    latitude: 36.400742
-    longitude: -81.492348
+    worship_address: 2237 NC-88, Jefferson, NC 28640
+    latitude: 36.397917
+    longitude: -81.420836
     phone: 336-937-5714
     email: jphillip213@gmail.com
-    website: http://crcgrace.org/
+    website: http://www.crcgrace.org/
+    google_place_id: ChIJ_cuhVE2rUYgRdY8jzHQ-wjs
+    google_maps_url: https://maps.google.com/?cid=4306072865081626485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -877,10 +903,12 @@ churches:
   - id: arpc-ebenezer-arp-church-va-24450
     name: Ebenezer ARP Church
     denomination: ARPC
-    worship_address: US 60 W 788 Ebenezer Cir, Lexington, VA, 24450
-    latitude: 37.795966
-    longitude: -79.456564
+    worship_address: 788 Ebenezer Cir, Lexington, VA 24450
+    latitude: 37.82238
+    longitude: -79.494969
     phone: 540-463-4894
+    google_place_id: ChIJiXfAWpPJTIgRTCaM8sQoTVM
+    google_maps_url: https://maps.google.com/?cid=6002498704702711372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -1049,12 +1077,14 @@ churches:
   - id: arpc-faith-fellowship-arp-church-tx-77429
     name: Faith Fellowship ARP Church
     denomination: ARPC
-    worship_address: 11738 Grant Rd., Cypress, TX, 77429
-    latitude: 29.947859
-    longitude: -95.649504
+    worship_address: 11738 Grant Rd, Cypress, TX 77429
+    latitude: 29.974997
+    longitude: -95.599051
     phone: 832-557-8771
     email: office@ffarpc.org
     website: http://www.ffarpc.org/
+    google_place_id: ChIJqwXLvAHUQIYRN9xwf6fnxuk
+    google_maps_url: https://maps.google.com/?cid=16845406162809576503&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -1129,12 +1159,14 @@ churches:
   - id: arpc-faithful-city-presbyterian-church-mn-56302
     name: Faithful City Presbyterian Church
     denomination: ARPC
-    worship_address: PO Box 655, St. Cloud, MN, 56302
-    latitude: 45.62
-    longitude: -94.25
+    worship_address: 340 5th Ave S, St Cloud, MN 56301
+    latitude: 45.556939
+    longitude: -94.153849
     phone: 863-458-6727
     email: scott@faithfulcity.church
-    website: http://www.faithfulcity.church
+    website: https://www.faithfulcity.church/
+    google_place_id: ChIJOSwlRvFhtFIRduHchaBJqLE
+    google_maps_url: https://maps.google.com/?cid=12801562894590075254&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -1304,25 +1336,29 @@ churches:
   - id: arpc-global-vision-arp-church-ny-11355
     name: Global Vision ARP Church
     denomination: ARPC
-    worship_address: 41-13 149th Pl., 3rd Floor, Flushing, NY, 11355
-    latitude: 40.742974
-    longitude: -73.906913
+    worship_address: 149-23 Sanford Ave, Flushing, NY 11355
+    latitude: 40.760802
+    longitude: -73.814227
     phone: 718-503-1616
     email: PeterLee@MissionGlobal.Org
+    google_place_id: ChIJEcNeNCNgwokRS-aZw1RGgr8
+    google_maps_url: https://maps.google.com/?cid=13799669538089461323&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
   - id: arpc-good-news-arp-church-md-21702
     name: Good News ARP Church
     denomination: ARPC
-    worship_address: 6938 N. Clifton Rd., Frederick, MD, 21702
-    latitude: 39.412327
-    longitude: -77.425461
+    worship_address: Tuscarora Elementary School, 6321 Lambert Dr, Frederick, MD 21703
+    latitude: 39.371063
+    longitude: -77.443988
     phone: 301-473-7070
     email: pastor@goodnewspres.org
-    website: http://www.goodnewspres.org/
+    website: http://goodnewspres.org/
+    google_place_id: ChIJNXB1MQDdyYkRCT4-frv14Aw
+    google_maps_url: https://maps.google.com/?cid=928011708864019977&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:arpc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: arpc-good-shepherd-presbyterian-church-tx-77573
     name: Good Shepherd Presbyterian Church
@@ -1423,16 +1459,16 @@ churches:
   - id: arpc-grace-reformed-church-nc-27577
     name: Grace Reformed Church
     denomination: ARPC
-    worship_address: 300 Wilsons Mills Rd, Smithfield, NC 27577
-    latitude: 35.523365
-    longitude: -78.35651
+    worship_address: 300 Wilson's Mills Road, Smithfield, NC 27577
+    latitude: 35.568436
+    longitude: -78.341181
     phone: 919-550-0739
     email: darin@gracereformed.church
     website: http://www.gracereformed.church/
     google_place_id: ChIJ9-iGwRdmrIkRyous2fB1OYc
     google_maps_url: https://maps.google.com/?cid=9743948946097343434&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:arpc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: arpc-grace-reformed-presbyterian-church-california-96002
     name: Grace Reformed Presbyterian Church
@@ -1468,6 +1504,7 @@ churches:
     worship_address: 243-01 Northern Blvd, Douglaston, NY, 11363
     latitude: 40.766437
     longitude: -73.743669
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -1478,6 +1515,7 @@ churches:
     latitude: 40.766437
     longitude: -73.743669
     email: paulykim12@gmail.com
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -1498,12 +1536,14 @@ churches:
   - id: arpc-greenwood-first-arp-church-sc-29649
     name: Greenwood First ARP Church
     denomination: ARPC
-    worship_address: 1635 Cokesbury Rd, Greenwood, SC, 29649
-    latitude: 34.227075
-    longitude: -82.176738
+    worship_address: 1635 Cokesbury Rd, Greenwood, SC 29649
+    latitude: 34.227093
+    longitude: -82.176716
     phone: 864-223-6235
     email: greenwoodarpchurch@gmail.com
-    website: https://arpchurchofgreenwood.org/
+    website: http://arpchurchofgreenwood.org/
+    google_place_id: ChIJnYK0ilkA-IgRTOVlP6Ejxx4
+    google_maps_url: https://maps.google.com/?cid=2217780516963607884&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -1594,6 +1634,7 @@ churches:
     latitude: 33.49299
     longitude: -92.119348
     email: michael.owlman1940@sbcglobal.net
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -1639,22 +1680,28 @@ churches:
   - id: arpc-hope-arp-mission-on-k7l-1b7
     name: Hope ARP Mission
     denomination: ARPC
-    worship_address: 333 Princess St., Kingston, ON, K7L 1B7
-    latitude: 44.232804
-    longitude: -76.489846
+    worship_address: 310 Kingscourt Ave, Kingston, ON K7K 4R3, Canada
+    latitude: 44.252025
+    longitude: -76.502681
+    phone: (613) 876-1467
     email: carterfam84@outlook.com
+    website: http://www.hopekingston.com/
+    google_place_id: ChIJWf7ckACr0kwRpKgRdIQ3fJ0
+    google_maps_url: https://maps.google.com/?cid=11348006203089332388&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
   - id: arpc-hope-chapel-arp-church-nc-27408
     name: Hope Chapel ARP Church
     denomination: ARPC
-    worship_address: 908 N. Josephine Boyd St., Greensboro, NC, 27408
-    latitude: 36.06289
-    longitude: -79.822894
+    worship_address: 908 N Josephine Boyd St, Greensboro, NC 27408
+    latitude: 36.083885
+    longitude: -79.812422
     phone: 336-420-9010
     email: todd@hopechapelgreensboro.org
     website: http://www.hopechapelgreensboro.org/
+    google_place_id: ChIJl0HFo2YZU4gRNUw0QqrIEyg
+    google_maps_url: https://maps.google.com/?cid=2887872419655339061&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -1756,7 +1803,7 @@ churches:
   - id: arpc-huntersville-arp-church-nc-28070-0316
     name: Huntersville ARP Church
     denomination: ARPC
-    worship_address: 200 N Old Statesville Rd, Huntersville, NC 28078
+    worship_address: 14830 N. Old Statesville Rd, Huntersville, NC 28078
     latitude: 35.415787
     longitude: -80.841657
     phone: 704-875-1704
@@ -1765,7 +1812,7 @@ churches:
     google_place_id: ChIJg8lolEKoVogRKur2F7Cz4V8
     google_maps_url: https://maps.google.com/?cid=6909000872260725290&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:arpc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: arpc-hyo-shin-bible-presbyterian-church-ny-11358-2664
     name: Hyo Shin Bible Presbyterian Church
@@ -1893,6 +1940,7 @@ churches:
     latitude: 34.049425
     longitude: -118.324849
     email: arpjoyfull@gmail.com
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -1913,11 +1961,14 @@ churches:
   - id: arpc-king-s-arp-church-sc-29212
     name: King’s ARP Church
     denomination: ARPC
-    worship_address: 1686 Lake Murray Blvd, Columbia, SC, 29212
-    latitude: 34.081206
-    longitude: -81.198725
+    worship_address: 500 St Andrews Rd, Columbia, SC 29210
+    latitude: 34.04482
+    longitude: -81.130768
     phone: 803-629-9867
     email: jsmith.kingschurch@gmail.com
+    website: https://www.kingschurchsc.com/
+    google_place_id: ChIJu77hmtOj-IgRH-61gNs-9Fo
+    google_maps_url: https://maps.google.com/?cid=6553932470209080863&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -1938,11 +1989,13 @@ churches:
   - id: arpc-king-s-cross-presbyterian-church-ok-74066
     name: King’s Cross Presbyterian Church
     denomination: ARPC
-    worship_address: 9999 S 49th W Ave. 74066, Sapulpa, OK, 74066
-    latitude: 35.9405
-    longitude: -96.0664
+    worship_address: 9999 S 49th W Ave, Sapulpa, OK 74066
+    latitude: 36.017864
+    longitude: -96.044695
     phone: 918-908-0379
-    website: http://www.kingscrosspc.org
+    website: https://www.kingscrosspc.org/
+    google_place_id: ChIJefpfBmm_tocRk6vq2uI95xY
+    google_maps_url: https://maps.google.com/?cid=1650355832999291795&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2060,9 +2113,12 @@ churches:
   - id: arpc-lincoln-memorial-arp-church-tn-37344
     name: Lincoln Memorial ARP Church
     denomination: ARPC
-    worship_address: 378 Corders Crossroad Rd, Fayetteville, TN, 37344
-    latitude: 35.035798
-    longitude: -86.493217
+    worship_address: 2 S Lincoln Rd, Fayetteville, TN 37334
+    latitude: 35.01425
+    longitude: -86.507016
+    phone: (256) 479-0881
+    google_place_id: ChIJi1Z3HDc3YogRyn4yvMZzF10
+    google_maps_url: https://maps.google.com/?cid=6707957467389787850&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2250,6 +2306,7 @@ churches:
     latitude: 35.98775
     longitude: -86.81923
     email: petros21c@gmail.com
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2310,9 +2367,12 @@ churches:
   - id: arpc-new-covenant-presbyterian-church-va-22015-3909
     name: New Covenant Presbyterian Church
     denomination: ARPC
-    worship_address: 10018 Burke Lake Road, Burke, VA, 22015-3909
-    latitude: 38.874326
-    longitude: -77.409699
+    worship_address: 10018 Burke Lake Rd, Burke, VA 22015
+    latitude: 38.779057
+    longitude: -77.291911
+    phone: (703) 801-3440
+    google_place_id: ChIJR8FN9b1RtokReQHsc3J_s3Q
+    google_maps_url: https://maps.google.com/?cid=8409205058778694009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2347,20 +2407,24 @@ churches:
   - id: arpc-new-hope-arp-church-sc-29130
     name: New Hope ARP Church
     denomination: ARPC
-    worship_address: 1469 E. Peach Rd., Ridgeway, SC, 29130
-    latitude: 34.509439
-    longitude: -81.246226
+    worship_address: 1515 Frink St, Cayce, SC 29033
+    latitude: 33.963023
+    longitude: -81.068496
     phone: 803-635-2494
+    google_place_id: ChIJPVAJlni7-IgRe3XXQ2msVHY
+    google_maps_url: https://maps.google.com/?cid=8526629562628928891&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
   - id: arpc-new-lebanon-arp-church-wv-24976-9721
     name: New Lebanon ARP Church
     denomination: ARPC
-    worship_address: 5361 Seneca Trail N, Sinks Grove, WV, 24976-9721
-    latitude: 37.6659
-    longitude: -80.51512
+    worship_address: 10 Neff Orchard Rd, Ronceverte, WV 24970
+    latitude: 37.656129
+    longitude: -80.49009
     email: jimhunterjr88@yahoo.com
+    google_place_id: ChIJUZPbbQA1TIgRaFExnpHkF5s
+    google_maps_url: https://maps.google.com/?cid=11175652314418598248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2435,11 +2499,14 @@ churches:
   - id: arpc-northside-presbyterian-church-nc-27455-8232
     name: Northside Presbyterian Church
     denomination: ARPC
-    worship_address: 3801 NC Hwy 150 E, Greensboro, NC, 27455-8232
-    latitude: 36.228522
-    longitude: -79.766887
+    worship_address: 1805 Vaughn Rd, Burlington, NC 27217
+    latitude: 36.100527
+    longitude: -79.407521
     phone: 336-254-5246
     email: ptraub@juno.com
+    website: https://www.northsidepca.net/
+    google_place_id: ChIJw1XRaeEqU4gRh8Z-IcWjgI4
+    google_maps_url: https://maps.google.com/?cid=10268387217470572167&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2492,6 +2559,7 @@ churches:
     longitude: -80.833876
     phone: 704-236-7194
     email: mkpc2024@gmail.com
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2502,6 +2570,7 @@ churches:
     latitude: 35.080635
     longitude: -80.722243
     email: eungch@hotmail.com
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2593,6 +2662,7 @@ churches:
     worship_address: 723 Rebecca St., Lilburn, GA, 30047
     latitude: 33.919524
     longitude: -84.112403
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2625,12 +2695,14 @@ churches:
   - id: arpc-providence-arp-church-nc-28054
     name: Providence ARP Church
     denomination: ARPC
-    worship_address: 2850 Union Rd, Gastonia, NC, 28054
-    latitude: 35.221573
-    longitude: -81.168484
+    worship_address: 2850 Union Rd, Gastonia, NC 28054
+    latitude: 35.221564
+    longitude: -81.168493
     phone: 704-865-2587
     email: tammy@providencegastonia.org
     website: http://www.providencegastonia.org/
+    google_place_id: ChIJCbkVGQDrVogRrewS_c30q5k
+    google_maps_url: https://maps.google.com/?cid=11073213274371845293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2665,9 +2737,13 @@ churches:
   - id: arpc-redbud-church-ok-74017
     name: Redbud Church
     denomination: ARPC
-    worship_address: 322 E Patti Page Blvd, Claremore, OK, 74017
-    latitude: 36.308322
-    longitude: -95.608183
+    worship_address: 21355 S 4170 Rd, Claremore, OK 74019
+    latitude: 36.30288
+    longitude: -95.578136
+    phone: (918) 268-9310
+    website: https://www.redbud.church/
+    google_place_id: ChIJZZtLdj9RtocRxkmy4rSnLEo
+    google_maps_url: https://maps.google.com/?cid=5344831253121223110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2688,11 +2764,13 @@ churches:
   - id: arpc-redeemer-community-church-ky-42071
     name: Redeemer Community Church
     denomination: ARPC
-    worship_address: 1604 Sycamore Street, Murray, KY, 42071
-    latitude: 36.623543
-    longitude: -88.262661
+    worship_address: 1714 Plainview Dr, Murray, KY 42071
+    latitude: 36.594642
+    longitude: -88.333285
     email: mikechipman37@gmail.com
     website: http://redeemermurray.com/
+    google_place_id: ChIJO435ua2ye4gRMwYiFoABdZ8
+    google_maps_url: https://maps.google.com/?cid=11490091673944458803&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2712,12 +2790,14 @@ churches:
   - id: arpc-redeemer-presbyterian-church-sc-29351
     name: Redeemer Presbyterian Church
     denomination: ARPC
-    worship_address: 2461 Abner Creek Road, Greer, SC, 29351
-    latitude: 34.882533
-    longitude: -82.058973
+    worship_address: 2461 Abner Creek Rd, Greer, SC 29651
+    latitude: 34.878161
+    longitude: -82.149535
     phone: 864-574-1661
     email: redeemerchurch@redeemerarp.org
     website: http://www.redeemerarp.org/
+    google_place_id: ChIJFcbZn0ODV4gR1AFzXGcv8AU
+    google_maps_url: https://maps.google.com/?cid=427894085579375060&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2752,11 +2832,13 @@ churches:
   - id: arpc-renew-church-fl-33919-1919
     name: Renew Church
     denomination: ARPC
-    worship_address: 5076 Northampton Dr., Fort Myers, FL, 33919-1919
-    latitude: 26.545643
-    longitude: -81.901028
+    worship_address: Meets at Hilton Garden Inn, 12600 University Dr, Fort Myers, FL 33907
+    latitude: 26.558498
+    longitude: -81.884194
     phone: 540-620-3092
-    website: http://www.renew-life.org
+    website: http://renew-life.org/
+    google_place_id: ChIJdw0rVTM_24gRxPag-1E5Ziw
+    google_maps_url: https://maps.google.com/?cid=3199307609570080452&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2791,12 +2873,14 @@ churches:
   - id: arpc-river-city-reformed-presbyterian-church-ar-72205
     name: River City Reformed Presbyterian Church
     denomination: ARPC
-    worship_address: 9820 W. Markham St., Little Rock, AR, 72205
-    latitude: 34.741502
-    longitude: -92.367044
+    worship_address: 9820 W Markham St, Little Rock, AR 72205
+    latitude: 34.75403
+    longitude: -92.38391
     phone: 205-382-5980
     email: rivercityarp@gmail.com
-    website: https://rivercityarp.org/
+    website: http://rivercityarp.org/
+    google_place_id: ChIJGdssDQ6k0ocRdKKr-JTbTww
+    google_maps_url: https://maps.google.com/?cid=887169084488917620&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2816,10 +2900,13 @@ churches:
   - id: arpc-riverside-arp-church-on-n1r-5s4
     name: Riverside ARP Church
     denomination: ARPC
-    worship_address: 465 Avenue Rd, Cambridge, ON, N1R 5S4
-    latitude: 43.382098
-    longitude: -80.28989
+    worship_address: 334 Preston Pkwy, Cambridge, ON N3H 5C7, Canada
+    latitude: 43.397323
+    longitude: -80.378288
     phone: 519-653-7746
+    website: http://riversidepres.com/
+    google_place_id: ChIJ1yC8jxyIK4gRSyy5U6og_pM
+    google_maps_url: https://maps.google.com/?cid=10663996883581086795&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -2868,7 +2955,7 @@ churches:
   - id: arpc-salem-presbyterian-church-tn-38004
     name: Salem Presbyterian Church
     denomination: ARPC
-    worship_address: 3310 Atoka Idaville Rd, Atoka, TN 38004
+    worship_address: 3400 Atoka-Idaville Road, Atoka, TN 38004
     latitude: 35.436467
     longitude: -89.736617
     phone: 901-837-8210
@@ -2876,7 +2963,7 @@ churches:
     google_place_id: ChIJK4ZUuv9sf4gRHMCeeH6vSPQ
     google_maps_url: https://maps.google.com/?cid=17602512101301993500&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:arpc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: arpc-sandy-plains-arp-church-nc-28782-8742
     name: Sandy Plains ARP Church
@@ -2938,6 +3025,7 @@ churches:
     worship_address: "Blvd Industrial #9000-37, Mercado Plaza Otay, Tiuana, BC Mexico, 92173"
     latitude: 32.535021
     longitude: -116.932163
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -3032,6 +3120,7 @@ churches:
     longitude: -73.499861
     phone: 516-732-4700
     email: goodpastor05@yahoo.com
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -3106,10 +3195,12 @@ churches:
   - id: arpc-stony-point-arp-church-nc-28678-9207
     name: Stony Point ARP Church
     denomination: ARPC
-    worship_address: 447 E Lackey Farm Rd, Stony Point, NC, 28678-9207
-    latitude: 35.844197
-    longitude: -81.025584
+    worship_address: 9196 NC-90, Stony Point, NC 28678
+    latitude: 35.858357
+    longitude: -81.042467
     phone: 704-585-2132
+    google_place_id: ChIJzY7ZGahDUYgRl8SU7jwexo8
+    google_maps_url: https://maps.google.com/?cid=10360001239862002839&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -3122,6 +3213,7 @@ churches:
     phone: 813-465-9918
     email: jjxxbb@yahoo.com
     website: http://www.tampabaychinesechurch.org
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -3174,13 +3266,14 @@ churches:
     longitude: -79.931425
     phone: 412-805-7337
     email: shephlim@gmail.com
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
   - id: arpc-the-lord-s-korean-church-nc-27358
     name: The Lord’s Korean Church
     denomination: ARPC
-    worship_address: "4954 US-220 #4960, Summerfield, NC 27358"
+    worship_address: 4960 US-220, Summerfield, NC 27358 미국
     latitude: 36.207649
     longitude: -79.901935
     phone: 336-560-7952
@@ -3189,12 +3282,12 @@ churches:
     google_place_id: ChIJgYEsdwDjUogRGglON8g6bgs
     google_maps_url: https://maps.google.com/?cid=823660413451110682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:arpc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: arpc-thomson-presbyterian-church-ga-30824
     name: Thomson Presbyterian Church
     denomination: ARPC
-    worship_address: 617 Jackson St, Thomson, GA 30824
+    worship_address: 607 Jackson Street Thomson, GA 30824 United States
     latitude: 33.456298
     longitude: -82.498921
     phone: 706-309-0213
@@ -3203,7 +3296,7 @@ churches:
     google_place_id: ChIJm9-s6b9z94gRNELlf7X3qe4
     google_maps_url: https://maps.google.com/?cid=17197549010997822004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:arpc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: arpc-timber-ridge-arp-church-va-24435
     name: Timber Ridge ARP Church
@@ -3235,11 +3328,13 @@ churches:
   - id: arpc-tri-state-community-church-oh-43920
     name: Tri-State Community Church
     denomination: ARPC
-    worship_address: 300 West 6th St., East Liverpool, OH, 43920
-    latitude: 40.613581
-    longitude: -80.559036
+    worship_address: 300 W 6th St, East Liverpool, OH 43920
+    latitude: 40.621239
+    longitude: -80.583335
     email: tristatecommunitychurchwv@gmail.com
-    website: https://www.tristatearp.com/
+    website: http://www.tristatearp.com/
+    google_place_id: ChIJVeLVwYkWNIgRID1lKGT9ViU
+    google_maps_url: https://maps.google.com/?cid=2690616434016730400&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -3260,23 +3355,28 @@ churches:
   - id: arpc-trinity-arp-church-on-n7m-5j5
     name: Trinity ARP Church
     denomination: ARPC
-    worship_address: 405 Riverview Dr Unit L02D, Chatham, ON, N7M 5J5
-    latitude: 42.391755
-    longitude: -82.217153
+    worship_address: 530 Victoria Ave, Chatham, ON N7L 3B6, Canada
+    latitude: 42.423211
+    longitude: -82.205013
     phone: 519-354-3240
     email: pastor@trinityarp.org
+    website: http://trinityarp.org/
+    google_place_id: ChIJ8a3-kE_5L4gRI7xgZWxyZrM
+    google_maps_url: https://maps.google.com/?cid=12927145590296460323&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
   - id: arpc-trinity-chapel-nc-28110
     name: Trinity Chapel
     denomination: ARPC
-    worship_address: 120 potter rd, Monroe, NC, 28110
-    latitude: 35.041203
-    longitude: -80.705415
+    worship_address: 120 Potter Rd, Monroe, NC 28110
+    latitude: 35.004489
+    longitude: -80.672355
     phone: 704-909-1330
     email: kginn@trinitychapelclt.org
-    website: http://www.trinitychapelclt.org
+    website: http://www.trinitychapelclt.org/
+    google_place_id: ChIJmQDVkVudVogRBI9zJJ0vNv4
+    google_maps_url: https://maps.google.com/?cid=18317880886343995140&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -3352,16 +3452,16 @@ churches:
   - id: arpc-village-presbyterian-church-sc-29607
     name: Village Presbyterian Church
     denomination: ARPC
-    worship_address: 65 Verdae Cmns Dr, Greenville, SC 29607
-    latitude: 34.82664
-    longitude: -82.340865
+    worship_address: 65 Verdae Commons Dr Greenville SC 29607
+    latitude: 34.819531
+    longitude: -82.34006
     phone: (864) 313-7988
     email: jay@greenvillearp.com
     website: http://villagepres-verdae.com/
     google_place_id: ChIJ8c2z6BMvWIgR2i6Kanyzm2k
     google_maps_url: https://maps.google.com/?cid=7609873342317342426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
-    source: directory_sync:arpc
+    source: website_scrape
     last_verified: 2026-12-15
   - id: arpc-wellspring-presbyterian-church-va-24083-3142
     name: Wellspring Presbyterian Church
@@ -3459,10 +3559,13 @@ churches:
   - id: arpc-wilkes-covenant-arp-church-nc-28659
     name: Wilkes Covenant ARP Church
     denomination: ARPC
-    worship_address: 37 Boone Trail, North Wilkesboro, NC, 28659
-    latitude: 36.183906
-    longitude: -81.228603
+    worship_address: 37 Boone Trail, North Wilkesboro, NC 28659
+    latitude: 36.157961
+    longitude: -81.161975
     phone: 828-244-7452
+    website: http://www.covenantwilkesarp.org/
+    google_place_id: ChIJf3mXQWsMUYgRs9q0NeOqCZc
+    google_maps_url: https://maps.google.com/?cid=10883417867352857267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
@@ -3486,6 +3589,7 @@ churches:
     latitude: 40.613896
     longitude: -74.126953
     email: ikstus@yahoo.com
+    google_maps_url: No Maps Listing
     status: active
     source: directory_sync:arpc
     last_verified: 2026-12-15
