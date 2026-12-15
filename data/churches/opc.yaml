@@ -1,0 +1,3686 @@
+# OPC congregations (339 total)
+
+denomination: OPC
+churches:
+  - id: opc-acacia-reformed-church-manassas-va
+    name: Acacia Reformed Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 11380 Bulloch Dr. Manassas VA 20109
+    phone: (806) 292-0080
+    email: acacia.reformed.opc@gmail.com
+    website: https://www.arcopc.org/
+    status: active
+    source: kml_import
+  - id: opc-albuquerque-reformed-church-albuquerque-nm
+    name: Albuquerque Reformed Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 1330 San Pedro Rd. Suite 105 Albuquerque NM 87110
+    mailing_address: 10828 Wasatch Rd. SE Albuquerque NM 87123
+    phone: (505) 363-3610
+    email: hunt.1@opc.org
+    website: http://www.abqreformed.org/
+    status: active
+    source: kml_import
+  - id: opc-amoskeag-presbyterian-church-manchester-nh
+    name: Amoskeag Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 95 Brook St. Manchester NH 0 3104
+    mailing_address: 95 Brook St. Manchester NH 0 3104
+    phone: (603) 232-2783
+    email: clerk@amoskeagchurch.org
+    website: https://www.amoskeagchurch.org/
+    status: active
+    source: kml_import
+  - id: opc-apple-valley-presbyterian-church-neenah-wi
+    name: Apple Valley Presbyterian Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 1750 Olde Buggy Dr. Neenah WI 54956
+    mailing_address: 1750 Olde Buggy Dr. Neenah WI 54956
+    phone: (920) 225-9667
+    email: pastorhartley@gmail.com
+    website: https://applevalleypres.org/
+    status: active
+    source: kml_import
+  - id: opc-armor-bible-presbyterian-church-orchard-park-ny
+    name: Armor Bible Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 5650 Pwers Rd. Orchard Park NY
+    mailing_address: 5650 Pwers Rd. Orchard Park NY 14127
+    phone: (716) 648-4559
+    email: office@armoropc.org
+    website: https://armorpca.org/
+    status: active
+    source: kml_import
+  - id: opc-athens-reformed-chapel-athens-tn
+    name: Athens Reformed Chapel
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 205 McMinn Ave. Athens TN 37303
+    mailing_address: 1201 Montvale Station Rd. Maryville TN 37803
+    phone: (865) 403-9417
+    email: athensreformed@gmail.com
+    website: https://sandyspringschurch.org/athens-reformed-chapel/
+    status: active
+    source: kml_import
+  - id: opc-bay-haven-presbyterian-church-tampa-fl
+    name: Bay Haven Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 4013 S West Shore Blvd. Tampa FL 33611
+    mailing_address: 4616 W Sunset Blvd. Tampa FL 33629
+    phone: (813) 365-7922
+    email: daniel.halley@bayhavenchurch.org
+    website: https://bayhavenchurch.org/
+    status: active
+    source: kml_import
+  - id: opc-bayview-orthodox-presbyterian-church-chula-vista-ca
+    name: Bayview Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 505 East Naples St. Chula Vista CA 91911
+    mailing_address: 505 East Naples St. Chula Vista CA 91911
+    phone: (619) 421-1003
+    email: wagner.1@opc.org
+    website: https://bayviewopc.org/
+    status: active
+    source: kml_import
+  - id: opc-berean-orthodox-presbyterian-church-clearfield-ut
+    name: Berean Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 189 South State St. Suite 130/135 Clearfield UT 84401
+    mailing_address: 925 E 1400 So. South Ogden UT 84403
+    phone: (801) 821-1180
+    email: dwk3270@gmail.com
+    website: http://www.bereanopc.org/home.html
+    status: active
+    source: kml_import
+  - id: opc-bethel-orthodox-presbyterian-church-mandan-nd
+    name: Bethel Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 211 2nd Ave. NW Mandan ND 58554
+    mailing_address: 211 2nd Ave. NW Mandan ND 58554
+    phone: (701) 751-1107
+    email: pastor@bethelopc.net
+    website: https://www.bethelopc.net/
+    status: active
+    source: kml_import
+  - id: opc-bethel-orthodox-presbyterian-church-oostburg-wi
+    name: Bethel Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 609 Center Ave. Oostburg WI 53070
+    mailing_address: P.O. BOx 700155 Oostburg WI 53070
+    phone: (920) 564-2300
+    email: bethel@oostburgopc.org
+    website: https://www.oostburgopc.org/
+    status: active
+    source: kml_import
+  - id: opc-bethel-presbyterian-church-broomfield-co
+    name: Bethel Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 420 Courtney Way Lafayette CO 80026
+    mailing_address: P.O. Box 1536 Broomfield CO 80038
+    phone: (303) 469-6912
+    email: thurston.1@opc.org
+    website: https://bethelpreschurch.org/
+    status: active
+    source: kml_import
+  - id: opc-bethel-presbyterian-church-leesburg-va
+    name: Bethel Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 19856 Evergreen Mills Rd. Leesburg VA 20176
+    mailing_address: 19856 Evergreen Mills Rd. Leesburg VA 20176
+    phone: (703) 777-4221
+    email: administrator@bethelpres.com
+    website: https://www.bethelpres.com/
+    status: active
+    source: kml_import
+  - id: opc-bethel-presbyterian-church-wheaton-il
+    name: Bethel Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 1401 S. Naperville Rd. Wheaton IL 60189
+    mailing_address: 1401 S. Naperville Rd. Wheaton IL 60189
+    phone: (630) 665-5577
+    email: friends@bethelopc.org
+    website: https://bethelopc.org/
+    status: active
+    source: kml_import
+  - id: opc-bethel-reformed-orthodox-presbyterian-church-fremont-mi
+    name: Bethel Reformed Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 203 E Main St. Fremont MI 49412
+    mailing_address: 203 E Main St. Fremont MI 49412
+    phone: (231) 245-6601
+    email: opcpastorvern@gmail.com
+    website: https://bethelreformedopc.com/
+    status: active
+    source: kml_import
+  - id: opc-bethel-reformed-presbyterian-church-fredericksburg-va
+    name: Bethel Reformed Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 9304 Onyx Court Fredericksburg VA 22407
+    mailing_address: 9304 Onyx Court Fredericksburg VA 22407
+    phone: (540) 898-8081
+    email: brpcfredericksburg@gmail.com
+    website: https://bethelrpc.org/
+    status: active
+    source: kml_import
+  - id: opc-bethlehem-reformed-orthodox-presbyterian-church-freeman-sd
+    name: Bethlehem Reformed Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 300 S. Relanto St. Freeman SD 57029
+    mailing_address: P.O. Box 519 Freeman SD 57029
+    phone: (605) 925-7642
+    email: brown.5@opc.org
+    website: https://tomsara.wixsite.com/bethlehemreformedopc?fbclid=IwAR2oj_NH2lWYJDfATJE5Q_M_cWBhQ0NVGtiHw1ki4HH--RruA-Be2w2RqYw
+    status: active
+    source: kml_import
+  - id: opc-bonita-orthodox-presbyterian-church-bonita-ca
+    name: Bonita Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 5111 Central Ave Bonita CA 91902
+    mailing_address: 5111 Central Ave Bonita CA 91902
+    phone: (619) 475-3752
+    email: puglia.1@opc.org
+    website: https://www.bonitaopc.org/
+    status: active
+    source: kml_import
+  - id: opc-branch-of-hope-orthodox-presbyterian-church-torrance-ca
+    name: Branch of Hope Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 2370 W. Carson St., Suite 100 Torrance CA 90501
+    mailing_address: 2370 W. Carson St., Suite 100 Torrance CA 90501
+    phone: (310) 212-6999
+    email: office@branchofhope.org
+    website: https://www.branchofhope.org/
+    status: active
+    source: kml_import
+  - id: opc-breakwater-church-sheboygan-wi
+    name: Breakwater Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 733 Broadway Ave. Sheboygan WI 53081
+    mailing_address: 733 Broadway Ave. Sheboygan WI 53081
+    phone: (920) 889-9716
+    email: pastor@breakwateropc.ocm
+    website: https://www.breakwateropc.com/
+    status: active
+    source: kml_import
+  - id: opc-brevard-county-bible-study
+    name: Brevard County Bible Study
+    denomination: OPC
+    presbytery: South
+    phone: (407) 489-6959
+    email: rhmpots@gmail.com
+    status: active
+    source: kml_import
+  - id: opc-calvary-church-glenside-pa
+    name: Calvary Church
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 734 Willow Grove Ave. Glenside PA 19038
+    mailing_address: 734 Willow Grove Ave. Glenside PA 19038
+    phone: (215) 884-0912
+    email: calvaryopcoffice@gmail.com
+    website: https://www.calvaryglenside.org/
+    status: active
+    source: kml_import
+  - id: opc-calvary-community-church-phillipsburg-nj
+    name: Calvary Community Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 4 Old Church Rd. Phillipsburg NJ 0 8865
+    mailing_address: 4 Old Church Rd. Phillipsburg NJ 0 8865
+    phone: (908) 859-1053
+    email: bobick.1@opc.org
+    website: http://harmonyopc.org/calvary_community_opc.php
+    status: active
+    source: kml_import
+  - id: opc-calvary-orthodox-presbyterian-church-cape-may-courthouse-nj
+    name: Calvary Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 123 Fishing Creek Rd. Cape May NJ 0 8204
+    mailing_address: P.O. Box 842 North Cape May NJ 0 8204
+    phone: (609) 522-8489
+    email: zazzaro.1@opc.org
+    website: https://copccapemay.weebly.com/
+    status: active
+    source: kml_import
+  - id: opc-calvary-orthodox-presbyterian-church-cedar-grove-wi
+    name: Calvary Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 136 West Union Ave. Cedar Grove WI 53013
+    mailing_address: P.O. Box 279 Cedar Grove WI 53013
+    phone: (920) 668-6463
+    website: http://www.calvarychurchcg.com/
+    status: active
+    source: kml_import
+  - id: opc-calvary-orthodox-presbyterian-church-harrisville-pa
+    name: Calvary Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 443 N. Main St. Harrisville PA 16038
+    mailing_address: P.O. Box 595 Harrisville PA 16038
+    phone: (724) 735-4523
+    email: pastor@harrisvilleopc.org
+    website: https://harrisvilleopc.org/
+    status: active
+    source: kml_import
+  - id: opc-calvary-orthodox-presbyterian-church-la-mirada-ca
+    name: Calvary Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 12206 La Mirada Blvd La Mirada CA 90638
+    mailing_address: 12206 La Mirada Blvd La Mirada CA 90638
+    phone: (562) 943-2671
+    email: emmrich.1@opc.org
+    website: https://calvaryopc.org/
+    status: active
+    source: kml_import
+  - id: opc-calvary-orthodox-presbyterian-church-middletown-pa
+    name: Calvary Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Central Pennsylvania
+    worship_address: 10 Spruce St. Middletown PA 17057
+    mailing_address: 10 Spruce St. Middletown PA 17057
+    phone: (717) 944-8535
+    email: copcsecretary@gmail.com
+    website: https://calvaryopc.com/
+    status: active
+    source: kml_import
+  - id: opc-calvary-orthodox-presbyterian-church-ringoes-nj
+    name: Calvary Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 24 US Highway 202 Ringoes NJ 0 8551
+    mailing_address: 24 US Highway 202 Ringoes NJ 0 8551
+    phone: (908) 788-3840
+    email: info@calvarychurchopc.org
+    website: https://www.calvarychurchopc.org/
+    status: active
+    source: kml_import
+  - id: opc-calvary-orthodox-presbyterian-church-schenectady-ny
+    name: Calvary Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 1230 Rugby Rd. Schenectady NY 12308
+    mailing_address: 1230 Rugby Rd. Schenectady NY 12308
+    phone: (518) 337-0801
+    email: calvaryopcny@gmail.com
+    website: https://calvaryopcny.org/
+    status: active
+    source: kml_import
+  - id: opc-calvary-orthodox-presbyterian-church-tallahassee-fl
+    name: Calvary Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 814 N. Gadsden St. Tallahassee FL 32303
+    mailing_address: 814 N. Gadsden St. Tallahassee FL 32303
+    phone: (850) 222-8553
+    email: tallahasseecalvary@gmail.com
+    website: https://www.calvaryopc.net/
+    status: active
+    source: kml_import
+  - id: opc-calvary-orthodox-presbyterian-church-volga-sd
+    name: Calvary Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 309 Astrachan Ave. Volga SD 57071
+    mailing_address: P.O. Box 276 Volga SD 57071
+    phone: (605) 627-9140
+    website: https://www.volgaopc.org/
+    status: active
+    source: kml_import
+  - id: opc-calvin-presbyterian-church-phoenix-az
+    name: Calvin Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 4150 E Acoma Dr. Phoenix AZ 85032
+    mailing_address: 3218 E Bell Rd. Box 211 Phoenix AZ 85032
+    phone: (602) 992-4454
+    email: info@calvinopc.org
+    website: https://www.calvinopc.org/
+    status: active
+    source: kml_import
+  - id: opc-cedar-church-orthodox-presbyterian-jenison-mi
+    name: Cedar Church Orthodox Presbyterian
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 2025 Baldwin St. Jenison MI 49428
+    mailing_address: 2025 Baldwin St. Jenison MI 49428
+    phone: (616) 669-9151
+    email: assistant@cedarchurch.org
+    website: https://www.cedarchurch.org/
+    status: active
+    source: kml_import
+  - id: opc-cedar-city-orthodox-presbyterian-church-cedar-city-ut
+    name: Cedar City Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 1145 S. Bentley Blvd. Cedar City UT 84720
+    mailing_address: 3824 S. Claudia St. Salt Lake City UT 84120
+    phone: (801) 969-7948
+    email: wallace.2@opc.org
+    status: active
+    source: kml_import
+  - id: opc-central-bible-church-north-wildwood-nj
+    name: Central Bible Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 123 18th Ave. North Wildwood NJ 0 8260
+    mailing_address: 123 18th Ave. North Wildwood NJ 0 8260
+    phone: (609) 522-5917
+    email: ally.1@opc.org
+    status: active
+    source: kml_import
+  - id: opc-chain-o-lakes-orthodox-presbyterian-church-central-lake-mi
+    name: Chain-O-Lakes Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 3711 Ellsworth Rd. Central Lake MI 49622
+    mailing_address: 3711 Ellsworth Rd. Central Lake MI 49622
+    phone: (231) 588-6084
+    email: medekorne@gmail.com
+    website: http://www.chainolakesopc.org/home.html
+    status: active
+    source: kml_import
+  - id: opc-christ-and-heaven-orthodox-presbyterian-church-garden-grove-ca
+    name: Christ and Heaven Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: "10141 Westminster Ave. #12 Garden Grove CA 92843"
+    mailing_address: P.O. Box 80961 Rancho Santa Margarita CA 92688
+    phone: (949) 870-6362
+    email: office@christheaven.org
+    website: https://christheaven.org/
+    status: active
+    source: kml_import
+  - id: opc-christ-church-downingtown-downington-pa
+    name: Christ Church Downingtown
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 37 W Lancaster Ave. Downington PA 19335
+    mailing_address: 1006 Wilson Rd. Wilmington DE 19083
+    phone: (484) 341-3881
+    email: greg.obrien@christdowningtown.org
+    website: https://christdowningtown.org/
+    status: active
+    source: kml_import
+  - id: opc-christ-church-flower-mound-tx
+    name: Christ Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 3410 Peters Colony Rd Flower Mound TX 75022
+    mailing_address: 3410 Peters Colony Rd Flower Mound TX 75022
+    phone: (972) 255-5892
+    email: email@christpresbyterian.org
+    website: https://christpresbyterian.org/
+    status: active
+    source: kml_import
+  - id: opc-christ-covenant-church-midland-mi
+    name: Christ Covenant Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 2821 Ashman St. Midland MI 48640
+    mailing_address: 2821 Ashman St. Midland MI 48640
+    phone: (989) 839-6563
+    email: sarafolean.1@opc.org
+    website: https://midlandopc.org/
+    status: active
+    source: kml_import
+  - id: opc-christ-covenant-orthodox-presbyterian-church-dallas-tx
+    name: Christ Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 7500 W. Camp Wisdom Rd. Dallas TX 75236
+    mailing_address: 949 Dunkirk Lane Arlington TX 76017
+    phone: (214) 293-7802
+    email: keller.4@opc.org
+    status: active
+    source: kml_import
+  - id: opc-christ-covenant-orthodox-presbyterian-church-sheridan-in
+    name: Christ Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 6070 N. 900 E. Sheridan IN 46069
+    mailing_address: 6070 N. 900 E. Sheridan IN 46069
+    phone: (317) 643-1087
+    email: mcclymonds.1@opc.org
+    website: https://www.cc-opc.org/
+    status: active
+    source: kml_import
+  - id: opc-christ-covenant-presbyterian-church-amarilla-tx
+    name: Christ Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 7801 SW 34th Ave. Amarillo TX 79121
+    mailing_address: 7801 SW 34th Ave. Amarillo TX 79121
+    phone: (806) 463-1255
+    email: boothby.1@opc.org
+    website: https://ccopc.org/
+    status: active
+    source: kml_import
+  - id: opc-christ-covenant-presbyterian-church-crystal-lake-il
+    name: Christ Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 9414 IL Route 176 Crystal Lake IL 60014
+    mailing_address: 9414 IL Route 176 Crystal Lake IL 60014
+    phone: (815) 317-6721
+    email: wilkins.1@opc.org
+    website: https://christcovenantopc.wordpress.com/
+    status: active
+    source: kml_import
+  - id: opc-christ-orthodox-presbyterian-church-marietta-ga
+    name: Christ Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 495 Terrell Mill Rd. Marietta GA 30067
+    mailing_address: 495 Terrell Mill Rd. Marietta GA 30067
+    phone: (770) 956-7572
+    email: montgomery.1@opc.org
+    website: https://www.christopcatl.org/
+    status: active
+    source: kml_import
+  - id: opc-christ-presbyterian-church-janesville-wi
+    name: Christ Presbyterian Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 3625 Skyview Dr. Janesville WI 53546
+    mailing_address: 3625 Skyview Dr. Janesville WI 53546
+    phone: (608) 755-1088
+    email: inbox@christ-opc.org
+    website: https://christ-opc.org/
+    status: active
+    source: kml_import
+  - id: opc-christ-presbyterian-church-salt-lake-city-ut
+    name: Christ Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 8630 West Magna Main Street Magna UT 84004
+    mailing_address: 3824 Claudia St. Salt Lake City UT 84120
+    phone: (801) 755-3013
+    email: jasonopc@aol.com
+    website: http://www.gospelutah.org/home.html
+    status: active
+    source: kml_import
+  - id: opc-christ-presbyterian-church-st-charles-mo
+    name: Christ Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 2154 Bluestone Dr. St. Charles MO 63303
+    mailing_address: 2154 Bluestone Dr. St. Charles MO 63303
+    phone: (636) 493-6445
+    email: matossian.1@opc.org
+    website: https://cpcopc.org/
+    status: active
+    source: kml_import
+  - id: opc-christ-the-king-longview-tx
+    name: Christ the King
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 5648 State Hwy 300 Longview TX 75604
+    mailing_address: 5648 State Hwy 300 Longview TX 75604
+    phone: (903) 238-6830
+    email: premodern1@yahoo.com
+    website: https://www.longviewopc.org/
+    status: active
+    source: kml_import
+  - id: opc-christ-the-king-naples-fl
+    name: Christ the King
+    denomination: OPC
+    presbytery: South
+    worship_address: 5510 Santa Barbara Blvd. Naples FL 34112
+    mailing_address: 5510 Santa Barbara Blvd. Naples FL 34112
+    phone: (239) 529-3115
+    email: pastor@christthekingnaples.org
+    website: https://christthekingnaples.org/
+    status: active
+    source: kml_import
+  - id: opc-church-of-the-covenant-hackettstown-nj
+    name: Church of the Covenant
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 319 Blau Rd. Hackettstown NJ 0 7840
+    mailing_address: 319 Blau Rd. Hackettstown NJ 0 7840
+    phone: (908) 850-8910
+    email: office@cocopc.org
+    website: http://www.churchofthecovenant.net/
+    status: active
+    source: kml_import
+  - id: opc-community-presbyterian-church-kalamazoo-mi
+    name: Community Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 2131 Alamo Ave. Kalamazoo MI 49006
+    mailing_address: 2131 Alamo Ave. Kalamazoo MI 49006
+    phone: (269) 345-0225
+    email: admin@kalamazoocpc.org
+    website: https://www.kalamazoocpc.org/
+    status: active
+    source: kml_import
+  - id: opc-concho-valley-orthodox-presbyterian-church-concho-az
+    name: Concho Valley Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 79 CR 5059 Concho AZ 85924
+    mailing_address: P.O. Box 1010 Concho AZ 85924
+    phone: (928) 337-2851
+    email: conchovalleyopc@aol.com
+    website: http://www.conchovalleyopc.org/
+    status: active
+    source: kml_import
+  - id: opc-cornerstone-orthodox-presbyterian-church-houston-tx
+    name: Cornerstone Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 12515 Ann Lane Houston TX 77064
+    mailing_address: 12515 Ann Lane Houston TX 77064
+    phone: (505) 259-3457
+    website: https://csopc.org/
+    status: active
+    source: kml_import
+  - id: opc-cornerstone-presbyterian-church-ambler-pa
+    name: Cornerstone Presbyterian Church
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 701 Pen-Ambler Rd. Ambler PA 19002
+    mailing_address: 701 Pen-Ambler Rd. Ambler PA 19002
+    phone: (215) 591-9401
+    email: office@cornerstoneopc.com
+    website: https://cornerstoneopc.com/
+    status: active
+    source: kml_import
+  - id: opc-cornerstone-presbyterian-church-chattanooga-tn
+    name: Cornerstone Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 1813 Long St. Chattanooga TN 37408
+    mailing_address: 98 N. Victor Dr. Flintstone GA 30725
+    phone: (423) 762-3861
+    email: cstoneopc@gmail.com
+    website: https://cornerstone-opc.org/
+    status: active
+    source: kml_import
+  - id: opc-cornerstone-presbyterian-church-rochester-ny
+    name: Cornerstone Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 3201 Dewey Ave. Rochester NY
+    mailing_address: 3201 Dewey Ave. Rochester NY 14616
+    phone: (585) 865-3917
+    email: info@cornerstoneprebysterian.org
+    website: https://cornerstonepresbyterian.org/
+    status: active
+    source: kml_import
+  - id: opc-corona-presbyterian-church-corona-ca
+    name: Corona Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 2790 California Ave. Corona CA 92881
+    mailing_address: 9490 Nickellaus Ct. Corona CA 92883
+    phone: (951) 200-3941
+    email: canavan.1@opc.org
+    website: https://www.coronaopc.com/
+    status: active
+    source: kml_import
+  - id: opc-covenant-church-new-berlin-wi
+    name: Covenant Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 4895 S Calhoun Rd. New Berlin WI 53151
+    mailing_address: 4895 S Calhoun Rd. New Berlin WI 53151
+    phone: (414) 541-3282
+    email: marsh.1@opc.org
+    website: https://covenant-opc.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-church-orland-park-il
+    name: Covenant Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 9340 West 147th St. Orland Park IL 60462
+    mailing_address: 9340 West 147th St. Orland Park IL 60462
+    phone: (708) 403-3404
+    email: wright.1@opc.org
+    website: https://covenantop.com/
+    status: active
+    source: kml_import
+  - id: opc-covenant-church-sinking-spring-pa
+    name: Covenant Church
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 1201 Yerger Blvd. Sinking Spring PA 19608
+    mailing_address: 1201 Yerger Blvd. Sinking Spring PA 19608
+    phone: (610) 374-7277
+    email: office@covenantberks.org
+    website: https://www.covenantberks.org/#
+    status: active
+    source: kml_import
+  - id: opc-covenant-community-church-taylors-sc
+    name: Covenant Community Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 418 E. Main St. Taylors SC 29687
+    mailing_address: P.O. Box 475 Taylors SC 29687
+    phone: (864) 416-7150
+    email: vandoodewaard.1@opc.org
+    website: https://www.covenanttaylors.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-family-church-wentzville-mo
+    name: Covenant Family Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 968 Meyer Rd. Wentzville MO 63385
+    mailing_address: P.O. Box 568 Wentzville MO 63385
+    phone: (303) 656-5577
+    email: peterjb@truevine.net
+    website: http://covenantfamilychurch.net/
+    status: active
+    source: kml_import
+  - id: opc-covenant-grace-church-roseburg-or
+    name: Covenant Grace Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 3510 NE Douglas Ave. Roseburg OR 97470
+    mailing_address: 489 SE Oakbriar Ave. Roseburg OR 97470
+    phone: (541) 733-8425
+    email: roseburgopc@gmail.com
+    website: https://www.cgcroseburg.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-life-orthodox-presbyterian-church-shawano-wi
+    name: Covenant Life Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 1415 E. Green Bay St. Suite 121B Shawano WI 54116
+    mailing_address: 1415 E. Green Bay St. Suite 121B Shawano WI 54116
+    phone: (715) 853-1214
+    email: pastorgo@frontier.com
+    status: active
+    source: kml_import
+  - id: opc-covenant-orthodox-presbyterian-church-barre-vt
+    name: Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 249 Airport Rd. Barre VT 0 5641
+    mailing_address: 249 Airport Rd. Barre VT 0 5641
+    phone: (802) 479-2010
+    email: olivia@copcvt.org
+    website: https://copcvt.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-orthodox-presbyterian-church-berkeley-ca
+    name: Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 1623 University Ave Berkeley CA 94703
+    mailing_address: 1623 University Ave Berkeley CA 94703
+    phone: (510) 845-7315
+    email: forkner.1@opc.org
+    website: https://www.berkeleyopc.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-orthodox-presbyterian-church-coeur-d-alene-id
+    name: Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 3918 N. Schreiber Way Coeur d'Alene ID 83815
+    mailing_address: 5781 N. Carlisle Rd. Coeur d'Alene ID 83815
+    phone: (937) 789-8042
+    email: graves.1@opc.org
+    website: http://covenantopc.church/
+    status: active
+    source: kml_import
+  - id: opc-covenant-orthodox-presbyterian-church-grove-city-pa
+    name: Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 140 E. Poplar St. Grove City PA 16127
+    mailing_address: P.O. Box 1016 Grove City PA 16127
+    phone: (724) 458-6630
+    email: jones.2@opc.org
+    website: https://www.covenantopcgc.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-orthodox-presbyterian-church-komoka-on
+    name: Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 10246 Glendon Dr. Komoka ON N0L 1R0
+    mailing_address: 271 Quaker Lane RR#2 Ilderton ON N0M 2A0
+    phone: (519) 672-1674
+    email: ferguson.1@opc.org
+    website: https://www.covenantopc.ca/
+    status: active
+    source: kml_import
+  - id: opc-covenant-orthodox-presbyterian-church-mansfield-oh
+    name: Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 473 W. Cook Rd. Mansfield OH 44907
+    mailing_address: 473 W. Cook Rd. Mansfield OH 44907
+    phone: (419) 982-8898
+    email: church@mansfieldcopc.org
+    website: https://www.mansfieldcopc.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-orthodox-presbyterian-church-new-bern-nc
+    name: Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 130 Market St. New Bern NC 28560
+    mailing_address: 130 Market St. New Bern NC 28560
+    phone: (252) 635-1506
+    email: fincham.1@opc.org
+    website: http://www.covenant-opc.com/
+    status: active
+    source: kml_import
+  - id: opc-covenant-orthodox-presbyterian-church-pensacola-fl
+    name: Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 2885 E. Olive Rd. Pensacola FL 32514
+    mailing_address: 2885 E. Olive Rd. Pensacola FL 32514
+    phone: (850) 206-8157
+    email: schortmann.1@opc.org
+    website: https://covenantpensacola.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-orthodox-presbyterian-church-san-jose-ca
+    name: Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 2350 Leigh Ave San Jose CA 95124
+    mailing_address: 2350 Leigh Ave San Jose CA 95124
+    phone: (408) 377-2350
+    email: landis.1@opc.org
+    website: https://covenantopc.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-orthodox-presbyterian-church-tuscon-az
+    name: Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 1200 N Santa Rosa Ave Tucson AZ 85712
+    mailing_address: 1200 N Santa Rosa Ave Tucson AZ 85712
+    phone: (520) 425-2688
+    email: info@covenantopctucson.org
+    website: https://covenantopctucson.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-abilene-tx
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 2742 Buffalo Gap Rd. Abilene TX 79605
+    mailing_address: 2742 Buffalo Gap Rd. Abilene TX 79605
+    phone: (325) 261-3885
+    email: keller.4@opc.org
+    website: https://www.covopc.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-amsterdam-ny
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 9 Trinity Place Amsterdam NY 12010
+    mailing_address: 9 Trinity Place Amsterdam NY 12010
+    phone: (518) 842-5301
+    email: covopcamsterdam@yahoo.com
+    website: https://www.covenantamsterdam.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-brighton-mi
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 228 S. 4th St. Brighton MI 48114
+    mailing_address: P.O. Box 566 Brighton MI 48116
+    phone: (810) 599-4232
+    email: doll.1@opc.org
+    website: https://www.opcbrighton.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-buford-ga
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 1420 Rock Springs Rd. Buford GA 30519
+    mailing_address: 1420 Rock Springs Rd. Buford GA 30519
+    phone: (770) 614- 0209
+    email: strevel.1@opc.org
+    website: https://www.covenant-presbyterian.church/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-cedar-falls-ia
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 2009 Crescent Dr. Cedar Falls IA 50613
+    mailing_address: 2009 Crescent Dr. Cedar Falls IA 50613
+    phone: (319) 268-1300
+    email: kearney.1@opc.org
+    website: https://cedarfallsopc.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-fort-worth-tx
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 10750 Westpoint Blvd. Fort Worth TX 76108
+    mailing_address: 10750 Westpointe Rlvd. Fort Worth TX 76108
+    phone: (817) 800-3110
+    email: wagenmaker.1@opc.org
+    website: https://opcfw.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-kennewick-wa
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 7105 West 10th Ave. Kennewick WA 99336
+    mailing_address: P.O. Box 4423 Pasco WA 99302
+    phone: (509) 492-1282
+    email: collingridge.1@opc.org
+    website: https://copctricities.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-lagrange-ga
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 39 S Highland Blvd. LaGrange GA 30241
+    mailing_address: P.O. Box 667 LaGrage GA 30241
+    phone: (706) 845-0546
+    email: miller.4@opc.org
+    website: http://www.covenantlagrange.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-marina-ca
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 910 2nd Ave. Marina CA 93933
+    mailing_address: P.O. Box 746 Marina CA 93933
+    phone: (831) 210-0911
+    email: info@cpcmb.org
+    website: https://www.cpcmb.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-natchitoches-la
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 100 Jefferson St. Natchitoches LA 71457
+    mailing_address: 100 Jefferson St. Natchitoches LA 71457
+    phone: (318) 356-0307
+    email: mail@cpcnatchitoches.org
+    website: http://www.cpcnatchitoches.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-of-the-low-county-bluffton-sc
+    name: Covenant Presbyterian Church of the Low County
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 1476 Fording Island Rd. Suite B Bluffton SC 29910
+    mailing_address: P.O. Box 2961 Bluffton SC 29910
+    phone: (843) 321-8370
+    email: cpclcinfo@gmail.com
+    website: https://www.covenantpresbluffton.com/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-st-augustine-fl
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 1965 State Rd. 16 Saint Augustine FL 32084
+    mailing_address: 1965 State Rd. 16 Saint Augustine FL 32084
+    phone: (904) 803-2287
+    email: zbulutyasar@gmail.com
+    website: https://covenant-opchurch.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-church-vandalia-oh
+    name: Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 101 E. National Rd. Vandalia OH 45377
+    mailing_address: 101 E. National Rd. Vandalia OH 45377
+    phone: (937) 387-6699
+    email: patton.1@opc.org
+    website: https://www.cpcvandalia.com/
+    status: active
+    source: kml_import
+  - id: opc-covenant-presbyterian-hammond-wi
+    name: Covenant Presbyterian
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 680 Broadway St. Hammond WI 54015
+    mailing_address: 680 Broadway St. Hammond WI 54015
+    phone: (715) 796-2555
+    email: pastorlems@protonmail.com
+    website: https://www.covenantopc.net/
+    status: active
+    source: kml_import
+  - id: opc-covenant-reformed-church-west-plains-mo
+    name: Covenant Reformed Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 10044 County Rd. 8490 West Plains MO 65775
+    mailing_address: 10044 County Rd. 8490 West Plains MO 65775
+    phone: (417) 414-0895
+    email: covenantreformedwp@gmail.com
+    website: https://covenantreformedopc.org/
+    status: active
+    source: kml_import
+  - id: opc-covenant-reformed-presbyterian-church-fort-pierce-fl
+    name: Covenant Reformed Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 5150 Oleander Ave Fort Pierce FL 34982
+    mailing_address: 5150 Oleander Ave Fort Pierce FL 34982
+    phone: (772) 595-0096
+    email: contact@covenantreformed.com
+    website: https://www.crpcfp.com/
+    status: active
+    source: kml_import
+  - id: opc-covenant-reformed-presbyterian-church-mount-airy-nc
+    name: Covenant Reformed Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 495 S. Franklin Rd. Mount Airy NC 27030
+    mailing_address: 495 S. Franklin Rd. Mount Airy NC 27030
+    phone: (336) 673-3176
+    email: sswillet@mac.com
+    website: https://mtairyopc.org/
+    status: active
+    source: kml_import
+  - id: opc-crosby-area-opc-bible-study-crosby-tx
+    name: Crosby Area OPC Bible Study
+    denomination: OPC
+    presbytery: Southwest
+    mailing_address: 19703 Big Timber Dr. Humble TX 77346
+    phone: (346) 323-8771
+    status: active
+    source: kml_import
+  - id: opc-delta-oaks-presbyterian-church-pittsburg-ca
+    name: Delta Oaks Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: "1251 Califonai Ave #700 Pittsburg CA 94565"
+    mailing_address: 224 Escondido Dr. Martinez CA 94553
+    phone: (925) 267-8896
+    email: ciavolella.1@opc.org
+    website: https://www.deltaoaks.org/
+    status: active
+    source: kml_import
+  - id: opc-el-camino-orthodox-presbyterian-church-goleta-ca
+    name: El Camino Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 7526 Calle Real Goleta CA 93117
+    mailing_address: 7526 Calle Real Goleta CA 93117
+    phone: (805) 968-0113
+    email: info@elcaminoopc.org
+    website: https://www.elcaminoopc.org/
+    status: active
+    source: kml_import
+  - id: opc-emmanuel-church-markdale-on
+    name: Emmanuel Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 144 Lorne St. Markdale ON N0C 1H0
+    mailing_address: 155538 7th Line Markdale ON N0C 1H0
+    phone: (416) 319-1593
+    email: info@emmanuelopc.ca
+    website: http://www.emmanuelopc.ca/ecm/
+    status: active
+    source: kml_import
+  - id: opc-emmanuel-orthodox-presbyterian-church-castle-rock-co
+    name: Emmanuel Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 231 Woodlands Blvd. Castle Rock CO 80104
+    mailing_address: P.O. Box 1803 Castle Rock CO 80104
+    phone: (720) 600-2880
+    email: marinelli.1@opc.org
+    website: https://emmanuelopc.squarespace.com/
+    status: active
+    source: kml_import
+  - id: opc-emmanuel-orthodox-presbyterian-church-kent-wa
+    name: Emmanuel Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 25213 116th Ave. SE Kent WA 98030
+    mailing_address: 132 153rd Pl SE Bellevue WA 98007
+    phone: (425) 793-8473
+    email: office@eopckent.org
+    website: https://www.eopckent.org/
+    status: active
+    source: kml_import
+  - id: opc-emmanuel-presbyterian-church-colville-wa
+    name: Emmanuel Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 508 N. Oak St. Colville WA 99114
+    mailing_address: 508 N. Oak St. Colville WA 99114
+    phone: (509) 563-2262
+    email: woods.1@opc.org
+    website: https://www.colvilleopc.org/
+    status: active
+    source: kml_import
+  - id: opc-emmanuel-presbyterian-church-wilmington-de
+    name: Emmanuel Presbyterian Church
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 1006 Wilson Rd. Wilmington DE 19803
+    mailing_address: 1006 Wilson Rd. Wilmington DE 19803
+    phone: (302) 478-7776
+    email: info@eopc.org
+    website: https://eopc.org/
+    status: active
+    source: kml_import
+  - id: opc-emmaus-orthodox-presbyterian-church-fort-collins-co
+    name: Emmaus Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 2536 Midpoint Dr. Unit A Fort Collins CO 80525
+    mailing_address: 3808 Ziegler Rd. Fort Collins CO 80525
+    phone: (970) 308-5268
+    email: allison.1@opc.org
+    website: https://emmausopc.org/
+    status: active
+    source: kml_import
+  - id: opc-escondido-orthodox-presbyterian-church-escondido-ca
+    name: Escondido Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 1725 Bear Valley Pkwy Escondido CA 92027
+    mailing_address: 1725 Bear Valley Pkwy Escondido CA 92027
+    phone: (760) 580-4419
+    email: keele.1@opc.org
+    website: https://escondido-opc.org/
+    status: active
+    source: kml_import
+  - id: opc-faith-bible-church-brick-nj
+    name: Faith Bible Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 307 Mantoloking Rd. Brick NJ 0 8723
+    mailing_address: 58 Red Wing Ave. Brick NJ 0 8723
+    phone: (732) 477-6170
+    email: smith.6@opc.org
+    website: https://www.faithbibleopc.org/
+    status: active
+    source: kml_import
+  - id: opc-faith-orthodox-presbyterian-church-elmer-nj
+    name: Faith Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 545 Daretown Rd. Elmer NJ 0 8318
+    mailing_address: 545 Daretown Rd. Elmer NJ 0 8318
+    phone: (856) 358-3183
+    email: secretary@faithopchurch.org
+    website: https://www.faithopchurch.org/
+    status: active
+    source: kml_import
+  - id: opc-faith-orthodox-presbyterian-church-fawn-grove-pa
+    name: Faith Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Central Pennsylvania
+    worship_address: 405 North Market St. Fawn Grove PA 17321
+    mailing_address: 405 North Market St. Fawn Grove PA 17321
+    phone: (717) 382-0304
+    website: https://faithopc.net/home
+    status: active
+    source: kml_import
+  - id: opc-faith-orthodox-presbyterian-church-indiana-pa
+    name: Faith Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 1654 Old Route 119 Hwy N Indiana PA 15701
+    mailing_address: 1654 Old Route 119 Hwy N Indiana PA 15701
+    phone: (724) 464-2210
+    website: https://www.faithopcindianapa.org/
+    status: active
+    source: kml_import
+  - id: opc-faith-orthodox-presbyterian-church-lincoln-ne
+    name: Faith Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 5640 Salt Valley View Lincoln NE 68512
+    mailing_address: 5640 Salt Valley View Lincoln NE 68512
+    phone: (402) 440-2033
+    email: miller.1@opc.org
+    website: http://faithopc.com/
+    status: active
+    source: kml_import
+  - id: opc-faith-presbyterian-church-garland-tx
+    name: Faith Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 418 Cashmere Dr. Garland TX 75041
+    mailing_address: 418 Cashmere Dr. Garland TX 75041
+    phone: (469) 443-6720
+    email: bond.1@opc.org
+    website: http://www.faithopcdallas.org/
+    status: active
+    source: kml_import
+  - id: opc-faith-presbyterian-church-grand-forks-nd
+    name: Faith Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 1726 S Washington St. Ste 80 Grand Forks ND 58201
+    mailing_address: 1726 S Washington St. Ste 80 Grand Forks ND 58201
+    phone: (701) 732-0511
+    email: drew.1@opc.org
+    website: https://faithpresbyteriangf.org/index.html
+    status: active
+    source: kml_import
+  - id: opc-faith-presbyterian-church-grants-pass-or
+    name: Faith Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 2033 Harbeck Rd. Grants Pass OR 97527
+    mailing_address: 2033 Harbeck Rd. Grants Pass OR 97527
+    phone: (541) 479-7863
+    email: faithopc.gp@gmail.com
+    website: https://faithgp.org/
+    status: active
+    source: kml_import
+  - id: opc-faith-presbyterian-church-long-beach-ca
+    name: Faith Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 500 East San Antonio Dr. Long Beach CA 90807
+    mailing_address: 500 East San Antonio Dr. Long Beach CA 90807
+    phone: (562) 427-1653
+    email: office@faithopc.org
+    website: https://www.faithopc.org/
+    status: active
+    source: kml_import
+  - id: opc-faith-presbyterian-church-silver-point-tn
+    name: Faith Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 9177 Roberts Rd. Silver Point TN 38582
+    mailing_address: 9177 Roberts Rd. Silver Point TN 38582
+    phone: (931) 239-6561
+    email: faithopctn@gmail.com
+    website: http://faith-opc.org/
+    status: active
+    source: kml_import
+  - id: opc-falls-church-menomonee-falls-wi
+    name: Falls Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: W156 N7356 Pilgrim Rd. Menomonee Falls WI 53051
+    mailing_address: P.O. Box 582 Menomomee Falls WI 53052
+    phone: (262) 255-1111
+    email: snodgrass.1@opc.org
+    website: https://fallsopc.org/
+    status: active
+    source: kml_import
+  - id: opc-fellowship-presbyterian-church-lake-worth-fl
+    name: Fellowship Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 5536 Hypoluxo Rd. Lake Worth FL 33463
+    mailing_address: 5536 Hypoluxo Rd. Lake Worth FL 33463
+    phone: (561) 965-2731
+    email: fellowshipopc@gmail.com
+    website: https://www.fellowshipopc.org/
+    status: active
+    source: kml_import
+  - id: opc-firelands-grace-orthodox-presbyterian-church-sandusky-oh
+    name: Firelands Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 216 Pennsylvania Ave. Sandusky OH 44870
+    mailing_address: P.O. Box 162 Huron OH 44839
+    phone: (419) 271-1112
+    email: contact@graceop.org
+    website: http://graceop.org/
+    status: active
+    source: kml_import
+  - id: opc-first-church-of-merrimack-merrimack-nh
+    name: First Church of Merrimack
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 7 Baboosic Lake Rd. Merrimack NH 0 3054
+    mailing_address: P.O. Box 507 Merrimack NH 0 3054
+    phone: (603) 424-3133
+    email: info@firstchurchofmerrimack.org
+    website: https://www.firstchurchofmerrimack.org/
+    status: active
+    source: kml_import
+  - id: opc-first-church-of-south-holland-south-holland-il
+    name: First Church of South Holland
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 16248 South Park Ave. South Holland IL 60473
+    mailing_address: 16248 South Park Ave. South Holland IL 60473
+    phone: (708) 333-8211
+    email: secretary@firstchurchsh.org
+    website: https://www.firstchurchsh.org/#
+    status: active
+    source: kml_import
+  - id: opc-first-orthodox-presbyterian-church-perkasie-pa
+    name: First Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 121 North Fifth St. Perkasie PA 18944
+    mailing_address: 441 Dorchester Ln. Perkasie PA 18944
+    phone: (267) 625-4871
+    email: maclaren.1@opc.org
+    website: https://www.firstchurchopc.org/
+    status: active
+    source: kml_import
+  - id: opc-first-orthodox-presbyterian-church-portland-or
+    name: First Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 8245 NE Fremont St. Portland OR 97220
+    mailing_address: 8245 NE Fremont St. Portland OR 97220
+    phone: (503) 253-0695
+    email: pastor@firstopcportland.org
+    website: https://www.firstopcportland.org/index.php
+    status: active
+    source: kml_import
+  - id: opc-first-orthodox-presbyterian-church-san-francisco-ca
+    name: First Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 1350 Lawton St. San Francisco CA 94122
+    mailing_address: 1350 Lawton St. San Francisco CA 94122
+    phone: (415) 564-8180
+    email: ferrell.1@opc.org
+    website: https://www.sfopc.org/
+    status: active
+    source: kml_import
+  - id: opc-first-orthodox-presbyterian-church-sunnyvale-ca
+    name: First Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 1210 Brookfield Ave Sunnyvale CA 94087
+    mailing_address: 1210 Brookfield Ave Sunnyvale CA 94087
+    phone: (408) 736-1723
+    email: goligher.1@opc.org
+    website: https://firstopc.org/
+    status: active
+    source: kml_import
+  - id: opc-five-solas-church-reedsburg-wi
+    name: Five Solas Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 850 Clark St. Reedsburg WI 53959
+    mailing_address: S4021 State Rd. 23 Reedsburg WI 53959
+    phone: (608) 495-9220
+    email: mcshaffrey.1@opc.org
+    website: https://www.fivesolas.church/
+    status: active
+    source: kml_import
+  - id: opc-fountain-city-reformed-fellowship-knoxville-tn
+    name: Fountain City Reformed Fellowship
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 5221 N. Bradway St. Knoxville TN 37918
+    mailing_address: 1201 Montvale Station Rd. Maryville TN 37803
+    phone: (865) 403-9417
+    email: fountaincityreformed@gmail.com
+    website: https://sandyspringschurch.org/fountain-city-reformed-fellowship/
+    status: active
+    source: kml_import
+  - id: opc-garst-mill-presbyterian-church-roanoke-va
+    name: Garst Mill Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 3739 Willetta Dr. Cave Spring VA 24018
+    mailing_address: 3739 Willetta Dr. Cave Spring VA 24018
+    phone: (540) 774-8281
+    email: garstmillpres@gmail.com
+    website: https://garstmillopc.org/
+    status: active
+    source: kml_import
+  - id: opc-good-shepherd-orthodox-presbyterian-church-cincinnati-oh
+    name: Good Shepherd Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 11688 Mill Rd. Cincinnati OH 45240
+    mailing_address: 11688 Mill Rd. Cincinnati OH 45240
+    phone: (513) 851-5100
+    email: goodshepherdopc@gmail.com
+    website: https://www.goodshepherdopc.com/
+    status: active
+    source: kml_import
+  - id: opc-good-shepherd-orthodox-presbyterian-church-sugar-land-tx
+    name: Good Shepherd Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 8202 Homeward Way Sugar Land TX 77479
+    mailing_address: "16107 Kensington Dr., #192 Sugar Land TX 77479"
+    phone: (346) 291-5741
+    email: info@gsopc.org
+    website: https://gsopc.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-church-pennsville-nj
+    name: Grace Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 50 N Hook Rd. Pennsville NJ 08070
+    mailing_address: 50 N Hook Rd. Pennsville NJ 0 8070
+    phone: (856) 678-9237
+    email: alvira.2@opc.org
+    website: http://www.graceopchurch.com/
+    status: active
+    source: kml_import
+  - id: opc-grace-covenant-church-sheffield-on
+    name: Grace Covenant Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 1260 Sheffield Rd. Sheffield ON L0R 1Z0
+    mailing_address: Box 12-4 1260 Sheffield Rd. Sheffield ON L0R 1Z0
+    phone: (519) 621-1577
+    email: session@gracecovenantopc.ca
+    website: https://gracecovenantopc.ca/
+    status: active
+    source: kml_import
+  - id: opc-grace-fellowship-orthodox-presbyterian-zeeland-mi
+    name: Grace Fellowship Orthodox Presbyterian
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 435 W Main Ave. Zeeland MI 49464
+    mailing_address: 435 W Main Ave. Zeeland MI 49464
+    phone: (616) 741-9151
+    email: office@gracefellowshipopc.com
+    website: https://www.gracefellowshipopc.com/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-prebyterian-church-san-antonio-tx
+    name: Grace Orthodox Prebyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 5602 Utex Blvd San Antonio TX 78249
+    mailing_address: 5602 Utex Blvd San Antonio TX 78249
+    phone: (210) 690-6360
+    email: welcome@sagrace.org
+    website: https://www.sagrace.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-battle-mountain-nv
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 45 E. 4th St. Battle Mountain NV 89820
+    mailing_address: 45 E. 4th St. Battle Mountain NV 89820
+    phone: (775) 931-3105
+    email: wise.1@opc.org
+    website: https://www.sermonaudio.com/solo/graceopcbmnv/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-carson-ca
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 22511 South Figueroa St. Carson CA 90745
+    mailing_address: 22511 South Figueroa St. Carson CA 90745
+    phone: (310) 320-2232
+    email: office@gracecarson.org
+    website: https://gracecarson.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-columbus-oh
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 5099 Postlewaite Rd. Columbus OH 43235
+    mailing_address: 5099 Postlewaite Rd. Columbus OH 43235
+    phone: (614) 451-7610
+    email: office@graceopc.org
+    website: https://graceopc.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-elburn-il
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 200 N. Main St. (Rt. 47) Elburn IL 60119
+    mailing_address: 200 N. Main St. (Rt. 47) Elburn IL 60119
+    phone: (630) 934-5003
+    email: gracechurchelburn@gmail.com
+    website: https://www.graceelburn.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-fair-lawn-nj
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 151 S. Broadway Fair Lawn NJ 0 7410
+    mailing_address: 151 S. Broadway Fair Lawn NJ 0 7410
+    phone: (201) 796-1814
+    email: keegan.1@opc.org
+    website: https://graceopcfairlawn.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-fall-river-ma
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 190 Cherry St.
+    mailing_address: 253 Palmer St. New Bedford MA 2740
+    phone: (508) 999-6617
+    email: page577@aol.com
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-hanover-park-il
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 1510 Greenbrook Blvd. Hanover Park IL 60133
+    mailing_address: 1510 Greenbrook Blvd. Hanover Park IL
+    phone: (630) 837-1699
+    email: contactgrace@pmwopc.org
+    website: https://graceopchurch.org/index.html
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-lynchburg-va
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 3300 Carroll Ave. Lynchburg VA 24501
+    mailing_address: 3300 Carroll Ave. Lynchburg VA 24501
+    phone: (434) 237-2034
+    email: castle.1@opc.org
+    website: https://www.lynchburgopc.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-middletown-de
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 13 Pennington St. Middletown DE 19709
+    mailing_address: P.O. Box 381 Middletown DE 19709
+    phone: (302) 545-5038
+    email: harting.1@opc.org
+    website: https://www.gracemiddletownde.com/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-modesto-ca
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 1448 Standiford Ave. Modesto CA 95350
+    mailing_address: 1448 Standiford Ave. Modesto CA 95350
+    phone: (209) 522-5922
+    email: church@gcmodesto.org
+    website: https://gcmodesto.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-of-costa-mesa-costa-mesa-ca
+    name: Grace Orthodox Presbyterian Church of Costa Mesa
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 271 Avocado St. Costa Mesa CA 92627
+    mailing_address: P.O. Box 205 Placentia CA 92871
+    phone: (714) 983-7995
+    email: graceopcostamesaca@gmail.com
+    website: https://www.graceopcostamesa.com/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-sheboygan-wi
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 4930 Green Valley Ln. Sheboygan WI 53083
+    mailing_address: 4930 Green Valley Ln. Sheboygan WI 53083
+    phone: (920) 565-2160
+    email: graceopcsheb@gmail.com
+    website: https://www.graceopcsheboygan.com/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterian-church-wasilla-ak
+    name: Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 2851 E. Bogard Rd. Wasilla AK 99654
+    mailing_address: P.O. Box 873741 Wasilla AK 99687
+    phone: (907) 373-1536
+    email: info@alaskaopc.org
+    website: https://alaskaopc.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presbyterican-church-trenton-nj
+    name: Grace Orthodox Presbyterican Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 416 White Horse Ave. Hamilton NJ 0 8610
+    mailing_address: 416 White Horse Ave. Hamilton NJ 0 8610
+    phone: (609) 888-3951
+    email: tyonkman@gmail.com
+    website: https://www.grace-presbyterian.net/
+    status: active
+    source: kml_import
+  - id: opc-grace-orthodox-presybterian-church-sewickley-pa
+    name: Grace Orthodox Presybterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 1419 Beaver St. Sewickley PA 15143
+    mailing_address: 1419 Beaver St. Sewickley PA 15143
+    phone: (412) 741-3430
+    email: graceopcpgh@gmail.com
+    website: https://graceopcpgh.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-peace-for-battle-creek-battle-creek-mi
+    name: Grace & Peace for Battle Creek
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 20 Woodrow Ave. S. Battle Creek MI 49015
+    mailing_address: 8143 Brookwood Dr. Portage MI 49024
+    phone: (269) 808-4287
+    email: graceandpeacebattlecreek@gmail.com
+    status: active
+    source: kml_import
+  - id: opc-grace-peace-presbyterian-church-california-md
+    name: Grace & Peace Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 22646 Benswood Rd. California MD 20619
+    mailing_address: 22646 Benswood Rd. California MD 20619
+    phone: (301) 475-2111
+    email: young.2@opc.org
+    website: https://gppopc.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-presbyterian-church-laconia-nh
+    name: Grace Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 174 Province St. Laconia NH 0 3246
+    mailing_address: 174 Province St. Laconia NH 0 3246
+    phone: (603) 409-6023
+    email: wilson.5@opc.org
+    website: https://graceopcnh.org/home
+    status: active
+    source: kml_import
+  - id: opc-grace-presbyterian-church-lisbon-ny
+    name: Grace Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 6675 County Rd 10 Lisbon NY
+    mailing_address: 6675 County Rd 10 Lisbon NY 13658
+    phone: (315) 393-0723
+    email: leitao.1@opc.org
+    website: https://gpclisbon.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-presbyterian-church-oxnard-ca
+    name: Grace Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 1801 Joilet Place Oxnard CA 93030
+    mailing_address: P.O. Box 1702 Oxnard CA 93932
+    phone: (805) 985-9684
+    email: pastormark83@gmail.com
+    website: https://vcgrace.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-presbyterian-church-vienna-va
+    name: Grace Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 2381 Cedar Ln Vienna VA 22180
+    mailing_address: 2381 Cedar Ln Vienna VA 22180
+    phone: (703) 560-6336
+    email: office@gracevienna.org
+    website: https://www.gracevienna.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-presbyterian-church-westfield-nj
+    name: Grace Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 1100 Boulevard Westfield NJ 0 7090
+    mailing_address: 1100 Boulevard Westfield NJ 0 7090
+    phone: (908) 232-4403
+    email: gopcwestfield@gmail.com
+    website: https://graceopcwestfieldnj.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-reformed-church-walkerton-in
+    name: Grace Reformed Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 700 Van Buren St. Walkerton IN 46574
+    mailing_address: P.O. Box 105 Walkerton IN 46574
+    phone: (574) 279-9346
+    email: office@gracewalkerton.org
+    website: https://www.gracewalkerton.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-reformed-fellowship-lander-wy
+    name: Grace Reformed Fellowship
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 545 East Main St. Lander WY 82520
+    mailing_address: P.O. Box 1899 Lander WY 82520
+    phone: (307) 438-1254
+    email: strong.1@opc.org
+    website: https://gracereformedfellowship.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-reformed-presbyterian-church-bend-or
+    name: Grace Reformed Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 62162 Hamby Rd. Bend OR 97701
+    mailing_address: 62162 Hamby Rd. Bend OR 97701
+    phone: (541) 382-1572
+    email: dillard.1@opc.org
+    website: https://gracerpcbend.com/
+    status: active
+    source: kml_import
+  - id: opc-grace-reformed-presbyterian-church-des-moines-ia
+    name: Grace Reformed Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 4601 38th St. Des Moines IA 50310
+    mailing_address: 4601 38th St. Des Moines IA 50310
+    phone: (515) 612-6765
+    email: hoadley.1@opc.org
+    website: https://gracedsm.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-reformed-presbyterian-church-farmington-me
+    name: Grace Reformed Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 118 High St. Farmington ME 0 4938
+    mailing_address: 10 Whipoorwill Ln. Phillips ME 0 4966
+    phone: (207) 314-2642
+    email: info@gracereformedopc.org
+    website: https://gracereformedopc.org/
+    status: active
+    source: kml_import
+  - id: opc-grace-truth-orthodox-presbyterian-church-mifflintown-pa
+    name: Grace & Truth Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Central Pennsylvania
+    worship_address: 498 Jefferson St. Mifflintown PA 17059
+    mailing_address: "217 Stoney Creek Dr. #59 Mifflintown PA 17059"
+    phone: (240) 751-2699
+    email: beabout.1@opc.com
+    website: https://graceandtruthopc.org/
+    status: active
+    source: kml_import
+  - id: opc-harvest-church-wyoming-mi
+    name: Harvest Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 930 52nd St. SW Wyoming MI 49509
+    mailing_address: 930 52nd St. SW Wyoming MI 49509
+    phone: (616) 261-0327
+    email: info@harvestopc.org
+    website: https://www.harvestopc.org/
+    status: active
+    source: kml_import
+  - id: opc-harvest-orthodox-presbyterian-church-san-marcos-ca
+    name: Harvest Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 380 Mulberry Dr San Marcos CA 92069
+    mailing_address: 380 Mulberry Dr San Marcos CA 92069
+    phone: (760) 731-4949
+    email: harvestopc@gmail.com
+    website: http://www.hopc.org/
+    status: active
+    source: kml_import
+  - id: opc-harvest-orthodox-presbyterian-church-winston-salem-nc
+    name: Harvest Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 6600 Silas Creek Pkwy Winson-Salem NC 27106
+    mailing_address: 6600 Silas Creek Pkwy Winson-Salem NC 27106
+    phone: (336) 331-5126
+    email: keller.1@opc.org
+    website: https://harvestopc.com/
+    status: active
+    source: kml_import
+  - id: opc-heritage-orthodox-presbyterian-church-wilmington-nc
+    name: Heritage Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 1402 N College Rd. Wilmington NC 28405
+    mailing_address: 1402 N College Rd. Wilmington NC 28405
+    phone: (910) 399-6329
+    email: ethan@heritageopc.org
+    website: https://www.sermonaudio.com/solo/heritageopc/
+    status: active
+    source: kml_import
+  - id: opc-heritage-presbyterian-church-new-braunfels-tx
+    name: Heritage Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 1495 N. Business 35, Ste. 130 New Braunfels TX 78130
+    mailing_address: 1495 N. Business 35, Ste. 130 New Braunfels TX 78130
+    phone: (830) 358-7020
+    email: miller.7@opc.org
+    website: https://heritagepresnb.org/
+    status: active
+    source: kml_import
+  - id: opc-heritage-presbyterian-church-royston-ga
+    name: Heritage Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 82 Franklin Springs St. Royston GA 30662
+    mailing_address: 82 Franklin Springs St. Royston GA 30662
+    phone: (706) 567-0387
+    email: myers.1@opc.org
+    website: http://heritageopc.org/
+    status: active
+    source: kml_import
+  - id: opc-high-plains-orthodox-presbyterian-church-calhan-co
+    name: High Plains Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 657 Seventh St. Calhan CO 80808
+    mailing_address: 2032 Sitka Ct. Loveland CO 80538
+    phone: (970) 646-2214
+    email: dearolddad7@gmail.com
+    website: https://sites.google.com/site/highplainsopc/?pli=1
+    status: active
+    source: kml_import
+  - id: opc-hillsdale-orthodox-presbyterian-church-hillsdale-mi
+    name: Hillsdale Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 44 Monroe St. Hillsdale MI 49242
+    mailing_address: P.O. Box 236 Hillsdale MI 49242
+    phone: (517) 437-4462
+    email: pastor@hillsdaleopc.org
+    website: https://www.hillsdaleopc.org/
+    status: active
+    source: kml_import
+  - id: opc-holy-trinity-presbyterian-church-fort-lauderdale-fl
+    name: Holy Trinity Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 2901 SW 26th Terrace Fort Lauderdale FL 33312
+    mailing_address: 839 NW 45th St. Pompano Beach FL 33064
+    phone: (786) 584-6075
+    email: khanda.1@opc.org
+    website: https://holytrinityopc.org/
+    status: active
+    source: kml_import
+  - id: opc-hope-presbyterian-church-grayslake-il
+    name: Hope Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 18215 W. IL-120 Grayslake IL 60030
+    mailing_address: 18215 W. IL-120 Grayslake IL 60030
+    phone: (847) 752-8108
+    email: mail@hopeopc.com
+    website: https://www.hopeopc.com/
+    status: active
+    source: kml_import
+  - id: opc-hope-presbyterian-church-syracuse-ny
+    name: Hope Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 4962 West Seneca Turnpike Syracuse NY 13215
+    mailing_address: 4962 West Seneca Turnpike Syracuse NY 13215
+    phone: (315) 469-4673
+    email: hopeopc1@gmail.com
+    website: https://hopeopc.org/
+    status: active
+    source: kml_import
+  - id: opc-hope-reformed-presbyterian-church-pella-ia
+    name: Hope Reformed Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 216 Liberty St. Pella IA 50219
+    mailing_address: P.O. Box 217 Pella IA 50219
+    phone: (641) 780-8123
+    email: contact@hopereformedpella.com
+    website: https://hopereformedpella.com/
+    status: active
+    source: kml_import
+  - id: opc-iglesia-presbiteriana-reformada-san-juan-pr
+    name: Iglesia Presbiteriana Reformada
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: Carr. 176, Ramal 8176, Km. 2.9 Cupey, San Juan PR 0 0926
+    mailing_address: P.O. Box 363864 San Juan PR 0 0936
+    phone: (787) 649-8253
+    email: consistorio@presbiterianareformadapr.org
+    website: https://www.presbiterianareformadapr.org/
+    status: active
+    source: kml_import
+  - id: opc-iglesia-presbiteriana-sola-escritura-guayama-pr
+    name: Iglesia Presbiteriana Sola Escritura
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 46 Baldorioty St. Guayama PR 0 0784
+    mailing_address: 46 Baldorioty St. Guayama PR 0 0784
+    phone: (787) 547-4720
+    email: info@solaescrituraopc.org
+    website: http://www.solaescrituraopc.org/
+    status: active
+    source: kml_import
+  - id: opc-igreja-presbiteriana-brasileira-em-melrose-melrose-ma
+    name: Igreja Presbiteriana Brasileira Em Melrose
+    denomination: OPC
+    presbytery: New York & New England
+    phone: (978) 726-5020
+    email: laranjo.1@opc.org
+    status: active
+    source: kml_import
+  - id: opc-immanuel-chapel-orthodox-presbyterian-church-upton-ma
+    name: Immanuel Chapel Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 38 Hopkinton Rd. Upton MA 1568
+    mailing_address: P.O. Box 265 Upton MA 1568
+    phone: (508) 529-4468
+    email: pastor@immanuel-chapel.org
+    website: http://www.immanuel-chapel.org/
+    status: active
+    source: kml_import
+  - id: opc-immanuel-church-anoka-mn
+    name: Immanuel Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 850 E. Main St. Anoka MN 55303
+    mailing_address: 850 E. Main St. Anoka MN 55303
+    phone: (763) 210-6119
+    email: pastorjim@immanuelchurchopc.org
+    website: https://www.immanuelchurchopc.org/
+    status: active
+    source: kml_import
+  - id: opc-immanuel-orthodox-presbyterian-church-bellmawr-nj
+    name: Immanuel Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 103 Park Dr. Bellmawr NJ 0 8031
+    mailing_address: 11 Park Dr. Bellmawr NJ 0 8031
+    phone: (856) 931-2436
+    email: info@immanuelopc.org
+    website: https://immanuelopc.org/
+    status: active
+    source: kml_import
+  - id: opc-immanuel-orthodox-presbyterian-church-medford-nj
+    name: Immanuel Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 101 Medford Mt. Holly Rd. Medford NJ 0 8055
+    mailing_address: 101 Medford Mt. Holly Rd. Medford NJ 0 8055
+    phone: (609) 417-4570
+    email: harr.1@opc.org
+    website: https://immanuelonline.org/
+    status: active
+    source: kml_import
+  - id: opc-immanuel-orthodox-presbyterian-church-west-collingswood-nj
+    name: Immanuel Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 1221 Elm Ave. Haddon Township NJ
+    mailing_address: 1300 Newton Ave. West Collingswood NJ 0 8107
+    phone: (856) 854-8323
+    email: trombetta.1@opc.org
+    website: http://www.iopc.org/
+    status: active
+    source: kml_import
+  - id: opc-immanuel-presbyterian-church-coraopolis-pa
+    name: Immanuel Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 1305 State Ave. Coraopolis PA 15108
+    mailing_address: 1305 State Ave. Coraopolis PA 15108
+    phone: (417) 793-7166
+    email: pastor@immanuelopcpgh.org
+    website: https://immanuelopcpgh.org/
+    status: active
+    source: kml_import
+  - id: opc-jaffrey-presbyterian-church-jaffrey-nh
+    name: Jaffrey Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 33 Main St. Jaffrey NH 0 3452
+    mailing_address: 33 Main St. Jaffrey NH 0 3452
+    phone: (603) 532-4381
+    email: migotsky.1@opc.org
+    website: https://www.jaffreyopc.org/
+    status: active
+    source: kml_import
+  - id: opc-ketoctin-covenant-presbyterian-church-purcellville-va
+    name: Ketoctin Covenant Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 37018 Glendale St. Purcellville VA 20132
+    mailing_address: P.O. Box 1270 Purcellville VA 20132
+    phone: (540) 338-7170
+    email: info@ketoctin.org
+    website: https://ketoctin.org/
+    status: active
+    source: kml_import
+  - id: opc-keys-presbyterian-church-key-west-fl
+    name: Keys Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 1000 Coppitt Rd. Key West FL 33040
+    mailing_address: 1000 Coppitt Rd. Key West FL 33040
+    phone: (305) 294-8256
+    email: wvwelzien@aol.com
+    website: http://www.keys-christians.org/key-presbyterian-church/
+    status: active
+    source: kml_import
+  - id: opc-knox-orthodox-presbyterian-church-lansdowne-pa
+    name: Knox Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 311 N. Lansdowne Ave. Lansdowne PA 19050
+    mailing_address: 311 N. Lansdowne Ave. Lansdowne PA 19050
+    phone: (484) 466-5132
+    email: duggan.1@opc.org
+    website: https://knox-presbyterian.org/
+    status: active
+    source: kml_import
+  - id: opc-knox-orthodox-presbyterian-church-mount-vernon-oh
+    name: Knox Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 221 Sychar Rd. Mount Vernon OH 43050
+    mailing_address: 202 Spruce St. Mount Vernon OH 43050
+    phone: (419) 295-6533
+    email: knoxopcmtv@gmail.com
+    website: http://www.knox-church.org/
+    status: active
+    source: kml_import
+  - id: opc-knox-orthodox-presbyterian-church-silver-springs-md
+    name: Knox Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 410 Granville Dr. Silver Spring MD 20901
+    mailing_address: 410 Granville Dr. Silver Spring MD 20901
+    phone: (301) 587-6637
+    email: knoxpastor@verizon.net
+    website: https://www.knoxopc.org/
+    status: active
+    source: kml_import
+  - id: opc-knox-reformed-presbyterian-church-mechanicsville-va
+    name: Knox Reformed Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 4883 Southard Lane Mechanicsville VA 23116
+    mailing_address: 4883 Southard Lane Mechanicsville VA 23116
+    phone: (804) 779-7608
+    email: downs.1@opc.org
+    website: https://knoxreformedpres.org/
+    status: active
+    source: kml_import
+  - id: opc-lake-brandt-reformed-church-greensboro-nc
+    name: Lake Brandt Reformed Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 4600 Lake Brandt Rd. Greensboro NC 27455
+    mailing_address: 4600 Lake Brandt Rd. Greensboro NC 27455
+    phone: (336) 553-9991
+    email: hello@lakebrandtreformed.com
+    website: https://www.lakebrandtreformed.com/
+    status: active
+    source: kml_import
+  - id: opc-lake-sherwood-orthodox-presbyterian-church-orlando-fl
+    name: Lake Sherwood Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 8200 Balboa Dr. Orlando FL 32818
+    mailing_address: 8200 Balboa Dr. Orlando FL 32818
+    phone: (407) 295-3631
+    email: downey.1@opc.org
+    website: https://lsopc.org/
+    status: active
+    source: kml_import
+  - id: opc-lakeview-presbyterian-church-rockport-me
+    name: Lakeview Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 188 Rockland St. Rockport ME 0 4856
+    mailing_address: 188 Rockland St. Rockport ME 0 4856
+    phone: (207) 594-2264
+    email: lopcme@outlook.com
+    website: https://lopcme.org/
+    status: active
+    source: kml_import
+  - id: opc-landis-orthodox-presbyterian-church-marion-nc
+    name: Landis Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 4975 US-221 Marion NC 28752
+    mailing_address: 4975 US-221 Marion NC 28752
+    phone: (828) 756-7470
+    email: office@landisopc.org
+    website: https://landisopc.org/
+    status: active
+    source: kml_import
+  - id: opc-light-of-the-nations-dayton-oh
+    name: Light of the Nations
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 1501 E. Third St. Dayton OH 45403
+    mailing_address: 1501 E. Third St. Dayton OH 45403
+    phone: (937) 631-9639
+    email: detrick.1@opc.org
+    website: https://lotndayton.com/
+    status: active
+    source: kml_import
+  - id: opc-limington-orthodox-presbyterian-church-limintgon-me
+    name: Limington Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 302 Sokokis Ave. Limington ME 0 4049
+    mailing_address: P.O. Box 305 Limington ME 0 4049
+    phone: (207) 637-2061
+    email: info@limingtonopc.org
+    website: https://www.limingtonopc.org/
+    status: active
+    source: kml_import
+  - id: opc-little-farms-chapel-orthodox-presbyterian-coopersvile-mi
+    name: Little Farms Chapel Orthodox Presbyterian
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 2518 Arthur St. Coopersville MI 49404
+    mailing_address: 2518 Arthur St. Coopersville MI 49404
+    phone: (616) 677-6170
+    email: office@lfcopc.org
+    website: https://lfcopc.org/
+    status: active
+    source: kml_import
+  - id: opc-living-hope-fellowship-sharon-pa
+    name: Living Hope Fellowship
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 263 E. State St. Sharon PA 16146
+    mailing_address: 292 Independence Ct. Sharon PA 16146
+    phone: (609) 439-1129
+    email: ward.1@opc.org
+    website: https://livinghopesharon.org/
+    status: active
+    source: kml_import
+  - id: opc-living-hope-orthodox-presbyterian-church-cerritos-ca
+    name: Living Hope Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 18100 Dumont Ave. Cerritos CA 90703
+    mailing_address: 18100 Dumont Ave. Cerritos CA 90703
+    phone: (562) 204-6018
+    email: info@livinghopeopc.com
+    website: https://www.livinghopeopc.com/
+    status: active
+    source: kml_import
+  - id: opc-living-hope-orthodox-presbyterian-church-dorr-mi
+    name: Living Hope Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 1253 144th Ave. Moline MI 49335
+    phone: (616) 250-3959
+    email: info@lhopc.com
+    website: https://www.lhopc.com/
+    status: active
+    source: kml_import
+  - id: opc-living-hope-presbyterian-church-allentown-pa
+    name: Living Hope Presbyterian Church
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 330 Schantz Rd. Allentown PA 18104
+    mailing_address: P.O. Box 3522 Allentown PA 18106
+    phone: (610) 530-1925
+    email: phelps.1@opc.org
+    website: https://www.livinghopeopc.org/
+    status: active
+    source: kml_import
+  - id: opc-living-hope-presbyterian-church-beamsville-on
+    name: Living Hope Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 4875 King St. Beamsville ON L3J 2J1
+    mailing_address: 5132 Crimson King Way Beamsville ON L0R 1B8
+    phone: (905) 563-0975
+    email: bylsma.1@opc.org
+    website: https://www.livinghopeopc.ca/
+    status: active
+    source: kml_import
+  - id: opc-living-hope-presbyterian-church-bruncswick-me
+    name: Living Hope Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 142 Pleasant St. Brunswick ME 0 4011
+    mailing_address: 142 Pleasant St. Brunswick ME 0 4011
+    phone: (207) 725-2022
+    email: cook.1@opc.org
+    website: http://www.livinghopemaine.org/
+    status: active
+    source: kml_import
+  - id: opc-living-hope-presbyterian-church-clarksville-md
+    name: Living Hope Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 5000 Signal Bell Ln. Clarksville MD 21029
+    mailing_address: 2474 Sunset Farm Rd. Ellicott City MD 21042
+    phone: (443) 487-4400
+    email: clark@livinghopepres.org
+    website: https://www.livinghopepres.org/
+    status: active
+    source: kml_import
+  - id: opc-living-hope-presbyterian-church-gettysburg-pa
+    name: Living Hope Presbyterian Church
+    denomination: OPC
+    presbytery: Central Pennsylvania
+    worship_address: 155 Early Ave. Gettsburg PA 17325
+    mailing_address: 155 Early Ave. Gettsburg PA 17325
+    phone: (717) 334-7157
+    email: vanmeerbeke.1@opc.org
+    website: https://www.livinghopegettysburg.com/
+    status: active
+    source: kml_import
+  - id: opc-living-stone-presbyterian-church-witchita-falls-tx
+    name: Living Stone Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 3115 Buchanan St. Wichita Falls TX 76308
+    mailing_address: "1530 PB Ln. #L3456 Wichita Falls TX 76302"
+    phone: (940) 263-1293
+    email: livingstonefellowshipwf@gmail.com
+    website: https://www.livingstonewf.org/
+    status: active
+    source: kml_import
+  - id: opc-living-water-orthodox-presbyterian-church-springfield-oh
+    name: Living Water Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 1910 Saint Paris Pike Springfield OH 45504
+    mailing_address: 1910 Saint Paris Pike Springfield OH 45504
+    phone: (937) 504-1967
+    email: livingwateropc@gmail.com
+    website: https://www.livingwateropc.com/
+    status: active
+    source: kml_import
+  - id: opc-lynnwood-orthodox-presbyterian-church-lynnwood-wa
+    name: Lynnwood Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 17711 Spruce Way Lynnwood WA 98037
+    mailing_address: 17711 Spruce Way Lynnwood WA 98037
+    phone: (425) 397-6165
+    email: swinburnson.1@opc.org
+    website: https://www.lynnwoodopc.org/
+    status: active
+    source: kml_import
+  - id: opc-manominee-orthodox-presbyterian-church-zoar-wi
+    name: Manominee Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: N8122 Pa-Yae-Wa-Say Rd. Neopit WI 54150
+    mailing_address: P.O. Box 254 Neopit WI 54150
+    phone: (715) 853-9050
+    status: active
+    source: kml_import
+  - id: opc-merrimack-valley-presbyterian-church-north-andover-ma
+    name: Merrimack Valley Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 111 Phillips Brooks Rd. North Andover MA 1845
+    mailing_address: P.O. Box 655 North Andover MA 1845
+    phone: "?"
+    email: mvpc@mvpc-opc.org
+    website: https://mvpc-opc.org/
+    status: active
+    source: kml_import
+  - id: opc-mid-cities-presbyterian-church-bedford-tx
+    name: Mid Cities Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 1810 Brown Trail Bedford TX 76095
+    mailing_address: P.O. Box 311 Bedford TX 76095
+    phone: (817) 494-8433
+    website: https://www.mcopc.org/
+    status: active
+    source: kml_import
+  - id: opc-mission-church-merrillville-in
+    name: Mission Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 7898 Taft St. Merrillville IN 46410
+    mailing_address: P.O. Box 10091 Merrillville IN 46411
+    phone: (559) 974-1697
+    email: pastor@missionchurchopc.org
+    website: https://www.missionchurchopc.org/
+    status: active
+    source: kml_import
+  - id: opc-mission-orthodox-presbyterian-church-st-paul-mn
+    name: Mission Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 1040 Como Ave. Saint Paul MN 55103
+    mailing_address: 1040 Como Ave. Saint Paul MN 55103
+    phone: (651) 771-0125
+    email: info@missionopc.org
+    website: https://missionopc.org/
+    status: active
+    source: kml_import
+  - id: opc-mission-orthodox-presbyterian-churh-culpeper-bible-study-culpepper-va
+    name: Mission Orthodox Presbyterian Churh Culpeper Bible Study
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    phone: (540) 898-8081
+    email: crbiggs7777@gmail.com
+    website: https://www.facebook.com/profile.php?id=100067851975873
+    status: active
+    source: kml_import
+  - id: opc-momence-orthodox-presbyterian-church-momence-il
+    name: Momence Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 4148 Illinois 1 Memence IL 60954
+    mailing_address: 4148 Illinois 1 Memence IL 60954
+    phone: (803) 402-7307
+    email: keister.1@opc.org
+    website: https://momenceopchurch.com/
+    status: active
+    source: kml_import
+  - id: opc-mt-carmel-orthodox-presbyterian-church-somerset-nj
+    name: Mt. Carmel Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 350 Franklin Blvd Somerset NJ 0 8873
+    mailing_address: 350 Franklin Blvd Somerset NJ 0 8873
+    phone: (732) 846-8777
+    email: mtcarmel8@verizon.net
+    website: https://mtcarmelopc.com/
+    status: active
+    source: kml_import
+  - id: opc-mt-rose-reformed-orthodox-presbyterian-church-reno-nv
+    name: Mt. Rose Reformed Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 7125 W 4th St. Reno NV 89523
+    mailing_address: P.O. Box 17890 Reno NV 89511
+    phone: (775) 686-3699
+    email: johnson.3@opc.org
+    website: https://www.mtroseopc.org/
+    status: active
+    source: kml_import
+  - id: opc-murdock-memorial-orthodox-presbyterian-church-bancroft-sd
+    name: Murdock Memorial Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 575 Main Ave. Bancordt SD 57353
+    mailing_address: 104 W. 5th St. Bancroft SD 57353
+    phone: (605) 546-2258
+    status: active
+    source: kml_import
+  - id: opc-nashua-orthodox-presbyterian-church-pulaski-pa
+    name: Nashua Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 6893 State Route 551 Pulaski Township PA 16116
+    mailing_address: 6893 State Route 551 Edinburg PA 16116
+    phone: (724) 698-4452
+    email: ramsey.1@opc.org
+    website: http://www.nashuaopc.com/index.html
+    status: active
+    source: kml_import
+  - id: opc-neon-reformed-presbyterian-church-neon-ky
+    name: Neon Reformed Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 986 KY-317 Fleming-Neon KY 41840
+    mailing_address: P.O. Box 11 Neon KY 41840
+    phone: (770) 362-4780
+    email: neonopc@gmail.com
+    website: https://neonreformed.com/
+    status: active
+    source: kml_import
+  - id: opc-new-city-fellowship-grand-rapids-mi
+    name: New City Fellowship
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 700 Burton St. SE Grand Rapids MI 49507
+    mailing_address: 700 Burton St. SE Grand Rapids MI 49507
+    phone: (616) 427-3088
+    email: admin@newcitygr.org
+    website: https://www.newcitygr.org/
+    status: active
+    source: kml_import
+  - id: opc-new-covenant-community-church-joliet-il
+    name: New Covenant Community Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 1995 Mills Rd. Joliet IL 60433
+    mailing_address: 1995 Mills Rd. Joliet IL 60433
+    phone: (815) 630-2175
+    email: ncccopc@gmail.com
+    website: https://www.nccopc.org/
+    status: active
+    source: kml_import
+  - id: opc-new-covenant-orthodox-presbyterian-church-south-san-francisco-ca
+    name: New Covenant Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 186 Country Club Dr. South San Francisco CA 94080
+    mailing_address: 186 Country Club Dr. South San Francisco CA 94080
+    phone: (650) 583-9020
+    email: erickson.1@opc.org
+    website: https://newcovenantopc.com/
+    status: active
+    source: kml_import
+  - id: opc-new-geneva-orthodox-presbyterian-church-idaho-falls-id
+    name: New Geneva Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 101 4th St. Idaho Falls ID 83401
+    mailing_address: 101 4th St. Idaho Falls ID 83401
+    phone: (208) 523-0196
+    email: bass.1@opc.org
+    website: https://www.newgenevaopc.org/
+    status: active
+    source: kml_import
+  - id: opc-new-hope-orthodox-presbyterian-church-frederick-md
+    name: New Hope Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 5305-A Jefferson Pike Frederick MD 21703
+    mailing_address: 5305-A Jefferson Pike Frederick MD 21703
+    phone: (301) 694-3595
+    email: admin@newhopeopc.org
+    website: https://www.newhopeopc.org/
+    status: active
+    source: kml_import
+  - id: opc-new-hope-orthodox-presbyterian-church-hanford-ca
+    name: New Hope Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 900 N. Redington St. Hanford CA 93230
+    mailing_address: P.O. Box 601 Hanford CA 93230
+    phone: (559) 582-2414
+    email: fox.1@opc.org
+    website: https://newhopehanford.org/
+    status: active
+    source: kml_import
+  - id: opc-new-hope-presbyterian-church-bridgeton-nj
+    name: New Hope Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 65 Hitchner Ave. Bridgeton NJ 0 8302
+    mailing_address: 65 Hitchner Ave. Bridgeton NJ 0 8302
+    phone: (856) 451-7644
+    email: taylor.1@opc.org
+    website: https://newhopebridgeton.com/
+    status: active
+    source: kml_import
+  - id: opc-new-hope-presbyterian-church-green-bay-wi
+    name: New Hope Presbyterian Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 2401 Deckner Ave. Green Bay WI 54302
+    mailing_address: 2401 Deckner Ave. Green Bay WI 54302
+    phone: (920) 468-8565
+    email: office@nhopc.org
+    website: http://www.nhopc.org/
+    status: active
+    source: kml_import
+  - id: opc-new-life-fellowship-holland-mi
+    name: New Life Fellowship
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 12960 James St. Holland MI 49424
+    mailing_address: 12960 James St. Holland MI 49424
+    phone: (616) 748-2500
+    email: novak.1@opc.com
+    website: https://newlifefellowshipholland.org/
+    status: active
+    source: kml_import
+  - id: opc-new-life-orthodox-presbyterian-church-williamsport-pa
+    name: New Life Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Central Pennsylvania
+    worship_address: 1500 Hidden Balley Dr. Montoursville PA 17754
+    mailing_address: 1500 Hidden Balley Dr. Montoursville PA 17754
+    phone: (570) 326-0364
+    email: browne.1@opc.org
+    website: https://www.newlifeopcwilliamsport.org/
+    status: active
+    source: kml_import
+  - id: opc-oak-hill-presbyterian-church-sonora-ca
+    name: Oak Hill Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 14892 Peaceful Valley Rd. Sonora CA 95370
+    mailing_address: 14892 Peaceful Valley Rd. Sonora CA 95370
+    phone: (209) 532-3879
+    email: bush.1@opc.org
+    website: https://oakhillopc.org/
+    status: active
+    source: kml_import
+  - id: opc-oakland-hills-community-church-farmington-hills-mi
+    name: Oakland Hills Community Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 37150 W. Eight Mile Farmington Hills MI 48335
+    mailing_address: 37150 W. Eight Mile Farmington Hills MI 48335
+    phone: (248) 478-5001
+    email: perkins.2@opc.org
+    website: https://ohcc.net/
+    status: active
+    source: kml_import
+  - id: opc-old-stockbridge-orthodox-presbyterian-church-gresham-wi
+    name: Old Stockbridge Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    mailing_address: N8004 Morgan Rd. Gresham WI 54128
+    phone: (715) 787-3777
+    status: active
+    source: kml_import
+  - id: opc-omega-orthodox-presbyterian-church-williamsport-pa
+    name: Omega Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Central Pennsylvania
+    worship_address: 2570 Lycoming Creek Rd. Williamsport PA 17701
+    mailing_address: 1512 Covin Rd. Williamsport PA 17701
+    phone: (570) 651-3449
+    email: adcock.1@opc.org
+    website: https://omegaopc.org/
+    status: active
+    source: kml_import
+  - id: opc-orthodox-presbyterian-church-in-bohemia-bohemia-ny
+    name: Orthodox Presbyterian Church in Bohemia
+    denomination: OPC
+    presbytery: Connecticut and Southern New York
+    worship_address: 906 Church St. Bohemia NY 11716
+    mailing_address: 906 Church St. Bohemia NY 11716
+    phone: (631) 218-1583
+    email: info@opc-bohemia.org
+    website: https://opc-bohemia.org/
+    status: active
+    source: kml_import
+  - id: opc-orthodox-presbyterian-church-of-franklin-square-franklin-square-ny
+    name: Orthodox Presbyterian Church of Franklin Square
+    denomination: OPC
+    presbytery: Connecticut and Southern New York
+    worship_address: 971 Sobo Ave. Franklin Square NY 11010
+    mailing_address: 971 Sobo Ave. Franklin Square NY 11010
+    phone: (516) 328-1262
+    email: opcfranklinsquare@gmail.com
+    website: http://www.opcli.org/
+    status: active
+    source: kml_import
+  - id: opc-park-church-doylestown-pa
+    name: Park Church
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 5901 Easton Rd. Plumsteadville PA 18947
+    mailing_address: 3040 Yorkshire Rd. Doylestown PA 18902
+    phone: (215) 237-5514
+    email: daveholmlund@gmail.com
+    status: active
+    source: kml_import
+  - id: opc-park-hill-orthodox-presbyterian-church-denver-co
+    name: Park Hill Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 30 W. Del Mar. Cir. Aurora CO ?
+    mailing_address: 5255 S. Andes Ct. Centennial CO 80015
+    phone: (303) 356-3092
+    email: parkhillopc@gmail.com
+    status: active
+    source: kml_import
+  - id: opc-pasadena-orthodox-presbyterian-church-pasadena-ca
+    name: Pasadena Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 2113 E Villa Street Pasadena CA 91107
+    mailing_address: 330 San Miguel Dr. Arcadia CA 91007
+    phone: (630) 967-8301
+    email: cotta.1@opc.org
+    website: https://www.pasadenaopc.com/
+    status: active
+    source: kml_import
+  - id: opc-peninsula-reformed-presbyterian-church-yorktown-va
+    name: Peninsula Reformed Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 5336-A George Washington Memorial Hwy. Yorktown VA 23692
+    mailing_address: 5298 Barharbor Dr. Norfolk VA 23502
+    phone: (805) 296-2745
+    email: mwalker1945@gmail.com
+    website: https://peninsulareformed.com/
+    status: active
+    source: kml_import
+  - id: opc-pilgrim-orthodox-presbyterian-church-bangor-me
+    name: Pilgrim Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 375 Mount Hope Ave. Bangor ME 0 4401
+    mailing_address: 375 Mount Hope Ave. Bangor ME 0 4401
+    phone: (207) 942-8054
+    email: churchoffice.pilgrimopc@gmail.com
+    website: https://www.pilgrimopc.org/
+    status: active
+    source: kml_import
+  - id: opc-pilgrim-orthodox-presbyterian-church-lakeside-ca
+    name: Pilgrim Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 9573 Los Coches Rd. Lakeside CA 92040
+    mailing_address: 925 St. George Court Spring Valley CA 91977
+    phone: (619) 328-7555
+    email: pilgrimpres@gmail.com
+    status: active
+    source: kml_import
+  - id: opc-pilgrim-presbyterian-church-dover-nh
+    name: Pilgrim Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 20 Seaborne Dr. Dover NH 0 3820
+    mailing_address: 20 Seaborne Dr. Dover NH 0 3820
+    phone: (603) 923-2627
+    email: pastor@pilgrimpresbyterian.net
+    website: https://www.pilgrimpresbyterian.net/
+    status: active
+    source: kml_import
+  - id: opc-pilgrim-presbyterian-church-metamora-mi
+    name: Pilgrim Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 58 W. High St. Metamora MI 48455
+    mailing_address: 58 W High St. Metamora MI 48455
+    phone: (810) 678-2171
+    email: johnwbelden@gmail.com
+    website: https://pilgrimmetamora.org/
+    status: active
+    source: kml_import
+  - id: opc-pilgrim-presbyterian-church-raleigh-nc
+    name: Pilgrim Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 5420 Ebenezer Church Rd. Raleigh NC 27612
+    mailing_address: 5420 Ebenezer Church Rd. Raleigh NC 27612
+    phone: (919) 782-0484
+    email: bessette.1@opc.org
+    website: https://www.pilgrimpres.com/
+    status: active
+    source: kml_import
+  - id: opc-pineville-presbyterian-church-pineville-la
+    name: Pineville Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 2522 Military Hwy. Pineville LA 71360
+    mailing_address: 2522 Military Hwy. Pineville LA 71360
+    phone: (318) 640-5642
+    email: kevinjudeolivier@gmail.com
+    website: https://pineville-opc.org/
+    status: active
+    source: kml_import
+  - id: opc-pleasant-mountain-presbyterian-church-bridgton-me
+    name: Pleasant Mountain Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 30 N High St. Bridgton ME 0 4009
+    mailing_address: 30 N High St. Bridgton ME 0 4009
+    phone: (207) 647-9009
+    email: michaud.1@opc.org
+    website: https://pmopc.org/
+    status: active
+    source: kml_import
+  - id: opc-presbyterian-church-of-cape-cod-cape-cod-ma
+    name: Presbyterian Church of Cape Cod
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 2391 Iyannough Rd. Rt. 132 West Barnstable MA 2668
+    mailing_address: P.O. Box 836 West Barnstable MA 2668
+    phone: (508) 362-2011
+    email: labelle.1@opc.org
+    website: https://presbyterianchurchofcapecod.com/
+    status: active
+    source: kml_import
+  - id: opc-prescott-presbyterian-church-prescott-az
+    name: Prescott Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 137 North Marina St. Prescott AZ 86301
+    mailing_address: 137 North Marina St. Prescott AZ 86301
+    phone: (928) 778-2538
+    email: prespres@commspeed.net
+    website: https://prespres.org/
+    status: active
+    source: kml_import
+  - id: opc-primera-iglesia-presbiteriana-ortodoxa-jesus-es-la-verdad-san-juan-pr
+    name: "Primera Iglesia Presbiteriana Ortodoxa: Jesus es la verdad"
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 340 Calle 7 NE San Juan PR 0 0922
+    mailing_address: P.O. Box 11477 San Juan PR 0 0922
+    phone: (787) 232-5222
+    email: rqc.idv_40@yahoo.com
+    website: http://www.jesuseslaverdad.org/
+    status: active
+    source: kml_import
+  - id: opc-providence-church-bryan-tx
+    name: Providence Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 501 Industrial Blvd. Bryan TX 77808
+    mailing_address: 1683 Jim Mathis Rd. Bryan TX 77808
+    phone: (979) 777-4499
+    email: monroe.1@opc.org
+    website: https://providencebcs.org/#
+    status: active
+    source: kml_import
+  - id: opc-providence-church-madison-wi
+    name: Providence Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 1510 Madison St. Madison WI 53711
+    mailing_address: 1510 Madison St. Madison WI 53711
+    phone: (608) 616-9273
+    email: providencepost1@gmail.com
+    website: https://www.providenceopchurch.org/
+    status: active
+    source: kml_import
+  - id: opc-providence-church-southfield-mi
+    name: Providence Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 18451 W 10 Mile Rd. Southfield MI 48075
+    mailing_address: 18451 W 10 Mile Rd. Southfield MI 48075
+    phone: (248) 547-9585
+    email: wilson.3@opc.org
+    website: https://www.popc.org/
+    status: active
+    source: kml_import
+  - id: opc-providence-orthodox-presbyterian-church-bradenton-fl
+    name: Providence Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 4455 30th St. East Bradenton FL 34203
+    mailing_address: 4455 30th St. East Bradenton FL 34203
+    phone: (941) 301-9403
+    email: opcprovidence@gmail.com
+    website: https://providence-opc.org/
+    status: active
+    source: kml_import
+  - id: opc-providence-orthodox-presbyterian-church-charlottesville-va
+    name: Providence Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 974 Michie Tavern Ln Charlottesville VA 22902
+    mailing_address: P.O. Box 7026 Charlottesville VA 22906
+    phone: (434) 284-7579
+    email: monaghan.1@opc.org
+    website: https://www.popc-cville.org/
+    status: active
+    source: kml_import
+  - id: opc-providence-orthodox-presbyterian-church-columbus-oh
+    name: Providence Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 7095 Summit Rd SW Pataskala OH 43062
+    mailing_address: 7095 Summit Rd SW Pataskala OH 43062
+    phone: (740) 927-1331
+    email: dufresne.1@opc.org
+    website: http://providenceopc.us/
+    status: active
+    source: kml_import
+  - id: opc-providence-orthodox-presbyterian-church-denver-co
+    name: Providence Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 2675 S. Downing St. Denver CO 80210
+    mailing_address: 15974 Burrowing Owl Ct. Morrison CO 80465
+    phone: (303) 900-2027
+    email: pastormathis@hotmail.com
+    website: https://www.denverprovidence.org/index.html
+    status: active
+    source: kml_import
+  - id: opc-providence-orthodox-presbyterian-church-mantua-nj
+    name: Providence Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 230 Shadow Place Mantua NJ 0 8051
+    mailing_address: 230 Shadow Place Mantua NJ 0 8051
+    phone: (856) 468-4600
+    email: mcdaniel.1@opc.org
+    website: https://providenceopc.org/
+    status: active
+    source: kml_import
+  - id: opc-providence-orthodox-presbyterian-church-mifflinburg-pa
+    name: Providence Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Central Pennsylvania
+    worship_address: 325 Martket St. Mifflinburg PA 17844
+    mailing_address: 8480 State Rt. 34 Mifflinburg PA 17844
+    phone: (570) 966-3062
+    email: post.1@opc.org
+    website: https://providenceopchurch.com/
+    status: active
+    source: kml_import
+  - id: opc-providence-orthodox-presbyterian-church-rockford-il
+    name: Providence Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 6799 Guilford Rd. Rockford IL 61107
+    mailing_address: 816 Paris Ave. Rockford IL 61107
+    phone: (580) 512-7986
+    email: elder@providencerockford.org
+    website: https://www.providencerockford.org/
+    status: active
+    source: kml_import
+  - id: opc-providence-orthodox-presbyterian-church-scottsdale-az
+    name: Providence Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: "7575 E. Redfield Rd. #101 Scotssdale AZ 85260"
+    mailing_address: P.O. Box 72043, 2550 E. Rose Gdn. Lane Phoenix AZ 85050
+    phone: (602) 890-2913
+    email: info@providencescottsdale.com
+    website: https://www.providencescottsdale.com/
+    status: active
+    source: kml_import
+  - id: opc-providence-orthodox-presbyterian-church-tulsa-ok
+    name: Providence Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 6607 W 42nd St. Tulsa OK 74107
+    mailing_address: 6607 W 42nd St. Tulsa OK 74107
+    phone: (918) 704-0124
+    email: popcoffice@gmail.com
+    website: https://providencetulsa.org/
+    status: active
+    source: kml_import
+  - id: opc-providence-presbyterian-church-austin-tx
+    name: Providence Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 17712 N Heatherwilde Blvd Pflugerville TX 78660
+    mailing_address: 17712 N Heatherwilde Blvd Pflugerville TX 78660
+    phone: (512) 989-3500
+    email: secretary@ppcaustin.org
+    website: https://ppcaustin.org/
+    status: active
+    source: kml_import
+  - id: opc-providence-presbyterian-church-chilhowie-va
+    name: Providence Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 204 North Church Ave. Chilhowie VA 24319
+    mailing_address: P.O. Box 309 Chilhowie VA 24319
+    phone: (276) 243-8881
+    email: providenceopc@hbelfield
+    website: https://providenceopc.net/
+    status: active
+    source: kml_import
+  - id: opc-providence-presbyterian-church-cumming-ga
+    name: Providence Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 315 Kelly Mill Rd. Cumming GA 30040
+    mailing_address: 315 Kelly Mill Rd. Cumming GA 30040
+    phone: (470) 202-8908
+    email: info@toglorifygod.org
+    website: https://www.toglorifygod.org/
+    status: active
+    source: kml_import
+  - id: opc-providence-presbyterian-church-kingwood-tx
+    name: Providence Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 3838 Woodland Hill Dr. Kingwood TX 77325
+    mailing_address: P.O. Box 6826 Kingwood TX 77325
+    phone: (832) 900-9252
+    email: session@providencepres.com
+    website: https://www.providencepres.com/
+    status: active
+    source: kml_import
+  - id: opc-providence-presbyterian-church-madison-al
+    name: Providence Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 7745 Hwy. 72 West Madison AL 35758
+    mailing_address: 7745 Hwy. 72 West Madison AL 35758
+    phone: (256) 722-0227
+    email: thole.2@opc.org
+    website: https://providencehuntsville.com/
+    status: active
+    source: kml_import
+  - id: opc-providence-presbyterian-church-manistee-mi
+    name: Providence Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 50 Filer St. Manistee MI 49660
+    mailing_address: 1275 Cornell St. Manistee MI 49660
+    phone: (231) 299-1223
+    email: ppcopcmi@gmail.com
+    website: http://providencepc.net/
+    status: active
+    source: kml_import
+  - id: opc-providence-presbyterian-church-temecula-ca
+    name: Providence Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 31950 Pauba Road Temecula CA 92592
+    mailing_address: P.O. Box 891165 Temecula CA 92589
+    phone: (951) 551-9177
+    email: info@providencetemecula.com
+    website: https://www.providencetemecula.com/
+    status: active
+    source: kml_import
+  - id: opc-providence-presbyterian-church-west-lebanon-nh
+    name: Providence Presbyterian Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 99 Maple St. West Lebanon NH 0 3784
+    mailing_address: P.O. Box 5236 West Lebanon NH 0 3784
+    phone: (603) 790-8165
+    email: tim@providencenh.org
+    website: https://www.providencenh.org/
+    status: active
+    source: kml_import
+  - id: opc-redding-reformed-fellowship-redding-ca
+    name: Redding Reformed Fellowship
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 3291 Rupert Rd. Anderson CA 96007
+    mailing_address: P.O. Box 491855 Redding CA 96049
+    phone: (530) 275-6188
+    email: crow.1@opc.org
+    website: https://www.reddingreformed.org/
+    status: active
+    source: kml_import
+  - id: opc-redeemer-orthodox-presbyterian-church-ada-mi
+    name: Redeemer Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 8605 E. Fulton Ada MI 49301
+    mailing_address: P.O. Box 865 Ada MI 49301
+    phone: (616) 682-0800
+    email: deboer.1@opc.org
+    website: https://www.redeemer-opc.org/
+    status: active
+    source: kml_import
+  - id: opc-redeemer-orthodox-presbyterian-church-airdrie-al
+    name: Redeemer Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 308 1 Ave. SE Airdrie AB T4B 1H6
+    mailing_address: P.O. Box 10207 Airdrie AB T4B 0H5
+    phone: (780) 237-6110
+    email: baamann@gmail.com
+    website: https://redeemeropcairdrie.ca/
+    status: active
+    source: kml_import
+  - id: opc-redeemer-orthodox-presbyterian-church-atlanta-ga
+    name: Redeemer Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 3030 Chamblee Tucker Rd. Doraville GA 30340
+    mailing_address: 3030 Chamblee Tucker Rd. Doraville GA 30340
+    phone: (770) 938-7272
+    email: weldeyesus.1@opc.org
+    website: https://ropc.org/
+    status: active
+    source: kml_import
+  - id: opc-redeemer-orthodox-presbyterian-church-beavercreek-oh
+    name: Redeemer Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 22 S. Fairfield Rd. Beavercreek OH 45440
+    mailing_address: 22 S. Fairfield Rd. Beavercreek OH 45440
+    phone: (937) 427-1562
+    email: elders_ropc@googlegroups.com
+    website: https://www.daytonopc.org/
+    status: active
+    source: kml_import
+  - id: opc-redeemer-orthodox-presbyterian-church-carlisle-pa
+    name: Redeemer Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Central Pennsylvania
+    worship_address: 101 Petersburg Rd. Carlisle PA 17013
+    mailing_address: 101 Petersburg Rd. Carlisle PA 17013
+    phone: (717) 218-1009
+    email: brandenburg.1@opc.org
+    website: https://redeemeropc.org/
+    status: active
+    source: kml_import
+  - id: opc-redeemer-orthodox-presbyterian-church-danville-pa
+    name: Redeemer Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Central Pennsylvania
+    worship_address: 1820 Montour Blvd. Danville PA 17821
+    mailing_address: 1820 Montour Blvd. Danville PA 17821
+    phone: (570) 452-7127
+    email: admin@redeemeropcdanville.com
+    website: http://redeemerdanville.org/
+    status: active
+    source: kml_import
+  - id: opc-redeemer-orthodox-presbyterian-church-santa-maria-ca
+    name: Redeemer Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 1501 E. Alvin Ave. Santa Maria CA 94154
+    mailing_address: P.O. Box 2473 Santa Maria CA 93457
+    phone: (805) 348-3101
+    email: redeemeropc.sm@gmail.com
+    website: https://www.discoveredeemer.com/
+    status: active
+    source: kml_import
+  - id: opc-redeemer-presbyterian-church-charlotte-nc
+    name: Redeemer Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 3000 Tilley Morris Rd. Weddington NC 28104
+    mailing_address: 3000 Tilley Morris Rd. Weddington NC 28104
+    phone: (704) 841-9411
+    email: blair.1@opc.org
+    website: https://rpc.opc.org/
+    status: active
+    source: kml_import
+  - id: opc-redeemer-presbyterian-church-waipio-hi
+    name: Redeemer Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 94-1210 Waipio Uka St. Waipahu HI 96797
+    mailing_address: P.O. Box 595 Pearl City HI 96782
+    phone: (808) 674-8707
+    email: pastor@redeemerhavaii.org
+    website: https://www.redeemerhawaii.org/
+    status: active
+    source: kml_import
+  - id: opc-redeeming-grace-orthodox-presbyterian-church-port-angeles-wa
+    name: Redeeming Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 328 E 7th St. Port Angeles WA 98362
+    mailing_address: P.O. Box 2759 Port Angeles WA 98362
+    phone: (360) 504-1950
+    email: elam.1@opc.org
+    website: https://rgopc.org/
+    status: active
+    source: kml_import
+  - id: opc-redemption-orthodox-presbyterian-church-gainesville-fl
+    name: Redemption Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 4820 NW 34th St. Gainesville FL 32605
+    mailing_address: 4820 NW 34th St. Gainesville FL 32605
+    phone: (352) 327-8127
+    email: fick.1@opc.org
+    website: https://www.redemptionopc.org/
+    status: active
+    source: kml_import
+  - id: opc-reformation-fellowship-roseville-ca
+    name: Reformation Fellowship
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 914 Cirby Way Roseville CA 95661
+    mailing_address: P.O. Box 1182 Roseville CA 95678
+    phone: (916) 784-1801
+    email: ropc1536@gmail.com
+    website: https://reformationopc.org/
+    status: active
+    source: kml_import
+  - id: opc-reformation-orthodox-presbyterian-church-apache-junction-az
+    name: Reformation Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 11556 East University Dr. Apache Junction AZ 85120
+    mailing_address: P.O. Box 4290 Apache Junction AZ 85178
+    phone: (706) 957-5782
+    email: reformationopcaz@gmail.com
+    website: https://www.reformationopcaz.org/
+    status: active
+    source: kml_import
+  - id: opc-reformation-orthodox-presbyterian-church-gastonia-nc
+    name: Reformation Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 203 Rhyne Oakland Rd. Gastonia NC 28054
+    mailing_address: 203 Rhyne Oakland Rd. Gastonia NC 28054
+    phone: (704) 771-2164
+    email: ropcgastonia@gmail.com
+    website: http://refopc.net/
+    status: active
+    source: kml_import
+  - id: opc-reformation-orthodox-presbyterian-church-grand-rapids-mi
+    name: Reformation Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 2565 Forest Hill Ave. SE Suite 101 Grand Rapids MI 49546
+    mailing_address: 2565 Forest Hill Ave. SE Suite 101 Grand Rapids MI 49546
+    phone: (616) 481-8692
+    email: info@reformationopcgr.org
+    website: https://www.reformationopcgr.org/
+    status: active
+    source: kml_import
+  - id: opc-reformation-orthodox-presbyterian-church-morgantown-wv
+    name: Reformation Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 450 Arch St. Morgantown WV 26501
+    mailing_address: 451 Madigan Ave. Morgantown WV 26501
+    phone: (304) 276-6850
+    email: hutchison.1@opc.org
+    website: https://ropcmorgantown.org/
+    status: active
+    source: kml_import
+  - id: opc-reformation-orthodox-presbyterian-church-oviedo-fl
+    name: Reformation Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 1231 Reformation Drive Oviedo FL 32765
+    mailing_address: 343 Lake Park Trail Oviedo Fl 32765
+    phone: (407) 227-9490
+    email: chilton.1@opc.org
+    website: https://refopc.org/
+    status: active
+    source: kml_import
+  - id: opc-reformation-presbyterian-church-queens-ny
+    name: Reformation Presbyterian Church
+    denomination: OPC
+    presbytery: Connecticut and Southern New York
+    worship_address: 174-10 67th Ave. Queens NY 11365
+    mailing_address: P.O. Box 656806 Fresh Meadows NY 11365
+    phone: (718) 404-9410
+    email: chung.1@opc.org
+    website: https://queensreformation.org/
+    status: active
+    source: kml_import
+  - id: opc-reformation-presbyterian-church-virginia-beach-va
+    name: Reformation Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 3229 MacDonald Rd. Virginia Beach VA 23464
+    mailing_address: 5298 Barbarbor Dr. Norfolk VA 23502
+    phone: (757) 286-7929
+    email: clerk@reformation-opc.org
+    website: https://reformation-opc.org/
+    status: active
+    source: kml_import
+  - id: opc-reformation-presbyterian-olympia-wa
+    name: Reformation Presbyterian
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 2306 26th Ave NW Olympia WA 98502
+    mailing_address: 2306 26th Ave NW Olympia WA 98502
+    phone: (360) 545-3038
+    email: mcneill.1@opc.org
+    website: https://www.ropcolympia.org/
+    status: active
+    source: kml_import
+  - id: opc-resurrection-orthodox-presbyterian-church-westminster-ca
+    name: Resurrection Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 10101 Cunningham Ave Westminster CA 92683
+    mailing_address: 10101 Cunningham Ave Westminster CA 92683
+    phone: (714) 553-9099
+    email: truyenhtran@yahoo.com
+    status: active
+    source: kml_import
+  - id: opc-resurrection-presbyterian-church-matthews-nc
+    name: Resurrection Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 2701 Rice Rd. Matthews NC 28105
+    mailing_address: 2701 Rice Rd. Matthews NC 28105
+    phone: (704) 847-2544
+    email: trice.1@opc.org
+    website: https://www.rpcmatthews.org/
+    status: active
+    source: kml_import
+  - id: opc-resurrection-presbyterian-church-oshkosh-wi
+    name: Resurrection Presbyterian Church
+    denomination: OPC
+    presbytery: Wisconsin and Minnesota
+    worship_address: 1205 Congress Ave. Oshkosh WI 54901
+    mailing_address: 1205 Congress Ave. Oshkosh WI 54901
+    phone: (920) 312-7472
+    email: pastorholda@gmail.com
+    website: https://www.oshkoshrpc.org/
+    status: active
+    source: kml_import
+  - id: opc-resurrection-presbyterian-church-placentia-ca
+    name: Resurrection Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 1851 Brookhaven Ave. Placentia CA 92870
+    mailing_address: 617 N. Lincoln Fullerton CA 92831
+    phone: (608) 239-3485
+    email: respresbyterian@gmail.com
+    website: https://www.respresbyterian.com/
+    status: active
+    source: kml_import
+  - id: opc-resurrection-state-college-pa
+    name: Resurrection
+    denomination: OPC
+    presbytery: Central Pennsylvania
+    worship_address: 1795 W College Ave State College PA 16801
+    mailing_address: P.O. Box 584 State College PA 16804
+    phone: (814) 206-0186
+    email: info@resurrectionopc.org
+    website: https://resurrectionopc.org/
+    status: active
+    source: kml_import
+  - id: opc-rio-rancho-orthodox-presbyterian-church-rio-rancho-nm
+    name: Rio Rancho Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 103 Rio Rancho Blvd. NE Rio Rancho NM 87124
+    mailing_address: P.O. Box 44247 Rio Rancho NM 87174
+    phone: (843) 812-6701
+    email: tkach.1@opc.org
+    website: https://rropc.org/
+    status: active
+    source: kml_import
+  - id: opc-river-of-life-presbyterian-church-phillipsburg-nj
+    name: River of Life Presbyterian Church
+    denomination: OPC
+    presbytery: New Jersey
+    worship_address: 445 S Main St. Phillipsburg NJ 0 8865
+    mailing_address: 445 S Main St. Phillipsburg NJ 0 8865
+    phone: (908) 213-1377
+    email: rolpres@gmail.com
+    website: https://www.riveroflifeopc.org/
+    status: active
+    source: kml_import
+  - id: opc-rockford-springs-community-church-rockford-mi
+    name: Rockford Springs Community Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 5815 14 Mile Rd. NE Rockford MI 49341
+    mailing_address: 5815 14 Mile Rd. NE Rockford MI 49341
+    phone: (616) 696-3656
+    email: vandermeer.1@opc.org
+    website: https://rockfordsprings.org/
+    status: active
+    source: kml_import
+  - id: opc-san-antonio-reformed-church-san-antonio-tx
+    name: San Antonio Reformed Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 8750 Tesoro Dr. San Antonio TX 78217
+    mailing_address: P.O. Box 17305 San Antonio TX 78217
+    phone: (210) 201-3579
+    email: office@sareformed.org
+    website: https://sareformed.org/
+    status: active
+    source: kml_import
+  - id: opc-sandy-springs-orthodox-presbyterian-church-maryville-tn
+    name: Sandy Springs Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 1201 Montvale Station Rd. Maryville TN 37803
+    mailing_address: 1201 Montvale Station Rd. Maryville TN 37803
+    phone: (865) 681-3622
+    email: ganzevoort.1@opc.org
+    website: https://sandyspringschurch.org/
+    status: active
+    source: kml_import
+  - id: opc-second-parish-church-portland-me
+    name: Second Parish Church
+    denomination: OPC
+    presbytery: New York & New England
+    worship_address: 368 Gorham Rd. Scarborough ME 0 4074
+    mailing_address: 368 Gorham Rd. Scarborough ME 0 4074
+    phone: (207) 772-0848
+    email: patterson.1@opc.org
+    website: https://www.second-parish.org/
+    status: active
+    source: kml_import
+  - id: opc-sharon-orthodox-presbyterian-church-hialeah-fl
+    name: Sharon Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    mailing_address: 6270 W 6 Ave. Hialeah FL 33012
+    phone: (305) 439-9694
+    email: drboer@aol.com
+    website: https://sharonopc.weebly.com/
+    status: active
+    source: kml_import
+  - id: opc-shiloh-presbyterian-church-raleigh-nc
+    name: Shiloh Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 524 W Whitaker Mill Rd. Taleigh NC 27608
+    mailing_address: 524 W Whitaker Mill Rd. Taleigh NC 27608
+    phone: (919) 578-1331
+    email: info@shilohopc.org
+    website: https://www.shilohopc.org/
+    status: active
+    source: kml_import
+  - id: opc-south-austin-presbyterian-church-south-austin-tx
+    name: South Austin Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 7103 Oak Meadow Dr. Austin TX 78736
+    mailing_address: 2216 Desco Dr. Austin TX 79748
+    phone: (512) 758-9867
+    email: cassidy.1@opc.org
+    website: https://www.southaustinpres.org/
+    status: active
+    source: kml_import
+  - id: opc-sovereign-grace-community-church-hughson-ca
+    name: Sovereign Grace Community Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 7201 Hughson Ave. Hughson CA 95326
+    mailing_address: P.O. Box 1301 Hughson CA 95326
+    phone: (209) 883-9300
+    email: pastor@sovereigngracecommunitychurch.org
+    website: https://sovereigngracecommunitychurch.org/
+    status: active
+    source: kml_import
+  - id: opc-sovereign-grace-orthodox-presbyterian-church-oak-harbor-wa
+    name: Sovereign Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 1811 W Cemetery Rd. Oak Harbor WA 98277
+    mailing_address: P.O. Box 1886 Oak Harbor WA 98277
+    phone: (360) 679-8893
+    email: office@sgopc.org
+    website: http://sgopc.org/
+    status: active
+    source: kml_import
+  - id: opc-sovereign-grace-orthodox-presbyterian-church-redlands-ca
+    name: Sovereign Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 301 S Wabash Ave Redlands CA 92374
+    mailing_address: 142 Coyote Ct. Calimesa CA 92320
+    phone: (909) 522-6484
+    email: sgopcredlands@gmail.com
+    website: https://sovereigngraceopc.com/
+    status: active
+    source: kml_import
+  - id: opc-sovereign-grace-orthodox-presbyterian-church-rock-island-il
+    name: Sovereign Grace Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 2106 7th Ave. Rock Island IL 61201
+    mailing_address: 2234 Jebens Ave. Davenport IL 52804
+    phone: (563) 445-7605
+    email: golden.1@opc.org
+    status: active
+    source: kml_import
+  - id: opc-sovereign-grace-reformed-church-doniphan-mo
+    name: Sovereign Grace Reformed Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 97 Washington St. Doniphan MO 63935
+    mailing_address: 97 Washington St. Doniphan MO 63935
+    phone: (573) 990-7678
+    email: barnett.2@opc.org
+    website: https://www.sovereigngracereformedchurch.com/home
+    status: active
+    source: kml_import
+  - id: opc-sovereign-grace-reformed-hickory-nc
+    name: Sovereign Grace Reformed
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 613 3rd Ave. NE Hickory NC 28601
+    mailing_address: P.O. Box 2985 Hickory NC 28601
+    phone: (828) 381-8008
+    email: carter.2@opc.org
+    website: https://www.sgrpc.org/
+    status: active
+    source: kml_import
+  - id: opc-spencer-mills-orthodox-presbyterian-church-gowen-mi
+    name: Spencer Mills Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Michigan and Ontario
+    worship_address: 12710 17 Mile Rd NE Gowen MI 49326
+    mailing_address: 12710 17 Mile Rd NE Gowen MI 49326
+    phone: (616) 754-7832
+    email: flowers.1@opc.org
+    website: https://spencermillschurch.org/
+    status: active
+    source: kml_import
+  - id: opc-staunton-orthodox-presbyterian-church-staunton-va
+    name: Staunton Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 2408 Hickory St. Staunton VA 24401
+    mailing_address: 2408 Hickory St. Staunton VA 24401
+    phone: (540) 885-0004
+    email: allison.3@opc.org
+    website: https://www.stauntonopc.org/
+    status: active
+    source: kml_import
+  - id: opc-sterling-presbyterian-church-sterling-va
+    name: Sterling Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 21453 Epicerie Plaza Sterling VA 20164
+    mailing_address: 20 Bentley Dr. Sterling VA 20165
+    phone: (571) 485-2750
+    email: pastor@sterlingopc.org
+    website: https://www.sterlingopc.org/
+    status: active
+    source: kml_import
+  - id: opc-the-haven-commack-ny
+    name: The Haven
+    denomination: OPC
+    presbytery: Connecticut and Southern New York
+    worship_address: 16 Oaklawn Dr. Commack NY 11725
+    mailing_address: 16 Oaklawn Dr. Commack NY 11725
+    phone: (516) 581-5242
+    email: wshishko@gmail.com
+    website: https://www.thehavenli.com/
+    status: active
+    source: kml_import
+  - id: opc-theophilus-orthodox-presbyterian-church-anaheim-ca
+    name: Theophilus Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 2660 W. Woodland Dr. Suite 140 Anaheim CA 92801
+    mailing_address: 2660 W. Woodland Dr. Suite 140 Anaheim CA 92801
+    phone: (714) 443-1121
+    email: office@theophilusopc.org
+    website: https://www.theophilusopc.org/
+    status: active
+    source: kml_import
+  - id: opc-thousand-oaks-presbyterian-church-thousand-oaks-ca
+    name: Thousand Oaks Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 1375 Janss Rd. Thousand Oaks CA 91360
+    mailing_address: 180 Whitworth St. Thousand Oaks CA 91360
+    phone: (830) 237-2103
+    email: caleb@topresbyterian.com
+    website: https://www.topresbyterian.com/
+    status: active
+    source: kml_import
+  - id: opc-trinity-church-hatboro-pa
+    name: Trinity Church
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 151 W. Count Line Rd. Hatboro PA 19040
+    mailing_address: 151 W. Count Line Rd. Hatboro PA 19040
+    phone: (215) 675-1811
+    email: executiveassistant@trinityopchurch.org
+    website: https://www.trinityopchurch.org/
+    status: active
+    source: kml_import
+  - id: opc-trinity-church-syosset-ny
+    name: Trinity Church
+    denomination: OPC
+    presbytery: Connecticut and Southern New York
+    worship_address: 231 Jackson Ave. Syosset NY 11791
+    mailing_address: 320 1st St. East Northport NY 11731
+    phone: (631) 629-4528
+    email: miller.8@opc.org
+    website: https://trinityopcli.com/
+    status: active
+    source: kml_import
+  - id: opc-trinity-orthodox-presbyterian-church-bothell-wa
+    name: Trinity Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 23211 S. Meridian Ave. Bothell WA 98021
+    mailing_address: 23211 S. Meridian Ave. Bothell WA 98021
+    phone: (425) 478-0534
+    email: marc@trinityopc.com
+    website: http://www.trinityopc.com/
+    status: active
+    source: kml_import
+  - id: opc-trinity-orthodox-presbyterian-church-easton-pa
+    name: Trinity Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Philadelphia
+    worship_address: 531 Milford St. Easton PA 18045
+    mailing_address: 531 Milford St. Easton PA 18045
+    phone: (484) 546-8445
+    email: trinityopc517@gmail.com
+    website: https://www.trinityopc-easton.org/
+    status: active
+    source: kml_import
+  - id: opc-trinity-orthodox-presbyterian-church-lanham-md
+    name: Trinity Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 9630 Annapolis Rd. Lanham MD 20706
+    mailing_address: 9630 Annapolis Rd. Lanham MD 20706
+    phone: (301) 306-1006
+    email: pastor@trcopc.org
+    website: https://trcopc.org/
+    status: active
+    source: kml_import
+  - id: opc-trinity-presbyterian-church-medford-or
+    name: Trinity Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 100 Windsor Ave. Medford OR 97504
+    mailing_address: 100 Windsor Ave. Medford OR 97504
+    phone: (541) 772-3655
+    email: contact@topcmedford.org
+    website: https://topcmedford.org/
+    status: active
+    source: kml_import
+  - id: opc-trinity-presbyterian-church-petaluma-ca
+    name: Trinity Presbyterian Church
+    denomination: OPC
+    presbytery: Northern California & Nevada
+    worship_address: 1445 Technology Lane Unit A1 Petaluma CA 94954
+    mailing_address: 1445 Technology Lane Unit A1 Petaluma CA 94954
+    phone: (415) 897-3410
+    email: info@trinitynorthbay.org
+    website: https://www.trinitynorthbay.org/
+    status: active
+    source: kml_import
+  - id: opc-trinity-presbyterian-church-san-clemente-ca
+    name: Trinity Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 26462 Via Sacramento Capistrano Beach CA 92624
+    mailing_address: P.O. Box 4384 San Clemente CA 92674
+    phone: (949) 421-9725
+    email: moersch.1@opc.org
+    website: https://tpresbyterian.org/
+    status: active
+    source: kml_import
+  - id: opc-trinity-presbyterian-waco-tx
+    name: Trinity Presbyterian
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 4600 Sanger Ave. Waco TX 76710
+    mailing_address: 208 Hewitt Dr. Suite 103-169 Waco TX 76712
+    phone: (254) 374-0774
+    email: info@trinitywaco.org
+    website: https://trinitywaco.org/
+    status: active
+    source: kml_import
+  - id: opc-tyler-orthodox-presbyterian-church-tyler-tx
+    name: Tyler Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 4554 Farm to Market 2813 Tyler TX 75762
+    mailing_address: P.O. Box 131573 Tyler TX 75713
+    phone: (903) 839-3535
+    email: ryansheaton@gmail.com
+    website: http://www.tyleropc.org/index.php
+    status: active
+    source: kml_import
+  - id: opc-west-creek-presbyterian-church-short-pump-va
+    name: West Creek Presbyterian Church
+    denomination: OPC
+    presbytery: Southeast
+    worship_address: 3300 Church Rd. Richmond VA 23233
+    mailing_address: 4883 Southard Ln. Mechanicsville VA 23116
+    phone: (804) 337-6468
+    email: westcreekopc@gmail.com
+    website: https://www.westcreekopc.org/
+    status: active
+    source: kml_import
+  - id: opc-westchester-orthodox-presbyterian-church-mount-vernon-ny
+    name: Westchester Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Connecticut and Southern New York
+    worship_address: 56 S. Sidney Ave. Mount Vernon NY 10550
+    mailing_address: 17 Cole Ter. New Rochelle NY 10801
+    phone: (914) 664-5858
+    email: oliveria.1@opc.org
+    status: active
+    source: kml_import
+  - id: opc-westminster-orthodox-presbyterian-church-bartlesville-ok
+    name: Westminster Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southwest
+    worship_address: 1001 SE Adams Blvd. Bartlesville OK 74003
+    mailing_address: 1001 SE Adams Blvd. Bartlesville OK 74003
+    phone: (918) 336-7410
+    email: veld.1@opc.org
+    website: https://westminsteropc.com/
+    status: active
+    source: kml_import
+  - id: opc-westminster-orthodox-presbyterian-church-hamden-ct
+    name: Westminster Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Connecticut and Southern New York
+    worship_address: 565 Shepard Ave. Hamden CT 6514
+    mailing_address: 565 Shepard Ave. Hamden CT 6514
+    phone: (203) 288-8161
+    email: holst.1@opc.org
+    website: https://westminsterhamden.org/
+    status: active
+    source: kml_import
+  - id: opc-westminster-orthodox-presbyterian-church-hamill-sd
+    name: Westminster Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 32422 E St. Hamill SD 57534
+    mailing_address: 32422 E St. Hamill SD 57534
+    phone: (605) 842-2543
+    status: active
+    source: kml_import
+  - id: opc-westminster-orthodox-presbyterian-church-hollidaysburg-pa
+    name: Westminster Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Central Pennsylvania
+    worship_address: 1401 Frankstown Rd. Hollidaysburg PA 16648
+    mailing_address: P.O. Box 104 Hollidaysburg PA 16648
+    phone: (814) 944-8642
+    email: mullinix.1@opc.org
+    website: https://hollidaysburgopc.org/
+    status: active
+    source: kml_import
+  - id: opc-westminster-orthodox-presbyterian-church-westminster-ca
+    name: Westminster Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 10101 Cunningham Ave Westminster CA 92683
+    mailing_address: 10101 Cunningham Ave Westminster CA 92683
+    phone: (714) 531-9950
+    email: westminsteropc@wopc.net
+    website: https://www.wopc.net/
+    status: active
+    source: kml_import
+  - id: opc-westminster-presbyterian-church-corvallis-or
+    name: Westminster Presbyterian Church
+    denomination: OPC
+    presbytery: Northwest
+    worship_address: 865 NE Harman Ln Corvallis OR 97330
+    mailing_address: P.O. Box 2188 Corvallis OR 97339
+    phone: (541) 753-4504
+    email: williams.1@opc.org
+    website: https://wpcorvallis.org/
+    status: active
+    source: kml_import
+  - id: opc-westminster-presbyterian-church-countryside-il
+    name: Westminster Presbyterian Church
+    denomination: OPC
+    presbytery: Midwest
+    worship_address: 6455 Joliet Rd. Countryside IL 60525
+    mailing_address: P.O. Box 667 La Grange IL 60525
+    phone: (708) 784-9601
+    email: info@westminsteropc.org
+    website: https://www.westminsteropc.org/
+    status: active
+    source: kml_import
+  - id: opc-wilmington-reformed-church-wilmington-oh
+    name: Wilmington Reformed Church
+    denomination: OPC
+    presbytery: Ohio
+    worship_address: 550 Virginia Cir. Wilmington OH 45177
+    mailing_address: 550 Virginia Cir. Wilmington OH 45177
+    phone: (937) 716-6095
+    email: peppobrm@gmail.com
+    website: https://www.wilmingtonreformed.org/
+    status: active
+    source: kml_import
+  - id: opc-windsor-reformed-fellowship-windsor-va
+    name: Windsor Reformed Fellowship
+    denomination: OPC
+    presbytery: Southeast
+    email: hovendouglas@gmail.com
+    status: active
+    source: kml_import
+  - id: opc-winner-orthodox-presbyterian-church-winner-sd
+    name: Winner Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Dakotas
+    worship_address: 505 Lincoln St. Winner SD 57580
+    mailing_address: 505 Lincoln St. Winner SD 57580
+    phone: (605) 840-0963
+    email: barnes.1@opc.org
+    status: active
+    source: kml_import
+  - id: opc-wolf-river-presbyterian-church-collierville-tn
+    name: Wolf River Presbyterian Church
+    denomination: OPC
+    presbytery: South
+    worship_address: 261 Collierville Arlington Rd. Collierville TN 38017
+    mailing_address: 3910 Johnson Dr. Rossville TN 38066
+    phone: (901) 853-5556
+    email: wolfriverchurch@gmail.com
+    website: https://www.wolfriverchurch.org/
+    status: active
+    source: kml_import
+  - id: opc-word-of-life-church-columbia-md
+    name: Word of Life Church
+    denomination: OPC
+    presbytery: Mid-Atlantic
+    worship_address: 6414 Allview Dr. Columbia MD 21046
+    mailing_address: 6414 Allview Dr. Columbia MD 21046
+    email: vossian1@hotmail.com
+    website: https://www.wordoflifemd.com/
+    status: active
+    source: kml_import
+  - id: opc-yuma-orthodox-presbyterian-church-yuma-az
+    name: Yuma Orthodox Presbyterian Church
+    denomination: OPC
+    presbytery: Southern California
+    worship_address: 598 S. 7th Ave. Yuma AZ 85364
+    mailing_address: 598 S. 7th Ave. Yuma AZ 85364
+    phone: (928) 446-0883
+    email: yumaopc@outlook.com
+    website: https://www.yumaopc.com/
+    status: active
+    source: kml_import

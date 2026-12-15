@@ -1,0 +1,5 @@
+# ERQ congregations (0 total)
+# Missing from legacy KML export. Run `npm --prefix tools run sync -- ERQ` to populate from official directory.
+
+denomination: ERQ
+churches: []

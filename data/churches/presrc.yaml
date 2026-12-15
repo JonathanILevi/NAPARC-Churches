@@ -1,0 +1,73 @@
+# PresRC congregations (8 total)
+
+denomination: PresRC
+churches:
+  - id: presrc-chesley-presbyterian-reformed-church-chesley-on
+    name: Chesley Presbyterian Reformed Church
+    denomination: PresRC
+    worship_address: 135 1st Ave S. Chesley ON N0G 1L0
+    mailing_address: P.O. Box 538 Chesley ON N0G 1L0
+    phone: (519) 363-5278
+    email: ddgebbie@gmail.com
+    website: https://www.facebook.com/ChesleyPRC/
+    status: active
+    source: kml_import
+  - id: presrc-covenant-reformed-church-jasper-in
+    name: Covenant Reformed Church
+    denomination: PresRC
+    worship_address: 1330 3rd Ave. Jasper IN 47546
+    mailing_address: 1330 3rd Ave. Jasper IN 47546
+    phone: (812) 670-9930
+    email: bfreeman@presbyterianreformed.org
+    status: active
+    source: kml_import
+  - id: presrc-presbyterian-refored-church-of-north-carolina-elkin-nc
+    name: Presbyterian Refored Church of North Carolina
+    denomination: PresRC
+    worship_address: 628 CC Camp Rd / 268 Bypass Elkin NC 28621
+    mailing_address: 628 CC Camp Rd / 268 Bypass Elkin NC 28621
+    phone: (336) 941-1703
+    email: jgeorge@provicenceindustrial.com
+    website: https://www.facebook.com/prcofnc/
+    status: active
+    source: kml_import
+  - id: presrc-presbyterian-reformed-church-of-corbin-city-tuckahoe-nj
+    name: Presbyterian Reformed Church of Corbin City
+    denomination: PresRC
+    worship_address: 1870 Route 50 Tuckahoe NJ 0 8270
+    mailing_address: 1870 Route 50 Tuckahoe NJ 0 8270
+    phone: (609) 827-4939
+    email: prcofcorbincity@gmail.com
+    website: https://www.facebook.com/PRCOFCCNJ/
+    status: active
+    source: kml_import
+  - id: presrc-presbyterian-reformed-church-of-rhode-island-east-greenwich-ri
+    name: Presbyterian Reformed Church of Rhode Island
+    denomination: PresRC
+    worship_address: 1340 S County Trl East Greenwich RI 0 2818
+    phone: (401) 528-7613
+    email: info@prcofri.com
+    website: https://prcofri.com/
+    status: active
+    source: kml_import
+  - id: presrc-stockton-presbyterian-reformed-church-stockton-on-tees-uk
+    name: Stockton Presbyterian Reformed Church
+    denomination: PresRC
+    worship_address: Frederick St. Stockton-on-Tees UK TS18 2BF
+    mailing_address: Frederick St. Stockton-on-Tees UK TS18 2BF
+    status: active
+    source: kml_import
+  - id: presrc-trinity-presbyterian-reformed-church-johnston-ia
+    name: Trinity Presbyterian Reformed Church
+    denomination: PresRC
+    worship_address: 6401 Merle Hay Rd. Johnston IA 50131
+    phone: (515) 259-1846
+    email: trinity@presbyterianreformed.org
+    website: https://www.facebook.com/profile.php?id=100081572004387
+    status: active
+    source: kml_import
+  - id: presrc-unnamed-church
+    name: Unnamed Church
+    denomination: PresRC
+    status: active
+    source: kml_import

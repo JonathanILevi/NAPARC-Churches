@@ -1,0 +1,1861 @@
+# ARPC congregations (180 total)
+
+denomination: ARPC
+churches:
+  - id: arpc-adams-farm-community-church-jamestown-nc
+    name: Adams Farm Community Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 5113 Mackay Rd. Jamestown NC 27282
+    mailing_address: 5113 Mackay Rd. Jamestown NC 27282
+    phone: (336) 292-4565
+    email: afcc@triad.rr.com
+    website: https://adamsfarmchurch.com/
+    status: active
+    source: kml_import
+  - id: arpc-all-nations-mission-church-of-new-york-little-neck-ny
+    name: All Nations Mission Church of New York
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 40-41 235th St. Little Neck NY 11363
+    mailing_address: 40-41 235th St. Little Neck NY 11363
+    phone: (917) 254-5304
+    email: bongkyunbanganmc@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-ambassador-presbyterian-church-apex-nc
+    name: Ambassador Presbyterian Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 1010 Schieffelin Rd. Apex NC 27502
+    mailing_address: 1010 Schieffelin Rd. Apex NC 27502
+    phone: (919) 249-0230
+    email: apcoffice@ambassadorpres.org
+    website: https://www.ambassadorpres.org/
+    status: active
+    source: kml_import
+  - id: arpc-arsenal-hill-presbyterian-church-columbia-sc
+    name: Arsenal Hill Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 1103 Laurel St. Columbia SC 29201
+    mailing_address: 1103 Laurel St. Columbia SC 29201
+    phone: (803) 765-0100
+    email: church@arsenalhill.org
+    website: https://arsenalhill.org/
+    status: active
+    source: kml_import
+  - id: arpc-back-creek-church-charlotte-nc
+    name: Back Creek Church
+    denomination: ARPC
+    presbytery: First
+    worship_address: 1821 Back Creek Church Rd. Charlotte NC 28213
+    mailing_address: 1821 Back Creek Church Rd. Charlotte NC 28213
+    phone: (704) 549-0922
+    email: paula@backcreekchurch.org
+    website: https://www.backcreekchurch.org/
+    status: active
+    source: kml_import
+  - id: arpc-ballston-center-church-ballston-spa-ny
+    name: Ballston Center Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 58 Charlton Rd. Ballston Spa NY 12020
+    mailing_address: 58 Charlton Rd. Ballston Spa NY 12020
+    phone: (518) 885-7312
+    email: bcoffice@nycap.rr.com
+    website: https://www.ballstoncenterchurch.org/
+    status: active
+    source: kml_import
+  - id: arpc-batrow-associate-reformed-presbyerian-church-bartow-fl
+    name: Batrow Associate Reformed Presbyerian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 205 E Stanford St. Bartow FL 33830
+    mailing_address: 205 E Stanford St. Bartow FL 33830
+    phone: (863) 533-3366
+    email: info@bartownarp.org
+    website: https://www.bartowarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-beautiful-disciples-church-of-new-york-251-11-northern-blvd-douglaston-ny-1
+    name: Beautiful Disciples Church of New York
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 251-11 Northern Blvd Douglaston NY 11362
+    mailing_address: 251-11 Northern Blvd Douglaston NY 11362
+    phone: (646) 981-8434
+    email: suu1109@hanmail.net
+    status: active
+    source: kml_import
+  - id: arpc-bethany-associate-reformed-presbyterian-church-guntown-ms
+    name: Bethany Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 488 County Rd. 833 Guntown MS 38849
+    mailing_address: 488 County Rd. 833 Guntown MS 38849
+    email: otfrazier@hotmail.com
+    status: active
+    source: kml_import
+  - id: arpc-bethel-associate-reformed-presbyterian-church-los-angeles-ca
+    name: Bethel Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 3421 W 8th St. Ste 3 Los Angeles CA 90005
+    mailing_address: 3421 W 8th St. Ste 3 Los Angeles CA 90005
+    email: kebch@hanmail.net
+    status: active
+    source: kml_import
+  - id: arpc-bethel-associate-reformed-presbyterian-church-oak-hill-al
+    name: Bethel Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    mailing_address: P.O. Box 170 Oak Hill AL 36766
+    status: active
+    source: kml_import
+  - id: arpc-bethel-associate-reformed-presbyterian-church-winnsboro-sc
+    name: Bethel Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 101 North Zion St. Winnsboro SC 29108
+    mailing_address: 101 North Zion St. Winnsboro SC 29108
+    phone: (803) 635-4065
+    email: bethelarp@truvista.net
+    website: http://www.bethelarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-bethel-korean-presbyterian-church-fayetteville-nc
+    name: Bethel Korean Presbyterian Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 901 Bunce Rd. Fayetteville NC 28314
+    mailing_address: 901 Bunce Rd. Fayetteville NC 28314
+    phone: (910) 916-9700
+    email: bethelkrchurch@gmail.com
+    website: http://www.bethelkrchurch.org/
+    status: active
+    source: kml_import
+  - id: arpc-brighton-associate-reformed-presbyterian-church-brighton-tn
+    name: Brighton Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 81 Church Ave. Brighton TN 38011
+    mailing_address: 81 Church Ave. Brighton TN 38011
+    phone: (901) 476-7233
+    website: http://www.brightonarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-broad-creek-associate-reformed-presbyterian-church-natural-bridge-va
+    name: Broad Creek Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: 1510 Broad Creek Church Rd. Natural Bridge VA 24578
+    mailing_address: 1510 Broad Creek Church Rd. Natural Bridge VA 24578
+    status: active
+    source: kml_import
+  - id: arpc-calhoun-presbyterian-church-calhoun-la
+    name: Calhoun Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 156 Hwy 80 E Calhoun LA 71225
+    mailing_address: 156 Hwy 80 E Calhoun LA 71225
+    phone: (318) 644-0005
+    website: https://calhounpres.org/index.html
+    status: active
+    source: kml_import
+  - id: arpc-camden-associate-reformed-presbyterian-church-camden-al
+    name: Camden Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    worship_address: 209 Broad St. Camden AL 36726
+    mailing_address: 209 Broad St. Camden AL 36726
+    status: active
+    source: kml_import
+  - id: arpc-cannon-s-creek-prosperity-associate-reformed-presbyterian-church-newberry-s
+    name: Cannon's Creek-Prosperity Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 14395 C R Koon Hwy Newberry SC 29108
+    mailing_address: 14395 C R Koon Hwy Newberry SC 29108
+    phone: (803) 276-1961
+    email: info@ccparpchurch.com
+    website: https://www.ccparpchurch.com/index.php
+    status: active
+    source: kml_import
+  - id: arpc-cayce-presbyterian-church-cayce-sc
+    name: Cayce Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 1600 Summerland Dr. Cayce SC 29003
+    mailing_address: 1600 Summerland Dr. Cayce SC 29003
+    phone: (803) 794-0145
+    email: office@caycepres.org
+    website: https://caycepres.org/
+    status: active
+    source: kml_import
+  - id: arpc-centennial-associate-reformed-presbyterian-church-columbia-sc
+    name: Centennial Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 1413 Laurel St. Columbia SC 29201
+    mailing_address: 1413 Laurel St. Columbia SC 29201
+    phone: (803) 765-0368
+    email: info@centennialarp.org
+    website: https://www.centennialarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-chapel-by-the-sea-melbourne-beach-fl
+    name: Chapel by the Sea
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 8240 S Hwy A1A Melbourne Beach FL 32951
+    mailing_address: 8240 S Hwy A1A Melbourne Beach FL 32951
+    phone: (321) 724-8721
+    email: chapelbythesea@bellsouth.net
+    website: https://chapelbytheseaarp.com/
+    status: active
+    source: kml_import
+  - id: arpc-chester-associate-reformed-presbyterian-church-chester-sc
+    name: Chester Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 159 Main St. Chester SC 29706
+    mailing_address: P.O. Box 174 Chester SC 29706
+    phone: (803) 385-2228
+    email: chesterarp@truvist.net
+    website: http://www.chesterarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-christ-covenant-church-greensboro-nc
+    name: Christ Covenant Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 811 Jefferson Rd. Greensboro NC 27410
+    mailing_address: 811 Jefferson Rd. Greensboro NC 27410
+    phone: (336) 252-3599
+    email: info@christcovenant.church
+    website: https://www.christcovenant.church/
+    status: active
+    source: kml_import
+  - id: arpc-christ-presbyterian-church-bradenton-fl
+    name: Christ Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 515 Upper Manatee River Rd. Bradenton FL 34212
+    mailing_address: 515 Upper Manatee River Rd. Bradenton FL 34212
+    phone: (941) 748-3363
+    email: connect@emphasisonchrist.org
+    website: https://www.emphasisonchrist.org/
+    status: active
+    source: kml_import
+  - id: arpc-christ-presbyterian-church-glenside-pa
+    name: Christ Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 608 Twickenham Road Glenside PA 19038
+    mailing_address: 608 Twickenham Rd. Glenside PA 19038
+    email: iduguid@wts.edu
+    status: active
+    source: kml_import
+  - id: arpc-christ-presbyterian-church-grove-city-pa
+    name: Christ Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 111 Mill St. Grove City PA 16127
+    mailing_address: P.O. Box 573 Grove City PA 16127
+    email: christgrovecity@gmail.com
+    website: http://christgrovecity.org/
+    status: active
+    source: kml_import
+  - id: arpc-church-of-the-atonement-silver-sping-md
+    name: Church of the Atonement
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 10613 Georgia Ave Silver Spring MD 20902
+    mailing_address: 10613 Georgia Ave Silver Spring MD 20902
+    phone: (301) 649-4131
+    email: info@atonementlife.org
+    website: https://www.atonementlife.org/
+    status: active
+    source: kml_import
+  - id: arpc-church-of-the-harvest-lanexa-va
+    name: Church of the Harvest
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: 4480 N Waterside Dr. Lanexa VA 23089
+    mailing_address: 4480 N Waterside Dr. Lanexa VA 23089
+    phone: (804) 814-2411
+    email: kwbush55@gmail.com
+    website: https://churchoftheharvestarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-city-church-of-greensboro-greensboro-nc
+    name: City Church of Greensboro
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 310 S Greene St. Greensboro NC 27410
+    mailing_address: 310 S Greene St. Greensboro NC 27410
+    phone: (336) 772-6978
+    email: citychurch@triad.rr.com
+    status: active
+    source: kml_import
+  - id: arpc-coddle-creek-associate-presbyterian-church-mooresville-nc
+    name: Coddle Creek Associate Presbyterian Church
+    denomination: ARPC
+    presbytery: First
+    worship_address: 2297 Coddle Creek Hwy Mooresville NC 28115
+    mailing_address: 2297 Coddle Creek Hwy Mooresville NC 28115
+    phone: (704) 663-1020
+    email: info@coddlecreekarp.org
+    website: https://coddlecreekarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-concord-associate-reformed-presbyterian-church-concord-nc
+    name: Concord Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: First
+    worship_address: 177 Union St N Concord NC 28025
+    mailing_address: 177 Union St N Concord NC 28025
+    phone: (704) 786-4011
+    email: office@concordarp.org
+    website: https://concordarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-covenant-church-burbank-ca
+    name: Covenant Church
+    denomination: ARPC
+    presbytery: Catawba
+    mailing_address: 160 S. Victory Blvd. Burbank CA 91502
+    phone: (818) 237-4251
+    email: brooks@covenantburbank.com
+    website: https://www.covenantburbank.com/
+    status: active
+    source: kml_import
+  - id: arpc-covenant-fellowship-associate-reformed-presbyterian-church-greensboro-nc
+    name: Covenant Fellowship Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 1807 Brassfield Rd. Greensboro NC 27410
+    mailing_address: 1807 Brassfield Rd. Greensboro NC 27410
+    phone: (336) 312-7307
+    email: ngsb7733@yahoo.com
+    status: active
+    source: kml_import
+  - id: arpc-covenant-of-grace-presbyterian-church-winston-salem-nc
+    name: Covenant of Grace Presbyterian Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 508 Harvey St. Winston-Salem NC 27103
+    mailing_address: 508 Harvey St. Winston-Salem NC 27103
+    phone: (336) 986-9655
+    email: pastor@cgpc@gmail.com
+    website: https://covenantofgracews.org/
+    status: active
+    source: kml_import
+  - id: arpc-covenant-reformed-presbyterian-church-halifax-ns
+    name: Covenant Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Canadian
+    worship_address: 2063 Parker St. Halifax NS B3K 4T6
+    phone: (902) 876-1817
+    email: covenant@eastlink.ca
+    website: https://www.crpchalifax.ca/
+    status: active
+    source: kml_import
+  - id: arpc-covenanters-presbyterian-church-cambridge-ns
+    name: Covenanters Presbyterian Church
+    denomination: ARPC
+    presbytery: Canadian
+    worship_address: 6185 Hwy 1 Cambridge NS B0P 1G0
+    mailing_address: 6185 Hwy 1 Cambridge NS B0P 1G0
+    phone: (902) 681-0734
+    email: covenantersarpchurch@gmail.com
+    website: https://www.covenanters.ca/
+    status: active
+    source: kml_import
+  - id: arpc-crossing-community-church-columbia-sc
+    name: Crossing Community Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 2831 Clemson Rd. Columbia SC 29229
+    mailing_address: 2831 Clemson Rd. Columbia SC 29229
+    phone: (803) 335-3693
+    email: admin@crossingcommunity.org
+    website: https://www.crossingscommunity.org/
+    status: active
+    source: kml_import
+  - id: arpc-ebenezer-associated-presbyterian-church-blue-mountain-ms
+    name: Ebenezer Associated Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 601 Tippah Co Rd. 713 Blue Mountain MS 38610
+    mailing_address: 601 Tippah Co Rd. 713 Blue Mountain MS 38610
+    email: mbdees@hotmail.com
+    status: active
+    source: kml_import
+  - id: arpc-ebenezer-associated-presbyterian-church-lexington-va
+    name: Ebenezer Associated Presbyterian Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: US 60 W 788 Ebenezer Cir Lexington VA 24450
+    mailing_address: US 60 W 788 Ebenezer Cir Lexington VA 24450
+    phone: (540) 463-4894
+    status: active
+    source: kml_import
+  - id: arpc-ebenezer-associated-presbyterian-church-louisville-ga
+    name: Ebenezer Associated Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 8788 North US Hwy 1 Louisville GA 30434
+    mailing_address: 8788 North US Hwy 1 Louisville GA 30434
+    status: active
+    source: kml_import
+  - id: arpc-edgemont-presbyterian-church-covington-va
+    name: Edgemont Presbyterian Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: 2306 S Church Ave Covington VA 24426
+    mailing_address: 2306 S Church Ave Covington VA 24426
+    phone: (540) 965-3916
+    email: edgemont@lumos.net
+    status: active
+    source: kml_import
+  - id: arpc-ellisville-presbyterian-church-ellisville-ms
+    name: Ellisville Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 201 East Ivy St. Ellisville MS 39437
+    mailing_address: 201 East Ivy St. Ellisville MS 39437
+    status: active
+    source: kml_import
+  - id: arpc-elsberry-associate-presbyterian-church-elsberry-mo
+    name: Elsberry Associate Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 302 N 5th St Elsberry MO 63343
+    mailing_address: 302 N 5th St Elsberry MO 63343
+    phone: (573) 898-5655
+    email: okete12000@sbcglobal.net
+    status: active
+    source: kml_import
+  - id: arpc-fairlea-associate-reformed-presbyterian-church-ronceverte-wv
+    name: Fairlea Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: 228 Seneca Trl. Ronceverte WV 24970
+    mailing_address: 228 Seneca Trl. Ronceverte WV 24970
+    phone: (304) 645-1988
+    email: fairleapreschurch@gmail.com
+    website: https://arpchurchfairlea.wordpress.com/
+    status: active
+    source: kml_import
+  - id: arpc-fairmount-presbyterian-church-sewickley-pa
+    name: Fairmount Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 2535 Fairmount Church Rd. Sewickley PA 15143
+    mailing_address: 2535 Fairmount Church Rd. Sewickley PA 15143
+    phone: (412) 874-6784
+    email: fairmountarpc@gmail.com
+    website: https://www.fairmountarpchurch.com/
+    status: active
+    source: kml_import
+  - id: arpc-faith-associate-presbyterian-church-austell-ga
+    name: Faith Associate Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 4850 Sweetwater Valley Rd. Austell GA 30106
+    mailing_address: 4850 Sweetwater Valley Rd. Austell GA 30106
+    phone: (770) 944-8108
+    status: active
+    source: kml_import
+  - id: arpc-faith-associate-presbyterian-church-sumter-sc
+    name: Faith Associate Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 65 Lynam Rd. Sumter SC 29154
+    mailing_address: 65 Lynam Rd. Sumter SC 29154
+    phone: (803) 775-6686
+    email: scottwilsonmoore@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-faith-fellowship-associate-reformed-presbyterian-church-cypress-tx
+    name: Faith Fellowship Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 11738 Grant Rd. Cypress TX 77429
+    mailing_address: 11738 Grant Rd. Cypress TX 77429
+    phone: (832) 559-3957
+    email: office@ffarpc.org
+    website: https://www.ffarpc.org/
+    status: active
+    source: kml_import
+  - id: arpc-faith-presbyterian-church-dickson-city-pa
+    name: Faith Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 106 Lincoln St. Dickson City PA 18519
+    phone: (570) 842-9653
+    email: jadj42@gmail.com
+    website: http://faithreformation.org/
+    status: active
+    source: kml_import
+  - id: arpc-faith-presbyterian-church-leakesville-ms
+    name: Faith Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 1300 Mississippi St. Leakesville MS 39451
+    mailing_address: P.O. Box 514 Leakesville MS 69451
+    phone: (601) 394-2170
+    email: dmstorment@tds.net
+    website: https://www.faithpresbyterianchurchms.com/
+    status: active
+    source: kml_import
+  - id: arpc-faith-presbyterian-church-merritt-island-fl
+    name: Faith Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 1900 S. Tropical Trail Merritt Island FL 32952
+    mailing_address: 1900 S. Tropical Trail Merritt Island FL 32952
+    phone: (321) 452-1715
+    email: badams@faithpresbyterianarp.org
+    website: https://faithpresarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-faith-presbyterian-church-of-olney-olney-md
+    name: Faith Presbyterian Church of Olney
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 17309 Old Baltimore Rd. Olney MD 20832
+    mailing_address: 17309 Old Baltimore Rd. Olney MD 20832
+    phone: (301) 774-1657
+    email: faith-pastor@verizon.net
+    website: https://www.faith-olney.org/
+    status: active
+    source: kml_import
+  - id: arpc-faith-presbyterian-church-oxford-fl
+    name: Faith Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 3984 County Road 214 Oxford FL 34484
+    mailing_address: 3984 County Road 214 Oxford FL 34484
+    phone: (352) 748-0874
+    email: faithchurcharpoxford@gmail.com
+    website: https://www.faithchurcharp.com/
+    status: active
+    source: kml_import
+  - id: arpc-faith-presbyterian-church-tillsonburg-on
+    name: Faith Presbyterian Church
+    denomination: ARPC
+    presbytery: Canadian
+    worship_address: 101 Bidwell St. Tillsonburg ON N4G 3V1
+    mailing_address: 101 Bidwell St. Tillsonburg ON N4G 3V1
+    phone: (519) 544-1560
+    email: pastor@faitharpchurch.org
+    website: https://www.faitharpchurch.org/
+    status: active
+    source: kml_import
+  - id: arpc-faithful-city-church-st-cloud-mn
+    name: Faithful City Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 340 5th Ave. S St. Cloud MN 56301
+    mailing_address: P.O. Box 655 St. Cloud MN 56302
+    phone: (863) 458-6727
+    email: questions@faithfulcity.church
+    website: https://faithfulcity.church/
+    status: active
+    source: kml_import
+  - id: arpc-fayetteville-associate-reformed-presbyterian-church-fayetteville-tn
+    name: Fayetteville Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    worship_address: 1720 Huntsville Hwy Fayetteville TN 37334
+    mailing_address: 1720 Huntsville Hwy Fayetteville TN 37334
+    phone: (931) 433-5205
+    email: fayarp@gmail.com
+    website: https://fayettevillearp.org/
+    status: active
+    source: kml_import
+  - id: arpc-first-associate-reformed-presbyterian-church-burlington-nc
+    name: First Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 2250 Saddle Club Rd. Burlington NC 27215
+    mailing_address: 2250 Saddle Club Rd. Burlington NC 27215
+    phone: (336) 584-6929
+    email: pastor@firstarpburlington.org
+    website: https://www.firstarpburlington.org/
+    status: active
+    source: kml_import
+  - id: arpc-first-presbyterian-church-avon-park-fl
+    name: First Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 206 E. Lagrande St. Avon Park FL 33825
+    mailing_address: 206 E. Lagrande St. Avon Park FL 33825
+    phone: (863) 453-3242
+    email: arpchurch@embarqmail.com
+    website: http://www.avonparkfirstpresbyterianchurch.com/home.html
+    status: active
+    source: kml_import
+  - id: arpc-first-presbyterian-church-frostproof-fl
+    name: First Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 101 N Palm Ave. Frostproof FL 33843
+    mailing_address: P.O. Box 126 Frostproof FL 33842
+    phone: (863) 635-3955
+    email: church@firstarp.cpm
+    website: http://www.1stpresfrostproof.com/home
+    status: active
+    source: kml_import
+  - id: arpc-first-presbyterian-church-lake-clacid-fl
+    name: First Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 118 N. Oak Ave. Lake Placid FL 33852
+    mailing_address: 118 N. Oak Ave. Lake Placid FL 33852
+    phone: (863) 465-2742
+    email: info@fpclp.org
+    website: https://www.fpclp.com/
+    status: active
+    source: kml_import
+  - id: arpc-first-presbyterian-church-lake-wales-lake-wales-fl
+    name: First Presbyterian Church Lake Wales
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 16 N 3rd St. Lake Wales FL 33853
+    mailing_address: 16 N 3rd St. Lake Wales FL 33853
+    phone: (863) 676-0711
+    website: http://www.fpclw.org/
+    status: active
+    source: kml_import
+  - id: arpc-first-presbyterian-church-sebring-fl
+    name: First Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 319 Poinsettia Ave. Sebring FL 33870
+    mailing_address: 319 Poinsettia Ave. Sebring FL 33870
+    status: active
+    source: kml_import
+  - id: arpc-first-presbyterian-columbia-columbia-sc
+    name: First Presbyterian Columbia
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 1324 Marion St. Columbia SC 29201
+    mailing_address: 1324 Marion St. Columbia SC 29201
+    phone: (803) 799-9062
+    email: info@firstprescolumbia.org
+    website: https://www.firstprescolumbia.org/
+    status: active
+    source: kml_import
+  - id: arpc-flock-presbyterian-church-whitestone-ny
+    name: Flock Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 12-48 150th St. Whitestone NY 11357
+    mailing_address: 12-48 150th St. Whitestone NY 11357
+    phone: (718) 747-3866
+    email: flockch@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-french-camp-associate-reformed-presbyterian-church-french-camp-ms
+    name: French Camp Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 323 School St. French Camp MS 39745
+    mailing_address: 323 School St. French Camp MS 39745
+    phone: (662) 816-9419
+    email: info@fcarp.org
+    website: https://www.fcarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-global-vision-associate-reformed-prebyterian-church-flushing-ny
+    name: Global Vision Associate Reformed Prebyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 169-05 Northern Blvd Flushing NY 11358
+    mailing_address: 169-05 Northern Blvd Flushing NY 11358
+    phone: (718) 461-1743
+    email: peterlee@missionglobal.org
+    status: active
+    source: kml_import
+  - id: arpc-good-news-presbyterian-church-frederick-md
+    name: Good News Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 6321 Lambert Dr. Frederick MD 21703
+    mailing_address: P.O. Box 1051 Frederick MD 21702
+    phone: (301) 473-7070
+    email: pastor@goodnewspres.org
+    website: https://www.goodnewspres.org/
+    status: active
+    source: kml_import
+  - id: arpc-grace-associate-reformed-presbyterian-church-winter-springs-fl
+    name: Grace Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 1111 Tuskawilla Rd. Winder Springs FL 32708
+    mailing_address: 1111 Tuskawilla Rd. Winder Springs FL 32708
+    phone: (407) 699-1424
+    email: gracearpresby@gmail.com
+    website: https://www.gracearp.org/
+    status: active
+    source: kml_import
+  - id: arpc-grace-community-associate-reformed-presbyterian-church-black-creek-nc
+    name: Grace Community Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 5547 Woodbridge Rd Black Creek NC 27813
+    mailing_address: 5547 Woodbridge Rd. Black Creek NC 27813
+    phone: (252) 239-8505
+    email: gracecommunityarp@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-grace-hill-church-hillsborough-nc
+    name: Grace Hill Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 515 Meadowlands Dr. Sutie 500 Hillsborough NC 27278
+    mailing_address: 515 Meadowlands Dr. Sutie 500 Hillsborough NC 27278
+    phone: (919) 593-2169
+    email: office@gracehillnc.org
+    website: https://www.gracehillnc.org/
+    status: active
+    source: kml_import
+  - id: arpc-grace-presbyterian-church-woodstock-on
+    name: Grace Presbyterian Church
+    denomination: ARPC
+    presbytery: Canadian
+    worship_address: 15 Vansittat Ave. Woodstock ON N4S 6E1
+    mailing_address: 15 Vansittat Ave. Woodstock ON N4S 6E1
+    phone: (519) 421-1249
+    email: office.gracearp@gmail.com
+    website: http://www.gracepresbyterian.ca/
+    status: active
+    source: kml_import
+  - id: arpc-grace-presbyterian-elgin-sc
+    name: Grace Presbyterian
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 445 Spears Creek Church Rd. Elgin SC 29045
+    mailing_address: 445 Spears Creek Church Rd. Elgin SC 29045
+    phone: (803) 741-5186
+    email: info@gracepresarp.org
+    website: https://www.gracepresarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-grace-reformed-clayton-nc
+    name: Grace Reformed
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 2585 Little Creek Church Rd. Clayton NC 27520
+    mailing_address: P.O. Box 1001 Clayton NC 27528
+    phone: (919) 550-0739
+    email: jane@gracereformed.church
+    website: https://www.gracereformed.church/
+    status: active
+    source: kml_import
+  - id: arpc-graceview-presbyterian-church-southaven-ms
+    name: Graceview Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 7660 Swinnea Rd. Southaven MS 38671
+    mailing_address: 7660 Swinnea Rd. Southaven MS 38671
+    phone: (662) 349-0133
+    email: graceviewpres@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-great-commission-bible-church-jamaica-ny
+    name: Great Commission Bible Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 80-22 164th St. Jamaica NY 11432
+    mailing_address: 80-22 164th St. Jamaica NY 11432
+    phone: (718) 380-0100
+    email: contact@gcbcny.org
+    website: https://www.gcbcny.org/
+    status: active
+    source: kml_import
+  - id: arpc-gum-tree-presyterian-church-tupelo-ms
+    name: Gum Tree Presyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 1011 S Thomas St. Tupelo MS 38801
+    mailing_address: P.O. Box 2762 Tupelo MS 38803
+    email: cacovington@att.net
+    website: https://www.gumtreepres.com/
+    status: active
+    source: kml_import
+  - id: arpc-hanmaum-associate-reformed-presbyterian-church-madison-al
+    name: Hanmaum Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    worship_address: 770 Nance Rd. Madison AL 35757
+    mailing_address: 770 Nance Rd. Madison AL 35757
+    status: active
+    source: kml_import
+  - id: arpc-helena-presbyterian-church-moss-point-ms
+    name: Helena Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 10401 Saracennia Rd. Moss Point MS 39562
+    mailing_address: 10401 Saracennia Rd. Moss Point MS 39562
+    website: https://www.facebook.com/profile.php?id=100068386854556
+    status: active
+    source: kml_import
+  - id: arpc-heritage-associate-reformed-presbyterian-church-springfield-mo
+    name: Heritage Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 4806 E. Farm Rd 136 Springfield MO 65809
+    mailing_address: P.O. Box 74733 Springfield MO 65808
+    email: pastorbltaylor@hotmail.com
+    website: http://www.heritagearpchurch.org/
+    status: active
+    source: kml_import
+  - id: arpc-hernando-presbyterian-church-hernando-ms
+    name: Hernando Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 2070 Mt. Pleasant Rd. Hernondo MS 38632
+    mailing_address: 2070 Mt. Pleasant Rd. Hernondo MS 38632
+    phone: (662) 449-0120
+    email: arpchhern@gmail.com
+    website: https://www.hernarpchurch.com/
+    status: active
+    source: kml_import
+  - id: arpc-hickory-springs-associate-reformed-presbyterian-church-warren-ar
+    name: Hickory Springs Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 1815 Highway 63 S Warren AR 71671
+    mailing_address: P.O. Box 911 Warren AR 71671
+    email: michael.owlman1940@sbcglobal.net
+    status: active
+    source: kml_import
+  - id: arpc-highlands-presbyterian-church-grayson-ga
+    name: Highlands Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 830 Grayson Pwy Grayson GA 30017
+    mailing_address: P.O. Box 847 Grayson GA 30017
+    phone: (770) 978-3001
+    email: highlandarp@gmail.com
+    website: https://highlandsarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-hillside-associate-reformed-presbyterian-church-burlington-nc
+    name: Hillside Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 3743 Maple Ave. Burlington NC 27215
+    mailing_address: 3743 Maple Ave. Burlington NC 27215
+    phone: (336) 226-1727
+    email: grace4u2@earthlink.net
+    status: active
+    source: kml_import
+  - id: arpc-holy-covenant-korean-presbyterian-church-lancaster-pa
+    name: Holy Covenant Korean Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 911 Rohrerstown Rd. Lancaster PA 17601
+    mailing_address: 911 Rohrerstown Rd. Lancaster PA 17601
+    email: jong1837@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-hope-chapel-greensboro-nc
+    name: Hope Chapel
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 908 N. Josephine Boyd St. Greensboro NC 27408
+    mailing_address: 908 N. Josephine Boyd St. Greensboro NC 27408
+    phone: (336) 420-9010
+    email: staff@hopechapelgreensboro.org
+    website: https://www.hopechapelgreensboro.org/
+    status: active
+    source: kml_import
+  - id: arpc-hope-church-lutz-fl
+    name: Hope Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 5107 W. Lutz Lake Fern Rd. Lutz FL 33558
+    mailing_address: 5107 W. Lutz Lake Fern Rd. Lutz FL 33558
+    phone: (813) 818-1211
+    email: churchlady@hope4tampa.com
+    website: https://www.hope4tampa.com/#
+    status: active
+    source: kml_import
+  - id: arpc-hope-church-pearland-tx
+    name: Hope Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 1947 Kirby Dr. Pearland TX 77584
+    phone: (281) 701-7536
+    status: active
+    source: kml_import
+  - id: arpc-hope-presbyterian-church-kingston-on
+    name: Hope Presbyterian Church
+    denomination: ARPC
+    presbytery: Canadian
+    worship_address: 959 Division St. Kingston ON K7K 4C8
+    mailing_address: 92 Queen Mary Rd. Kingston ON K7M 2A5
+    phone: (613) 876-1467
+    email: hopepresb@gmail.com
+    website: https://hopekingston.com/
+    status: active
+    source: kml_import
+  - id: arpc-hope-presbyterian-church-opelousas-la
+    name: Hope Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 434 S. Main St. Opelousas LA 70570
+    mailing_address: 434 S. Main St. Opelousas LA 70570
+    phone: (337) 948-9339
+    email: hopeopelousas@gmail.com
+    website: https://www.hpcopelousas.org/
+    status: active
+    source: kml_import
+  - id: arpc-hope-reformed-church-millbury-ma
+    name: Hope Reformed Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 50 Howe Ave. Building G Millbury MA 1527
+    mailing_address: P.O. Box 23 Millbury MA 1527
+    phone: (774) 708-2098
+    email: info@hopereformed.net
+    website: https://hopereformed.net/
+    status: active
+    source: kml_import
+  - id: arpc-hopewell-associate-reformed-presbyterian-church-blackstock-sc
+    name: Hopewell Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 1341 Hopewell Church Rd. Blackstock SC 29014
+    mailing_address: 1341 Hopewell Church Rd. Blackstock SC 29014
+    phone: (803) 581-3818
+    status: active
+    source: kml_import
+  - id: arpc-hopewell-associate-reformed-presbyterian-church-culleoka-tn
+    name: Hopewell Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    worship_address: 3886 Hopewell Rd. Culleoka TN 38451
+    mailing_address: 3886 Hopewell Rd. Culleoka TN 38451
+    phone: (415) 952-6374
+    email: pastor@hopewellarp.org
+    website: https://www.hopewellarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-hopewell-associate-reformed-presbyterian-church-new-albany-ms
+    name: Hopewell Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 1622 County Rd. 121 New Albany MS 38652
+    mailing_address: 1622 County Rd. 121 New Albany MS 38652
+    phone: (662) 538-9980
+    email: hopewellarpchurch@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-hopewell-presbyterian-church-covington-ga
+    name: Hopewell Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 155 Hopewell Church Rd. Covington GA 30016
+    mailing_address: 155 Hopewell Church Rd. Covington GA 30016
+    phone: (770) 728-4308
+    email: brianmccollough@outlook.com
+    website: https://hopewellpresbyterianchurch.com/
+    status: active
+    source: kml_import
+  - id: arpc-hyoshin-presbyterian-church-of-new-york-flushing-ny
+    name: Hyoshin Presbyterian Church of New York
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 42-15 166th St. Flushing NY 11358
+    mailing_address: 42-15 166th St. Flushing NY 11358
+    phone: (718) 762-2525
+    email: hyoshin1984@gmail.com
+    website: https://www.hyoshin.org/
+    status: active
+    source: kml_import
+  - id: arpc-iglesia-biblica-latinoamericana-columbia-sc
+    name: Iglesia Biblica Latinoamericana
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 1406 Gregg St. Columbia SC 29201
+    mailing_address: 1406 Gregg St. Columbia SC 29201
+    phone: (803) 743-2057
+    email: iblarp@gmail.com
+    website: https://www.iblcolumbia.com/
+    status: active
+    source: kml_import
+  - id: arpc-iglesia-en-movimiento-church-on-the-move-lake-placid-fl
+    name: Iglesia en Movimiento (Church on the Move)
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 118 N. Oak St. Flake Placid FL 33852
+    mailing_address: 118 N. Oak St. Flake Placid FL 33852
+    phone: (813) 658-8460
+    email: info@iemovimiento.org
+    website: https://www.iemovimiento.org/
+    status: active
+    source: kml_import
+  - id: arpc-in-christ-korean-los-angeles-ca
+    name: In Christ Korean
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 976 Arapahoe St. Apt 104 Los Angeles CA 90006
+    mailing_address: 976 Arapahoe St. Apt 104 Los Angeles CA 90006
+    status: active
+    source: kml_import
+  - id: arpc-iranian-christian-church-silver-sping-md
+    name: Iranian Christian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 10613 Georgia Ave. Silver Spring MD 20902
+    mailing_address: 10613 Georgia Ave. Silver Spring MD 20902
+    status: active
+    source: kml_import
+  - id: arpc-jesuwon-community-church-horsham-pa
+    name: Jesuwon Community Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 220 Upland Ave. Horsham PA 19044
+    mailing_address: 220 Upland Ave. Horsham PA 19044
+    phone: (484) 200-7930
+    email: jesuwon@hotmail.com
+    website: https://jesuwon.com/
+    status: active
+    source: kml_import
+  - id: arpc-johnson-creek-associate-reformed-presbyterian-church-covington-va
+    name: Johnson Creek Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: 4805 Johnson Creek Rd. Covington VA 24426
+    mailing_address: 4805 Johnson Creek Rd. Covington VA 24426
+    phone: (540) 962-6830
+    email: pburns@wlu.edu
+    status: active
+    source: kml_import
+  - id: arpc-johnston-presbyterian-church-johnston-sc
+    name: Johnston Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 700 Mims St. Johnston SC 29832
+    mailing_address: 700 Mims St. Johnston SC 29832
+    phone: (803) 275-4732
+    email: volpitto@knology.net
+    status: active
+    source: kml_import
+  - id: arpc-joyful-church-fresh-meadows-ny
+    name: Joyful Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 61-51 Fresh Meadow Ln Fresh Meadows NY 11365
+    mailing_address: 61-51 Fresh Meadow Ln Fresh Meadows NY 11365
+    phone: (718) 359-0691
+    email: hongskim1623@yahoo.com
+    website: https://www.joyfulchurchny.org/
+    status: active
+    source: kml_import
+  - id: arpc-joyfull-presbyterian-church-los-angeles-ca
+    name: Joyfull Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 1215 S Bronson Ave. Apt 8 Los Angeles CA 90019
+    mailing_address: 1215 S Bronson Ave. Apt 8 Los Angeles CA 90019
+    email: arpjoyfull@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-king-s-church-columbia-sc
+    name: King's Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 500 St. Andrews Rd. Columbia SC 29210
+    mailing_address: 500 St. Andrews Rd. Columbia SC 29210
+    phone: (803) 629-9867
+    email: jsmith.kingschurch@gmail.com
+    website: https://www.kingschurchsc.com/
+    status: active
+    source: kml_import
+  - id: arpc-king-s-cross-presbyterian-church-sapulpa-ok
+    name: King's Cross Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 9999 South 49th West Ave. Sapulpa OK 74066
+    mailing_address: P.O. Box 2349 Sapulpa OK 74067
+    phone: (918) 851-9832
+    email: office@kingscrosspc.org
+    website: https://www.kingscrosspc.org/
+    status: active
+    source: kml_import
+  - id: arpc-kirkridge-associate-reformed-presbyterian-church-hampstead-md
+    name: Kirkridge Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 2236 Old Fort Schoolhouse Rd. Hampstead MD 21074
+    mailing_address: P.O. Box 773 Manchester MD 21102
+    phone: (410) 374-6112
+    email: sbadorf@aol.com
+    website: http://www.kirkridgearp.com/
+    status: active
+    source: kml_import
+  - id: arpc-lauderdale-associate-reformed-presbyterian-church-lexington-va
+    name: Lauderdale Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: 300 South Main St. Lexington VA 24450
+    mailing_address: 300 South Main St. Lexington VA 24450
+    phone: (540) 463-4661
+    email: lauderdale.arp@gmail.com
+    website: https://lauderdalearpc.org/
+    status: active
+    source: kml_import
+  - id: arpc-lemira-presbyterian-church-sumter-sc
+    name: Lemira Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 514 Boulevard Rd. Sumter SC 29153
+    mailing_address: 514 Boulevard Rd. Sumter SC 29153
+    phone: (803) 473-5024
+    email: nikondansc@yahoo.com
+    status: active
+    source: kml_import
+  - id: arpc-lifeline-community-church-wexford-pa
+    name: Lifeline Community Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 700 Blazier Dr. Wexford PA 15090
+    mailing_address: 126 N. Clay St. Zelienople PA 16063
+    phone: (412) 453-6233
+    email: contact@lifelinecommunity.org
+    website: https://lifelinecommunity.org/
+    status: active
+    source: kml_import
+  - id: arpc-lincoln-memorial-associate-reforme-presbyterian-church-fayetteville-tn
+    name: Lincoln Memorial Associate Reforme Presbyterian Church
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    worship_address: 2 South Lincoln Rd. Fayetteville TN 37334
+    mailing_address: 2 South Lincoln Rd. Fayetteville TN 37334
+    email: connect@lincolnchurchtn.com
+    website: http://lincolnchurchtn.com/
+    status: active
+    source: kml_import
+  - id: arpc-long-cane-associare-reformed-presbyterian-church-troy-sc
+    name: Long Cane Associare Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 1591 Long Cane Rd. Troy SC 29848
+    mailing_address: P.O. Box 117 Troy SC 29848
+    website: https://www.longcanearp.org/
+    status: active
+    source: kml_import
+  - id: arpc-louisville-presbyterian-church-louisville-ga
+    name: Louisville Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 82 Walnut St. Louisville GA 30434
+    mailing_address: P.O. Box 9 Louisville GA 30434
+    phone: (478) 625-3420
+    email: visscherjlouisvillerpchurch@gmail.com
+    website: https://louisvillearpchurch.org/
+    status: active
+    source: kml_import
+  - id: arpc-madison-monravia-associate-reformed-presbyterian-church-harvest-al
+    name: Madison Monravia Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    worship_address: 234 Bob G Hughes Blvd. Harvest AL 35749
+    mailing_address: 103 Amesbury Dr. Harvest AL 35749
+    phone: (256) 722-9496
+    email: pastor@mmarpc.com
+    website: https://www.mmarpc.org/
+    status: active
+    source: kml_import
+  - id: arpc-maupin-avenue-church-salisbury-nc
+    name: Maupin Avenue Church
+    denomination: ARPC
+    presbytery: First
+    worship_address: 100 Maupin Ave. Salisbury NC 28144
+    mailing_address: 100 Maupin Ave. Salisbury NC 28144
+    phone: (704) 633-9101
+    email: maupinchurch@gmail.com
+    website: http://maupinavenue.church/
+    status: active
+    source: kml_import
+  - id: arpc-mayesville-presbyterian-church-sumter-sc
+    name: Mayesville Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 109 W. Sumter St. Mayesville SC 29104
+    mailing_address: 109 W. Sumter St. Mayesville SC 29104
+    phone: (803) 453-5759
+    email: mayesvillepresbyterianchurch@yahoo.com
+    website: http://www.mayesvillearpc.org/
+    status: active
+    source: kml_import
+  - id: arpc-midlane-park-presbyterian-church-louisville-ky
+    name: Midlane Park Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 6209 Six Mile Ln Louisville KY 40218
+    mailing_address: 6209 Six Mile Ln Louisville KY 40218
+    phone: (502) 741-0607
+    email: david@devely.org
+    website: https://www.midlaneparkarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-mint-hill-presbyterian-church-mint-hill-nc
+    name: Mint Hill Presbyterian Church
+    denomination: ARPC
+    presbytery: First
+    worship_address: 8528 Brief Rd. Mint Hill MC 28227
+    mailing_address: 8528 Brief Rd. Mint Hill MC 28227
+    phone: (704) 545-5199
+    email: minthillarp@gmail.com
+    website: http://minthillarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-morning-star-church-vero-beach-fl
+    name: Morning Star Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 698 Timber Ridge Trail SW Vero Beach FL 32962
+    mailing_address: 698 Timber Ridge Trail SW Vero Beach FL 32962
+    phone: (772) 562-6009
+    email: office@morningstarvero.org
+    website: https://www.morningstarvero.org/
+    status: active
+    source: kml_import
+  - id: arpc-mount-zion-associate-reformed-presbyterian-church-moncton-nb
+    name: Mount Zion Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Canadian
+    worship_address: 155 Charles Lutes Rd. Moncton NB E1G 2R8
+    mailing_address: 155 Charles Lutes Rd. Moncton NB E1G 2R8
+    phone: (506) 853-0544
+    email: mountzionarp1@gmail.com
+    website: https://monctonreformedpres.com/
+    status: active
+    source: kml_import
+  - id: arpc-mount-zion-associate-reformed-presbyterian-church-troy-mo
+    name: Mount Zion Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 861 Hwy V Troy MO 63379
+    mailing_address: 861 Hwy V Troy MO 63379
+    phone: (573) 898-5737
+    email: okete12000@sbcglobal.net
+    status: active
+    source: kml_import
+  - id: arpc-nashville-korean-reformed-brentwood-tn
+    name: Nashville Korean Reformed
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    worship_address: 5109 Albert Dr. Brentwood TN 37027
+    mailing_address: 5109 Albert Dr. Brentwood TN 37027
+    email: petros21c@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-new-albany-presbyterian-new-albany-ms
+    name: New Albany Presbyterian
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 605 Hwy 15 S New Albany MS 38652
+    mailing_address: P.O. Box 906 New Albany MS 38652
+    phone: (662) 534-6060
+    email: napresch@gmail.com
+    website: https://newalbanypresbyterian.com/
+    status: active
+    source: kml_import
+  - id: arpc-new-beginnings-associate-reformed-presbyterian-church-pine-level-nc
+    name: New Beginnings Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 232 Davis Mill Rd. Pine Level NC 27568
+    mailing_address: P.O. Box 117 Pine Level NC 27568
+    phone: (919) 989-5832
+    email: arpcpraise@gmail.com
+    website: https://www.facebook.com/profile.php?id=100080741670591&paipv=0&eav=AfZmJljXGH2lTQzzJLuF3WPah1JwxXJ2H_pMTtR6Fv89GWj0KZW71tSrrMxewl67AbE
+    status: active
+    source: kml_import
+  - id: arpc-new-days-mission-duluth-ga
+    name: New Days Mission
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 3468 Duluth Hwy Duluth GA 30096
+    mailing_address: 3468 Duluth Hwy Duluth GA 30096
+    phone: (678) 665-5985
+    email: newdayschurch@yahoo.com
+    status: active
+    source: kml_import
+  - id: arpc-new-geneva-community-church-paducah-ky
+    name: New Geneva Community Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 433 Montoe St. Paducah KY 42001
+    mailing_address: 433 Montoe St. Paducah KY 42001
+    phone: (270) 443-8866
+    email: ngccarp@gmail.com
+    website: http://newgenevapaducah.org/
+    status: active
+    source: kml_import
+  - id: arpc-new-hope-associate-reformed-presbyterian-church-blackstock-sc
+    name: New Hope Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 9172 Old Douglas Rd. Blackstock SC 29014
+    mailing_address: 9172 Old Douglas Rd. Blackstock SC 29014
+    status: active
+    source: kml_import
+  - id: arpc-new-lebanon-associate-reformed-presbyterian-church-sinks-grove-wv
+    name: New Lebanon Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: RR 2 Box 95L Sinks Grove WV 24976
+    mailing_address: RR 2 Box 95L Sinks Grove WV 24976
+    email: jimhunterjr88@yahoo.com
+    status: active
+    source: kml_import
+  - id: arpc-new-vision-church-flushing-ny
+    name: New Vision Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 40-22 158th St. Flushing NY 11358
+    mailing_address: 40-22 158th St. Flushing NY 11358
+    phone: (718) 463-1600
+    status: active
+    source: kml_import
+  - id: arpc-new-windsor-presbyterian-church-new-windsor-md
+    name: New Windsor Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 200 Church St. New Windsor MD 21776
+    mailing_address: P.O. Box 420 New Windsor MD 21776
+    phone: (240) 422-6301
+    email: hpaulmatthews@gmail.com
+    website: http://newwindsorchurch.com/
+    status: active
+    source: kml_import
+  - id: arpc-newberry-associate-reformed-presbyterian-church-newberry-sc
+    name: Newberry Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 1701 Main St. Newberry SC 29108
+    mailing_address: 1701 Main St. Newberry SC 29108
+    phone: (803) 276-1485
+    email: newberrarp@gmail.com
+    website: http://www.newberryarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-north-creek-presbyterian-church-coconut-creek-fl
+    name: North Creek Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 4601 Northwest 71st Place Coconut Creek FL 33073
+    mailing_address: 4601 Northwest 71st Place Coconut Creek FL 33073
+    phone: (954) 428-8772
+    email: info@northcreektoday.org
+    website: https://www.northcreektoday.org/
+    status: active
+    source: kml_import
+  - id: arpc-northside-presbyterian-church-greensboro-nc
+    name: Northside Presbyterian Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 3801 NC Hwy 150 E Greensboro NC 27455
+    mailing_address: 3801 NC Hwy 150 E Greensboro NC 27455
+    phone: (336) 254-5246
+    email: ptraub@juno.com
+    status: active
+    source: kml_import
+  - id: arpc-oak-ridge-associate-reformed-presbyterian-church-heath-springs-sc
+    name: Oak Ridge Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 2774 Mcllwain Road Heath Springs SC 29058
+    mailing_address: 2774 Mcllwain Rd. Heath Springs SC 29058
+    phone: (803) 286-5800
+    email: oakridgearpchurch@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-old-providence-associate-reformed-presbyterian-church-spottswood-va
+    name: Old Providence Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: 1005 Spottswood Rd. Spottswood VA 24476
+    mailing_address: 1005 Spottswood Rd. Spottswood VA 24476
+    phone: (540) 377-2911
+    email: adminassist@oldprovidencechurch.org
+    website: http://oldprovidencechurch.org/home.html
+    status: active
+    source: kml_import
+  - id: arpc-peachtree-corners-presbyterian-church-peachtree-corners-ga
+    name: Peachtree Corners Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 5918 Spalding Dr. Peachtree Corners GA 30092
+    mailing_address: 5918 Spalding Dr. Peachtree Corners GA 30092
+    phone: (770) 263-7005
+    email: info@pcarpchurch.org
+    website: https://www.pcarpchurch.org/
+    status: active
+    source: kml_import
+  - id: arpc-piney-creek-associat-reformed-presbyterian-church-taneytown-md
+    name: Piney Creek Associat Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 4472 Harney Rd. Taneytown MD 21787
+    mailing_address: P.O. Box 14 Taneytown MD 21787
+    phone: (410) 756-2512
+    email: hpaulmatthews@gmail.com
+    website: https://pineycreekchurch.org/
+    status: active
+    source: kml_import
+  - id: arpc-pottsville-associate-reformed-presbyterian-church-pottsville-ar
+    name: Pottsville Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 11 E Ashe St. Pottsville AR 72858
+    mailing_address: P.O. Box 156 Pottsville AR 72858
+    phone: (479) 970-1384
+    email: pottsvillearp@gmail.com
+    website: https://pottsvillearp.wordpress.com/
+    status: active
+    source: kml_import
+  - id: arpc-pressley-memorial-lilburn-ga
+    name: Pressley Memorial
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 723 Rebecca St. Lilburn GA 30047
+    mailing_address: 723 Rebecca St. Lilburn GA 30047
+    status: active
+    source: kml_import
+  - id: arpc-prosperity-associate-reformed-presbyterian-church-marion-junction-al
+    name: Prosperity Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    worship_address: 260 Church St. Marion Junction AL 36759
+    mailing_address: 260 Church St. Marion Junction AL 36759
+    status: active
+    source: kml_import
+  - id: arpc-prosperity-associate-reformed-presbyterian-church-taft-tn
+    name: Prosperity Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    worship_address: 19 Prosperity Church Rd. Taft TN 38488
+    mailing_address: 19 Prosperity Church Rd. Taft TN 38488
+    phone: (803) 636-7967
+    email: jeremiah@prosperityarp.org
+    website: https://www.prosperityarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-providence-associate-reformed-presbyterian-church-clinton-sc
+    name: Providence Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 701 S. Broad St. Clinton SC 29325
+    mailing_address: 701 S. Broad St. Clinton SC 29325
+    phone: (864) 833-3683
+    email: info@providencearp.net
+    website: http://www.providencearp.net/Home.php
+    status: active
+    source: kml_import
+  - id: arpc-providence-associate-reformed-presbyterian-fayetteville-nc
+    name: Providence Associate Reformed Presbyterian
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 400 Eastwood Ave. Fayetteville NC 28301
+    mailing_address: 400 Eastwood Ave. Fayetteville NC 28301
+    phone: (910) 630-1215
+    email: provquestions@gmail.com
+    website: https://www.providencearp.com/
+    status: active
+    source: kml_import
+  - id: arpc-redeemer-church-christiansburg-va
+    name: Redeemer Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: 1905 Stratford View Dr. Blacksburg VA 24060
+    mailing_address: 1905 Stratford View Dr. Blacksburg VA 24060
+    phone: (540) 449-3620
+    email: davidvance@redeemerblacksburg.org
+    website: https://www.redeemerblacksburg.org/home
+    status: active
+    source: kml_import
+  - id: arpc-redeemer-community-church-murray-ky
+    name: Redeemer Community Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 1714 Plainview Dr. Murray KY 42071
+    mailing_address: 1714 Plainview Dr. Murray KY 42071
+    email: mikechipman37@gmail.com
+    website: https://redeemermurray.com/
+    status: active
+    source: kml_import
+  - id: arpc-redeemer-presbyterian-church-decatur-al
+    name: Redeemer Presbyterian Church
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    worship_address: 240 Grant St SE Decatur AL 35601
+    mailing_address: 240 Grant St SE Decatur AL 35601
+    phone: (256) 686-2021
+    website: https://www.rpcdecatur.org/
+    status: active
+    source: kml_import
+  - id: arpc-reformation-presbyterian-church-windsor-on
+    name: Reformation Presbyterian Church
+    denomination: ARPC
+    presbytery: Canadian
+    worship_address: 2275 Wellesley Ave. Windsor ON N8W 2G1
+    phone: (905) 550-5168
+    email: windsorarp@gmail.com
+    website: https://www.reformationpresbyterian.ca/
+    status: active
+    source: kml_import
+  - id: arpc-renew-church-fort-myers-fl
+    name: Renew Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 1910 Courtney Dr. Fort Myers FL 33919
+    mailing_address: 1910 Courtney Dr. Fort Myers FL 33919
+    phone: (239) 357-6655
+    email: steve@renew-life.org
+    website: https://renew-life.org/
+    status: active
+    source: kml_import
+  - id: arpc-richland-associate-reformed-presbyterian-church-rosemark-tn
+    name: Richland Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 8658 Rosemark Rd. Rosemark TN 38053
+    mailing_address: 8658 Rosemark Rd. Rosemark TN 38053
+    phone: (901) 829-4105
+    email: info@richlandarp.org
+    website: http://www.richlandarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-risen-city-presbyterian-church-saint-petersburg-fl
+    name: Risen City Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 6315 Central Ave. Saint Petersburg FL 33710
+    mailing_address: P.O. Box 66127 St. Pete Beach FL 33736
+    phone: (727) 599-4555
+    email: info@risencity.org
+    website: https://risencity.org/
+    status: active
+    source: kml_import
+  - id: arpc-river-city-reformed-presbyterian-church-little-rock-ar
+    name: River City Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 9820 W Markham St. Little Rock AR 72205
+    mailing_address: P.O. Box 164886 Little Rock AR 72216
+    phone: (479) 970-1384
+    email: rivercityarp@gmail.com
+    website: https://rivercityarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-riverside-associate-reformed-presbyterian-church-cambridge-on
+    name: Riverside Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Canadian
+    worship_address: 334 Preston Pkwy Cambrdige ON N3H 5C7
+    mailing_address: 6986 Gore Rd. Puslinch ON N0B 2J0
+    phone: (519) 653-7746
+    website: http://riversidepres.com/
+    status: active
+    source: kml_import
+  - id: arpc-riverside-presbyterian-church-prattville-al
+    name: Riverside Presbyterian Church
+    denomination: ARPC
+    presbytery: Tennessee-Alabama
+    worship_address: 242 Interstate Commercial Park Loop Prattville AL 36066
+    mailing_address: P.O. Box 680652 Prattville AL 36068
+    phone: (334) 491-2345
+    website: https://riversidearp.org/welcome
+    status: active
+    source: kml_import
+  - id: arpc-rowan-presbyterian-church-lugoff-sc
+    name: Rowan Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 818 Ridgeway Rd. Lugoff SC 29078
+    mailing_address: 818 Ridgeway Rd. Lugoff SC 29078
+    phone: (803) 438-1701
+    email: rowanchurch@truvist.net
+    status: active
+    source: kml_import
+  - id: arpc-salem-presbyterian-church-atoka-tn
+    name: Salem Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 3400 Atoka-Idaville Rd. Atoka TN 38004
+    mailing_address: 3400 Atoka-Idaville Rd. Atoka TN 38004
+    phone: (901) 837-8210
+    email: salemarp@hotmail.com
+    website: http://salempres.com/
+    status: active
+    source: kml_import
+  - id: arpc-sharon-associate-reforme-presbyterian-church-brighton-tn
+    name: Sharon Associate Reforme Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 1490 Dunlap Orphange Rd. Brighton TN 38011
+    mailing_address: 1490 Dunlap Orphange Rd. Brighton TN 38011
+    phone: (901) 476-8320
+    status: active
+    source: kml_import
+  - id: arpc-shepherd-road-presbyterian-church-lakeland-fl
+    name: Shepherd Road Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 1217 Shepherd Rd. Lakeland FL 33811
+    mailing_address: 1217 Shepherd Rd. Lakeland FL 33811
+    phone: (863) 646-3219
+    email: pastorjeff@shepherdroad.com
+    website: https://www.shepherdroad.com/
+    status: active
+    source: kml_import
+  - id: arpc-sherwood-forest-associate-reformed-presbyterian-church-columbia-sc
+    name: Sherwood Forest Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 4325 Wilmot Ave. Columbia SC 29205
+    mailing_address: 4325 Wilmot Ave. Columbia SC 29205
+    phone: (803) 787-6370
+    email: sfarp@dkeels.com
+    website: http://www.sherwoodforestchurch.com/
+    status: active
+    source: kml_import
+  - id: arpc-somang-presbyterian-church-syosset-ny
+    name: Somang Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 220 Berry Hill Rd. Syosset NY 11791
+    mailing_address: 220 Berry Hill Rd. Syosset NY 11791
+    phone: (516) 732-4700
+    email: goodpastor05@yahoo.com
+    status: active
+    source: kml_import
+  - id: arpc-the-lord-s-church-of-greater-greensboro-summerfield-nc
+    name: The Lord's Church of Greater Greensboro
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 4960 US Hwy 220 Summerfield NC 27358
+    mailing_address: 4960 US Hwy 220 Summerfield NC 27358
+    phone: (336) 560-7952
+    email: gsolordchurch@gmail.com
+    website: http://www.gsolordchurch.org/gsolordchurch/index.php
+    status: active
+    source: kml_import
+  - id: arpc-the-lord-s-korean-church-jamestown-nc
+    name: The Lord's Korean Church
+    denomination: ARPC
+    presbytery: Grace
+    worship_address: 4900 W Wendover Ave. Jamestown NC 27282
+    mailing_address: 4900 W Wendover Ave. Jamestown NC 27282
+    phone: (412) 805-7337
+    email: shephlim@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-thomson-presbyterian-church-thomson-ga
+    name: Thomson Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 607 Jackson St. Thomson GA 30824
+    mailing_address: 607 Jackson St. Thomson GA 30824
+    phone: (706) 309-0213
+    email: churchoffice@thomsonpresbyterian.org
+    website: https://thomsonpresbyterian.org/
+    status: active
+    source: kml_import
+  - id: arpc-tianbai-chinese-presbyterian-church-tampa-fl
+    name: Tianbai Chinese Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 14925 North Blvd Tampa FL 33613
+    mailing_address: 14925 North Blvd Tampa FL 33613
+    phone: (813) 579-5149
+    email: jjbbxx@yahoo.com
+    website: https://sites.google.com/site/churchtampa/
+    status: active
+    source: kml_import
+  - id: arpc-timber-ridge-presbyterian-church-fairfield-va
+    name: Timber Ridge Presbyterian Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: 160 Timmber Ridge Rd. Fairfield VA 24435
+    mailing_address: 160 Timmber Ridge Rd. Fairfield VA 24435
+    phone: (540) 463-3919
+    status: active
+    source: kml_import
+  - id: arpc-tri-state-community-church-chester-wv
+    name: Tri-State Community Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 600 Indiana Ave. Chester WV 26034
+    email: tristatecommunitychurchwv@gmail.com
+    website: https://www.tristatecommunity.church/
+    status: active
+    source: kml_import
+  - id: arpc-trinity-associate-reformed-presbyterian-church-bedell-nb
+    name: Trinity Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Canadian
+    worship_address: 7 Bull Rd. Bedell NB E7M 4M9
+    mailing_address: 7 Bull Rd. Bedell NB E7M 4M9
+    phone: (506) 853-0544
+    email: mountzionarp1@gmail.com
+    website: https://trinitypresbyterianchurch.ca/
+    status: active
+    source: kml_import
+  - id: arpc-trinity-presbyterian-church-chatham-on
+    name: Trinity Presbyterian Church
+    denomination: ARPC
+    presbytery: Canadian
+    worship_address: 475 Keil Dr. S Chatham ON N7M 6L8
+    mailing_address: 405 Riverview Dr. Unit L02D Chatham ON N7M 0N3
+    phone: (519) 397-1221
+    website: https://trinityarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-trinity-presbyterian-church-norman-ok
+    name: Trinity Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 428 W Lindset St. Norman OK 73072
+    mailing_address: 428 W Lindset St. Norman OK 73072
+    phone: (405) 568-7000
+    email: admin@trinitynorman.com
+    website: https://trinitynorman.com/
+    status: active
+    source: kml_import
+  - id: arpc-trinity-presbyterian-church-tampa-fl
+    name: Trinity Presbyterian Church
+    denomination: ARPC
+    presbytery: Florida
+    worship_address: 14925 N Blvd. Tampa FL 33613
+    mailing_address: 14925 N Blvd. Tampa FL 33613
+    phone: (813) 961-5836
+    email: trinityarp1@msn.com
+    website: https://trinitytampa.com/
+    status: active
+    source: kml_import
+  - id: arpc-trinity-reformed-presbyterian-church-monroe-nc
+    name: Trinity Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: First
+    worship_address: 4914 Sikes Mill Rd Monroe NC 28110
+    mailing_address: 4914 Sikes Mill Rd Monroe NC 28110
+    phone: (704) 753-3777
+    email: pastor@trinityreformedpres.com
+    website: https://www.trinityreformedpres.com/
+    status: active
+    source: kml_import
+  - id: arpc-union-associate-refored-presbyterian-church-richburg-sc
+    name: Union Associate Refored Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 3594 Lancaster Hwy. Richburg SC 29729
+    mailing_address: 3594 Lancaster Hwy. Richburg SC 29729
+    phone: (803) 789-5016
+    email: unionarpchurch@gmail.com
+    website: https://unionarpchurch.org/
+    status: active
+    source: kml_import
+  - id: arpc-wellspring-presbyterian-church-daleville-va
+    name: Wellspring Presbyterian Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: 4080 Roanoke Rd. Daleville VA 24083
+    mailing_address: P.O. Box 796 Daleville VA 24083
+    phone: (540 )992-3400
+    email: denise@wellspringpres.com
+    website: https://www.wellspringpres.org/
+    status: active
+    source: kml_import
+  - id: arpc-west-river-road-reformed-church-cambridge-on
+    name: West River Road Reformed Church
+    denomination: ARPC
+    presbytery: Canadian
+    worship_address: 1410 West River Rd. Cambridge ON N0B 1W0
+    mailing_address: c/o 42 Austin Cr. P.O. Box 882 St. George ON N0E 1N0
+    phone: (519) 623-0092
+    website: https://wrrrc.org/
+    status: active
+    source: kml_import
+  - id: arpc-westminster-presbyterian-church-albemarle-nc
+    name: Westminster Presbyterian Church
+    denomination: ARPC
+    presbytery: First
+    worship_address: 1804 Badin Rd. Albemarle NC 28002
+    mailing_address: 1804 Badin Rd. Albemarle NC 28002
+    phone: (704) 982-4248
+    email: dwinpetersen@gmail.com
+    website: https://www.facebook.com/profile.php?id=100064972950660
+    status: active
+    source: kml_import
+  - id: arpc-white-oak-associate-reformed-presbyterian-church-senoia-ga
+    name: White Oak Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 2796 Gordon Rd. Senoia GA 30276
+    mailing_address: 2796 Gordon Rd. Senoia GA 30276
+    phone: (770) 253-7904
+    email: secretary@whiteoakarp.org
+    website: https://www.whiteoakarp.org/
+    status: active
+    source: kml_import
+  - id: arpc-white-oak-associate-reformed-presbyterian-church-winnsboro-sc
+    name: White Oak Associate Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Catawba
+    worship_address: 284 Patrick Rd. Winnsboro SC 29176
+    mailing_address: 284 Patrick Rd. Winnsboro SC 29176
+    email: clymac@truvista.net
+    status: active
+    source: kml_import
+  - id: arpc-wildhurst-presbyterian-church-roanoke-va
+    name: Wildhurst Presbyterian Church
+    denomination: ARPC
+    presbytery: Virginia
+    worship_address: 134 Wildhurst Ave. NE Roanoke VA 21019
+    mailing_address: P.O. Box 19297 Roanoke VA 24019
+    phone: (540) 366-3295
+    email: billharris1959@gmail.com
+    status: active
+    source: kml_import
+  - id: arpc-wood-avenue-presbyterian-church-monticello-ar
+    name: Wood Avenue Presbyterian Church
+    denomination: ARPC
+    presbytery: Mississippi Valley
+    worship_address: 207 W Wood Ave. Monticello AR 71655
+    mailing_address: 207 W Wood Ave. Monticello AR 71655
+    phone: (870) 367-3130
+    email: michael.owlman1940@sbcglobal.net
+    status: active
+    source: kml_import
+  - id: arpc-world-glorious-presbyterian-church-staten-island-ny
+    name: World Glorious Presbyterian Church
+    denomination: ARPC
+    presbytery: Northeast
+    worship_address: 233 Westcott Blvd. Staten Island NY 10314
+    mailing_address: 233 Westcott Blvd. Staten Island NY 10314
+    email: ikstus@yahoo.com
+    status: active
+    source: kml_import
+  - id: arpc-wrens-associated-reformed-presbyterian-church-wrens-ga
+    name: Wrens Associated Reformed Presbyterian Church
+    denomination: ARPC
+    presbytery: Second
+    worship_address: 404 King St. Wrens GA 30833
+    mailing_address: 404 King St. Wrens GA 30833
+    phone: (706) 547-6581
+    website: https://www.facebook.com/people/Wrens-Associate-Reformed-Presbyterian-Church/100064881904388/
+    status: active
+    source: kml_import

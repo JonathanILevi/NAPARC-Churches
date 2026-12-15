@@ -1,0 +1,5 @@
+# KPCA congregations (0 total)
+# Missing from legacy KML export. Run `npm --prefix tools run sync -- KPCA` to populate from official directory.
+
+denomination: KPCA
+churches: []

@@ -1,0 +1,56 @@
+# AmerRC congregations (5 total)
+
+denomination: AmerRC
+churches:
+  - id: amerrc-emmanuel-american-reformed-church-westminster-co
+    name: Emmanuel American Reformed Church
+    denomination: AmerRC
+    presbytery: Manitoba
+    worship_address: 10290 Wadsworth Blvd Westminster CO 80021
+    mailing_address: P.O. Box 597 Broomfield CO 80038
+    phone: (303) 469-6604
+    email: info@emmanuelarc.org
+    website: https://www.emmanuelarc.org/
+    status: active
+    source: kml_import
+  - id: amerrc-grand-rapids-american-reformed-church-caledonia-mi
+    name: Grand Rapids American Reformed Church
+    denomination: AmerRC
+    presbytery: Ontario West
+    worship_address: 3169 68th St. SE Caledonia MI 49316
+    mailing_address: 3169 68th St. SE Caledonia MI 49316
+    phone: (616) 803-0414
+    email: grandrapids.clerk@gmail.com
+    status: active
+    source: kml_import
+  - id: amerrc-langley-canadian-reformed-church-langley-bc
+    name: Langley Canadian Reformed Church
+    denomination: AmerRC
+    presbytery: Pacific West
+    worship_address: 21804 52 Ave Langley BC V2Y 1L3
+    mailing_address: 21804 52 Ave Langley BC V2Y 1L3
+    phone: (604) 530-7612
+    website: https://langleycanrc.org/
+    status: active
+    source: kml_import
+  - id: amerrc-lynden-american-reformed-church-lynden-wa
+    name: Lynden American Reformed Church
+    denomination: AmerRC
+    presbytery: Pacific East
+    worship_address: 8868 Northwood Rd. Lynden WA 98264
+    mailing_address: P.O. Box 455 Lynden WA 98264
+    phone: (360) 354-0507
+    email: clerk_lyndenarc@canrc.org
+    website: https://lyndenchurch.com/
+    status: active
+    source: kml_import
+  - id: amerrc-nooksack-valley-american-reformed-church-sumas-wa
+    name: Nooksack Valley American Reformed Church
+    denomination: AmerRC
+    presbytery: Pacific East
+    worship_address: 700 Sumas Ave. Sumas WA 98295
+    mailing_address: P.O. Box 24 Nooksack WA 98276
+    email: clerk@nooksackvalleychurch.org
+    website: https://nooksackvalleychurch.org/
+    status: active
+    source: kml_import

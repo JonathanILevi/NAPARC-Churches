@@ -1,0 +1,214 @@
+# FRCNA congregations (22 total)
+
+denomination: FRCNA
+churches:
+  - id: frcna-bethel-free-reformed-church-monarch-ab
+    name: Bethel Free Reformed Church
+    denomination: FRCNA
+    worship_address: 314 Eastman Ave. Monarch AB T0L 1M0
+    mailing_address: P.O. Box 10 Monarch AB T0L 1M0
+    phone: (403) 381-7770
+    email: clerk@monarch.frcna.org
+    website: https://bethelfrc.ca/
+    status: active
+    source: kml_import
+  - id: frcna-bethel-free-reformed-church-of-mitchell-mitchell-on
+    name: Bethel Free Reformed Church of Mitchell
+    denomination: FRCNA
+    worship_address: 26 Line Mitchell ON N0K 1N0
+    mailing_address: 26 Line Mitchell ON N0K 1N0
+    phone: (519) 348-8322
+    email: clerk@mitchell.frcna.org
+    website: https://mitchellfrc.com/
+    status: active
+    source: kml_import
+  - id: frcna-chilliwack-free-reformed-church-chilliwack-bc
+    name: Chilliwack Free Reformed Church
+    denomination: FRCNA
+    worship_address: 45471 Yake Rd. Chiliwack BC V2R 4H3
+    mailing_address: 45471 Yake Rd. Chiliwack BC V2R 4H3
+    phone: (604) 795-2855
+    website: https://www.chilliwackfrc.com/
+    status: active
+    source: kml_import
+  - id: frcna-cornerstone-free-reformed-church-blackfalds-ab
+    name: Cornerstone Free Reformed Church
+    denomination: FRCNA
+    worship_address: 4707 Broadway Ave. Blackfalds AB T0M 0J0
+    mailing_address: 4707 Broadway Ave. Blackfalds AB T0M 0J0
+    website: https://www.facebook.com/LacombeFreeReformed/
+    status: active
+    source: kml_import
+  - id: frcna-ebenezer-free-reformed-church-dundas-on
+    name: Ebenezer Free Reformed Church
+    denomination: FRCNA
+    worship_address: 253 Weirs Lane Dundas ON L9H 5E1
+    mailing_address: 253 Weirs Lane Dundas ON L9H 5E1
+    phone: (905) 628-8933
+    email: clerk@dundas.frcna.org
+    website: https://www.sermonaudio.com/solo/frcdundas/
+    status: active
+    source: kml_import
+  - id: frcna-emmanuel-free-reformed-church-abbotsford-bc
+    name: Emmanuel Free Reformed Church
+    denomination: FRCNA
+    worship_address: 3366 Mt. Lehman Rd. Abbotsford BC V4X 2M9
+    mailing_address: 3366 Mt. Lehman Rd. Abbotsford BC V4X 2M9
+    phone: (778) 982-9102
+    email: clerk@abbotsford.frcna.org
+    website: https://emmanuelfrc.org/
+    status: active
+    source: kml_import
+  - id: frcna-free-reformed-church-of-bornholm-bornholm-on
+    name: Free Reformed Church of Bornholm
+    denomination: FRCNA
+    worship_address: 6082 Perth County Line 44 Mitchell ON N0K 1N0
+    mailing_address: 6082 Perth County Line 44 Mitchell ON N0K 1N0
+    phone: (519) 619-1970
+    email: clerk@bornholm.frcna.org
+    website: https://bornholmfrc.org/
+    status: active
+    source: kml_import
+  - id: frcna-free-reformed-church-of-calgary-calgary-ab
+    name: Free Reformed Church of Calgary
+    denomination: FRCNA
+    worship_address: 2419 54th Ave. SE Calgary AB T3E 1M2
+    mailing_address: 2419 54th Ave. SE Calgary AB T3E 1M2
+    phone: (403) 259-6591
+    email: clerk@calgary.frcna.org
+    website: http://calgaryfrc.com/
+    status: active
+    source: kml_import
+  - id: frcna-free-reformed-church-of-grand-rapids-grand-rapids-mi
+    name: Free Reformed Church of Grand Rapids
+    denomination: FRCNA
+    worship_address: 950 Ball Ave NE Grand Rapids MI 40503
+    mailing_address: 950 Ball Ave. NE Grand Rapids MI 40503
+    phone: (616) 456-8473
+    email: clerk@grandrapids.frcna.org
+    website: https://www.frcgrandrapids.org/
+    status: active
+    source: kml_import
+  - id: frcna-free-reformed-church-of-langley-langley-bc
+    name: Free Reformed Church of Langley
+    denomination: FRCNA
+    worship_address: 20757 - 80th Ave. Langley BC V2Y 1X6
+    mailing_address: 20757 - 80th Ave. Langley BC V2Y 1X6
+    phone: (604) 888-0316
+    email: dendekker.john.47@gmail.com
+    website: http://www.freereformedchurchlangley.org/
+    status: active
+    source: kml_import
+  - id: frcna-free-reformed-church-of-oxford-county-norwich-on
+    name: Free Reformed Church of Oxford County
+    denomination: FRCNA
+    worship_address: 284799 Pleasant Valley Rd. Norwich ON N0J 1P0
+    mailing_address: P.O. Box 837 Norwich ON N0J 1P0
+    website: https://oxfordfrc.com/
+    status: active
+    source: kml_import
+  - id: frcna-free-reformed-church-of-picture-butte-alberta-picture-butte-ab
+    name: Free Reformed Church of Picture Butte, Alberta
+    denomination: FRCNA
+    worship_address: 112 4th St. S Picture Butte AB T0K 1V0
+    mailing_address: 112 4th St. S Picture Butte AB T0K 1V0
+    status: active
+    source: kml_import
+  - id: frcna-free-reformed-church-of-pompton-plains-pompton-plains-nj
+    name: Free Reformed Church of Pompton Plains
+    denomination: FRCNA
+    worship_address: 160 West Pkwy Pompton Plains NJ 0 7444
+    mailing_address: 160 West Pkwy Pompton Plains NJ 0 7444
+    phone: (973) 248-8500
+    email: clerk@pomptonplains.frcna.org
+    website: https://frcpp.org/
+    status: active
+    source: kml_import
+  - id: frcna-grace-free-reformed-church-brantford-on
+    name: Grace Free Reformed Church
+    denomination: FRCNA
+    worship_address: 17 Patterson Ave. Brantford ON N3S 6W8
+    mailing_address: 17 Patterson Ave. Brantford ON N3S 6W8
+    phone: (519) 752-9019
+    email: clerk@brantford.frcna.org
+    website: https://www.gracefrc.org/
+    status: active
+    source: kml_import
+  - id: frcna-hope-reformed-church-powassan-on
+    name: Hope Reformed Church
+    denomination: FRCNA
+    phone: (705) 724-5070
+    email: vandood@frcna.org
+    website: https://hopereformed.ca/
+    status: active
+    source: kml_import
+  - id: frcna-living-hope-free-reformed-church-chatham-on
+    name: Living Hope Free Reformed Church
+    denomination: FRCNA
+    worship_address: 159 Gregory Dr. E Chatham ON N7M 5J7
+    mailing_address: P.O. Box 844 Chatham ON N7M 5L1
+    phone: (519) 354-3100
+    email: clerk@chatham.frcna.org
+    website: https://livinghopefrc.com/
+    status: active
+    source: kml_import
+  - id: frcna-london-free-reformed-london-on
+    name: London Free Reformed
+    denomination: FRCNA
+    worship_address: 1274 Tote Rd. London ON N6K 2K0
+    mailing_address: 1274 Tote Rd. London ON N6K 2K0
+    phone: (226) 927-8627
+    email: benjamin.g.hicks@gmail.com
+    website: https://www.londonfrc.com/
+    status: active
+    source: kml_import
+  - id: frcna-maranatha-free-reformed-church-hamilton-on
+    name: Maranatha Free Reformed Church
+    denomination: FRCNA
+    worship_address: 1114 Old Mohawk Rd. Ancaster ON L9G 3K9
+    mailing_address: 1114 Old Mohawk Rd. Ancaster ON L9G 3K9
+    phone: (289) 426-1630
+    email: clerk@hamilton.frcna.org
+    website: https://hamiltonfrc.com/
+    status: active
+    source: kml_import
+  - id: frcna-providence-free-reformed-church-st-george-on
+    name: Providence Free Reformed Church
+    denomination: FRCNA
+    worship_address: 269 St George Rd. St George ON N0E 1N0
+    mailing_address: P.O. Box 534 St. George ON N0E 1N0
+    phone: (519) 448-4747
+    email: clerk@stgeorge.frcna.org
+    website: http://stgeorgefrc.org/
+    status: active
+    source: kml_import
+  - id: frcna-st-thomas-free-reformed-church-st-thomas-on
+    name: St. Thomas Free Reformed Church
+    denomination: FRCNA
+    worship_address: 145 St. George St. St. Thomas ON N5P 2M3
+    mailing_address: 145 St. George St. St. Thomas ON N5P 2M3
+    phone: (519) 631-6800
+    email: clerk@stthomas.frcna.org
+    website: http://stthomasfrc.com/
+    status: active
+    source: kml_import
+  - id: frcna-vineland-free-reformed-church-vineland-on
+    name: Vineland Free Reformed Church
+    denomination: FRCNA
+    worship_address: 3685 King St. Vineland ON L0R 2C0
+    mailing_address: 3685 King St. Vineland ON L0R 2C0
+    phone: (905) 562-4521
+    email: clerk@vineland.frcna.org
+    website: https://www.vinelandfrc.org/index.html
+    status: active
+    source: kml_import
+  - id: frcna-zion-free-reformed-church-fenwick-on
+    name: Zion Free Reformed Church
+    denomination: FRCNA
+    worship_address: 1075 Boyle Rd. Fenwick ON L0S 1C0
+    mailing_address: P.O. Box 383 Fenwick ON L0S 1C0
+    phone: (905) 386-1134
+    email: zfrcfenwick@gmail.com
+    website: https://zionfrc.org/
+    status: active
+    source: kml_import
